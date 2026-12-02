@@ -168,6 +168,10 @@ def page(p):
     <p class="lead">{e(p['lead'])}</p>
     <div class="cta"><a class="btn btn-primary" href="{app}"><span class="plus" aria-hidden="true">+</span>Isprobaj 30 dana besplatno</a></div>
     <p class="note">Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računalu.</p>
+    <div class="stores">
+      <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img src="/img/google-play-hr.png?v=2" alt="Preuzmite na Google Playu"></a>
+      <p class="soon">Android aplikacija je na Google Playu. Aplikacija za iPhone uskoro stiže u App Store.</p>
+    </div>
   </div>
 </section>
 <section class="tight">
