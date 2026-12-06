@@ -167,7 +167,11 @@ def page(p):
     <h1>{p['h1']}</h1>
     <p class="lead">{e(p['lead'])}</p>
     <div class="cta"><a class="btn btn-primary" href="{app}"><span class="plus" aria-hidden="true">+</span>Isprobaj 30 dana besplatno</a></div>
-    <p class="note">Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računalu.</p>
+    <p class="note">Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računalu, a aplikaciju možeš preuzeti i u trgovini.</p>
+    <div class="stores">
+      <a class="badge" href="https://apps.apple.com/hr/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img src="img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"></a>
+      <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img src="img/google-play-hr.png?v=2" alt="Preuzmite na Google Playu"></a>
+    </div>
   </div>
 </section>
 <section class="tight">
