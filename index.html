@@ -110,7 +110,7 @@ h2 .dot{color:var(--accent-strong)}
 .stores .badge img{display:block;height:46px;width:auto}
 .stores .gp img{height:44px}
 .stores .soon{font-size:13px;color:var(--muted);width:100%;margin:0;display:flex;align-items:center;gap:8px}
-.stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}
+.stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}.stores .soon.ready:before{background:#3f9d6b;animation:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #e0a94a80}70%{box-shadow:0 0 0 8px #e0a94a00}100%{box-shadow:0 0 0 0 #e0a94a00}}
 [lang=en] .stores .hr,html:not([lang=en]) .stores .en{display:none}
 
@@ -319,7 +319,7 @@ footer .social a:hover{color:var(--ink,inherit)}
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://bukoteka.hr/#organization","name":"Bukoteka","url":"https://bukoteka.hr/","logo":"https://bukoteka.hr/icon-192.png","email":"bok@bukoteka.hr","sameAs":["https://www.facebook.com/bukoteka.hr"]},
 {"@type":"WebSite","@id":"https://bukoteka.hr/#website","name":"Bukoteka","alternateName":["bukoteka.hr"],"url":"https://bukoteka.hr/","inLanguage":"hr","publisher":{"@id":"https://bukoteka.hr/#organization"}},
-{"@type":"WebApplication","name":"Bukoteka","url":"https://app.bukoteka.hr/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["hr","en"],"description":"Raspored termina i online rezervacije za salone i male uslužne obrte.","publisher":{"@id":"https://bukoteka.hr/#organization"},"offers":[{"@type":"Offer","name":"Bukoteka","price":"9.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Bukoteka Online","price":"15.00","priceCurrency":"EUR"}]}
+{"@type":"WebApplication","name":"Bukoteka","url":"https://app.bukoteka.hr/","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","inLanguage":["hr","en"],"description":"Raspored termina i online rezervacije za salone i male uslužne obrte.","publisher":{"@id":"https://bukoteka.hr/#organization"},"offers":[{"@type":"Offer","name":"Bukoteka","price":"9.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Bukoteka Online","price":"15.00","priceCurrency":"EUR"}]}
 ]}
 </script>
 </head>
@@ -361,11 +361,10 @@ footer .social a:hover{color:var(--ink,inherit)}
       <p class="note hr">Prvih 30 dana besplatno, ne treba ti bankovna kartica. Radi u pregledniku na mobitelu i računalu, uz internetsku vezu.</p>
       <p class="note en">First 30 days free, no bank card needed. Works in the browser on phone and computer, with an internet connection.</p>
       <div class="stores" id="trgovine">
-        <!-- App Store: https://apps.apple.com/hr/app/id6837406347 — uključiti kad bude dostupan u HR i SI. -->
-        <span class="badge"><img class="hr" src="img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"><img class="en" src="img/app-store-en.svg?v=2" alt="Download on the App Store"></span>
+        <a class="badge" href="https://apps.apple.com/hr/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img class="hr" src="img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"><img class="en" src="img/app-store-en.svg?v=2" alt="Download on the App Store"></a>
         <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img class="hr" src="img/google-play-hr.png?v=2" alt="Preuzmite na Google Playu"><img class="en" src="img/google-play-en.png?v=2" alt="Get it on Google Play"></a>
-        <p class="soon hr">Android aplikacija je na Google Playu. Aplikacija za iPhone uskoro stiže u App Store.</p>
-        <p class="soon en">The Android app is on Google Play. The iPhone app is coming soon to the App Store.</p>
+        <p class="soon ready hr">Aplikacija je u App Storeu za iPhone i na Google Playu za Android.</p>
+        <p class="soon ready en">The app is on the App Store for iPhone and on Google Play for Android.</p>
       </div>
       <p class="note who-m hr">Za frizere, kozmetičare, salone za nokte, brijačnice, masažu, groomere, vulkanizere, trenere i druge uslužne obrte.</p>
       <p class="note who-m en">For hair and beauty salons, nail studios, barbers, massage, pet groomers, tyre shops, trainers and other service businesses.</p>
@@ -600,14 +599,14 @@ footer .social a:hover{color:var(--ink,inherit)}
     <p class="eyebrow reveal"><span class="hr">Česta pitanja</span><span class="en">FAQ</span></p>
     <h2 class="reveal hr">Pitanja i odgovori<span class="dot">.</span></h2><h2 class="reveal en">Questions and answers<span class="dot">.</span></h2>
     <div class="faq hr reveal">
-      <details><summary>Trebam li instalirati aplikaciju?</summary><p>Ne moraš. Bukoteka radi u pregledniku na mobitelu, tabletu i računalu, bez instalacije. Android aplikaciju možeš preuzeti na Google Playu, a aplikacija za iPhone uskoro stiže u App Store. Potrebna je internetska veza.</p></details>
+      <details><summary>Trebam li instalirati aplikaciju?</summary><p>Ne moraš. Bukoteka radi u pregledniku na mobitelu, tabletu i računalu, bez instalacije. Ako želiš, aplikaciju možeš preuzeti u App Storeu (iPhone) ili na Google Playu (Android). Potrebna je internetska veza.</p></details>
       <details><summary>Što se događa nakon 30 dana probe?</summary><p>Ništa se ne naplaćuje automatski. Podatke i dalje možeš pregledati i izvesti, a za nove upise i izmjene biraš pretplatu.</p></details>
       <details><summary>Moraju li moji klijenti imati račun?</summary><p>Ne. Uz Bukoteku Online klijent otvara poveznicu salona, bira uslugu i vrijeme te upisuje ime i telefon. Dobiva svoju poveznicu za promjenu ili otkazivanje prema tvojim pravilima.</p></details>
       <details><summary>Šalje li Bukoteka SMS podsjetnike klijentima?</summary><p>Ne. Bukoteka trenutno ne šalje automatske SMS ni e-mail poruke.</p></details>
       <details><summary>Može li više djelatnika imati svoj raspored?</summary><p>Da. Ako u salonu radi više osoba, svakoj upišeš radno vrijeme i usluge koje radi, a svaki termin vežeš uz osobu koja pruža uslugu. Djelatnicima možeš poslati poveznicu za prijavu i ukinuti im pristup kad želiš.</p></details>
     </div>
     <div class="faq en reveal">
-      <details><summary>Do I need to install an app?</summary><p>You don't have to. Bukoteka runs in the browser on phone, tablet and computer, with nothing to install. You can get the Android app on Google Play; the iPhone app is coming soon to the App Store. An internet connection is required.</p></details>
+      <details><summary>Do I need to install an app?</summary><p>You don't have to. Bukoteka runs in the browser on phone, tablet and computer, with nothing to install. You can also get the app on the App Store (iPhone) or Google Play (Android). An internet connection is required.</p></details>
       <details><summary>What happens after the 30-day trial?</summary><p>Nothing is charged automatically. You can still view and export your data; new entries and changes need a subscription.</p></details>
       <details><summary>Do my clients need an account?</summary><p>No. With Bukoteka Online, clients open your booking link, pick a service and time, and enter their name and phone. They get their own link to change or cancel under your rules.</p></details>
       <details><summary>Does Bukoteka send SMS reminders?</summary><p>No. Bukoteka does not currently send automatic SMS or email messages.</p></details>
