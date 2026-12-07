@@ -250,6 +250,13 @@ summary{cursor:pointer;font-weight:500;font-size:17px;padding:18px 0;list-style:
 summary::-webkit-details-marker{display:none}
 summary:after{content:'+';flex:none;width:30px;height:30px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-size:18px;transition:transform .4s var(--spring),background .2s}
 details[open] summary:after{transform:rotate(45deg);background:var(--accent)}
+/* izbornik jezika u zaglavlju: bez stila FAQ-a (Ivan 7. 12. 2026.: na mobitelu se preklapao s imenom) */
+.langmenu,.langmenu[open]{background:none;box-shadow:none;padding:0;margin:0;border-radius:0}
+.langmenu summary.lang{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:6px 12px 6px 13px;font:600 13px var(--font)}
+.langmenu summary.lang:after{content:"";flex:none;width:6px;height:6px;border-radius:0;background:none;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);margin:0;font-size:0;transition:transform .2s}
+.langmenu[open] summary.lang:after{background:none;transform:translateY(2px) rotate(225deg)}
+.brand{flex-shrink:0}
+@media (max-width:374px){.brand{font-size:22px;gap:8px}.brand .brandicon{width:30px;height:30px}.topnav{gap:6px}}
 details p{margin:0 0 18px;color:var(--muted)}
 
 /* kontakt */
