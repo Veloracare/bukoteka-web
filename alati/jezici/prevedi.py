@@ -63,6 +63,13 @@ OSTALO['sr'] = [('class="sel">sri<b>', 'class="sel">sre<b>'), ('>Barberi i brija
 COM = 'https://bukoteka.com'
 APP_COM = ('sr', 'bs', 'cg')
 
+# D-76 (Ivan 7. 12. 2026.: „Da, 6 € i 10 €”): saloni iz Srbije, BiH i Crne Gore plaćaju 6 €/60 € i 10 €/100 € (HR i SI 9/90 i 15/150 €).
+CIJENE_REGIJA = [(r'\b9 €', '6 €'), (r'\b90 €', '60 €'), (r'\b15 €', '10 €'), (r'\b150 €', '100 €'), ('€90\\b', '€60'), ('€150\\b', '€100'),
+                 (r'"price": ?"9\.00"', lambda m: m.group(0).replace('9.00', '6.00')), (r'"price": ?"15\.00"', lambda m: m.group(0).replace('15.00', '10.00'))]
+def regionalne_cijene(s):
+    for a_, b_ in CIJENE_REGIJA: s = re.sub(a_, b_, s)
+    return s
+
 def jezicni_izbornik(trenutni):
     stavke = [('hr', 'https://bukoteka.hr/', 'HR', 'Hrvatski')] + [(k, f'{COM}/{k}/', v[1], v[2]) for k, v in JEZICI.items()]
     cur = ' aria-current="page"'
@@ -105,6 +112,7 @@ def složi(src, k):
     for h, t in OSTALO[k]:
         assert h in s, (k, h); s = s.replace(h, t, 1)
     for h, t in zip(HR_OPCIJE, OPCIJE[k]): s = s.replace(f'>{h}</option>', f'>{t}</option>', 1)
+    if k in APP_COM: s = regionalne_cijene(s)
     s = s.replace('<!--JEZICI-->', jezicni_izbornik(k)).replace('>HR</summary>', f'>{oznaka}</summary>', 1)
     return s
 

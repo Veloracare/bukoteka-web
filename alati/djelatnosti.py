@@ -260,7 +260,10 @@ if __name__ == '__main__':
     for k in JEZ:
         for p in PAGES:
             out = ROOT / JEZ[k][3] / f"{p['slug']}.html"; out.parent.mkdir(exist_ok=True)
-            out.write_text(page(p, k), encoding='utf-8')
+            html_ = page(p, k)
+            if k in ('sr', 'bs', 'cg'):  # D-76: 6/60 € i 10/100 €
+                import prevedi; html_ = prevedi.regionalne_cijene(html_)
+            out.write_text(html_, encoding='utf-8')
         print('ok', k)
     if NEDOSTAJE:
         open('/tmp/djel-nedostaje.txt', 'w').write('\n'.join(sorted(NEDOSTAJE))); sys.exit(f'NEDOSTAJE {len(NEDOSTAJE)}')
