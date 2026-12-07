@@ -160,6 +160,11 @@ section.tight{padding-top:0}
 .ic svg{width:22px;height:22px}
 .ic.teal{background:var(--teal-soft);color:var(--teal)}
 .ic.sage{background:var(--sage);color:#5d7745}
+.ticks.mini{list-style:none;padding:0;margin:4px 0 18px}
+.ticks.mini li+li{margin-top:10px}
+.ticks.mini li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.ticks.mini li:before{content:'✓';flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:12px;font-weight:600;margin-top:2px}
+#mini-web h2{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.035em;margin:0 0 14px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .pills li{background:var(--paper);box-shadow:var(--sh1);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
 .shot{position:relative;justify-self:center;width:min(300px,78vw);margin:0}
@@ -399,12 +404,12 @@ footer .social a:hover{color:var(--ink,inherit)}
 
 <div class="ticker" aria-hidden="true">
   <ul class="hr">
-    <li>Prvih 30 dana besplatno, ne treba ti bankovna kartica</li><li>Blagdani već upisani</li><li>Online rezervacije</li><li>Više djelatnika</li><li>6 jezika: HR, SL, SR, BS, CG, EN</li><li>Uvoz iz Excela</li><li>Logo i slika salona</li><li>Mobitel, tablet i računalo</li><li>Bez oglasa</li>
-    <li>Prvih 30 dana besplatno, ne treba ti bankovna kartica</li><li>Blagdani već upisani</li><li>Online rezervacije</li><li>Više djelatnika</li><li>6 jezika: HR, SL, SR, BS, CG, EN</li><li>Uvoz iz Excela</li><li>Logo i slika salona</li><li>Mobitel, tablet i računalo</li><li>Bez oglasa</li>
+    <li>Prvih 30 dana besplatno, ne treba ti bankovna kartica</li><li>Blagdani već upisani</li><li>Online rezervacije</li><li>Mini web stranica salona</li><li>Više djelatnika</li><li>6 jezika: HR, SL, SR, BS, CG, EN</li><li>Uvoz iz Excela</li><li>Logo i slika salona</li><li>Mobitel, tablet i računalo</li><li>Bez oglasa</li>
+    <li>Prvih 30 dana besplatno, ne treba ti bankovna kartica</li><li>Blagdani već upisani</li><li>Online rezervacije</li><li>Mini web stranica salona</li><li>Više djelatnika</li><li>6 jezika: HR, SL, SR, BS, CG, EN</li><li>Uvoz iz Excela</li><li>Logo i slika salona</li><li>Mobitel, tablet i računalo</li><li>Bez oglasa</li>
   </ul>
   <ul class="en">
-    <li>First 30 days free, no bank card needed</li><li>Public holidays built in</li><li>Online booking</li><li>Several staff members</li><li>6 languages: HR, SL, SR, BS, CG, EN</li><li>Import from Excel</li><li>Your logo and cover image</li><li>Phone, tablet and computer</li><li>No ads</li>
-    <li>First 30 days free, no bank card needed</li><li>Public holidays built in</li><li>Online booking</li><li>Several staff members</li><li>6 languages: HR, SL, SR, BS, CG, EN</li><li>Import from Excel</li><li>Your logo and cover image</li><li>Phone, tablet and computer</li><li>No ads</li>
+    <li>First 30 days free, no bank card needed</li><li>Public holidays built in</li><li>Online booking</li><li>Mini website for your salon</li><li>Several staff members</li><li>6 languages: HR, SL, SR, BS, CG, EN</li><li>Import from Excel</li><li>Your logo and cover image</li><li>Phone, tablet and computer</li><li>No ads</li>
+    <li>First 30 days free, no bank card needed</li><li>Public holidays built in</li><li>Online booking</li><li>Mini website for your salon</li><li>Several staff members</li><li>6 languages: HR, SL, SR, BS, CG, EN</li><li>Import from Excel</li><li>Your logo and cover image</li><li>Phone, tablet and computer</li><li>No ads</li>
   </ul>
 </div>
 
@@ -469,6 +474,26 @@ footer .social a:hover{color:var(--ink,inherit)}
         <figure class="shot cropped reveal d1"><div class="frame"><img src="img/app/11-javna-stranica-usluge.jpg" width="560" height="1214" loading="lazy" alt="Javna stranica salona za online rezervaciju (testni podaci)"></div></figure>
         <figure class="shot cropped reveal d2"><div class="frame"><img src="img/app/09-online-postavke.jpg" width="560" height="1214" loading="lazy" alt="Postavke online rezervacija"></div></figure>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- MINI WEB -->
+<section id="mini-web" class="tight">
+  <div class="wrap">
+    <div class="feature">
+      <div class="text reveal">
+        <p class="eyebrow"><span class="hr">Novo · mini web stranica</span><span class="en">New · mini website</span></p>
+        <h2 class="hr">Nemaš web stranicu? Ne treba ti<span class="dot">.</span></h2>
+        <h2 class="en">No website? You don't need one<span class="dot">.</span></h2>
+        <p class="hr">Uz Bukoteku Online salon dobiva svoju stranicu. Klijent na njoj vidi sve bitno o salonu i odmah rezervira termin, bez poziva i poruka.</p>
+        <p class="en">With Bukoteka Online your salon gets its own page. Clients see everything that matters and book straight away, with no calls or messages.</p>
+        <ul class="ticks mini hr"><li>tvoj logo i naslovna slika</li><li>kratki opis salona</li><li>usluge s cijenama i trajanjem</li><li>telefon, Instagram i web</li><li>adresa s Google Maps pinom</li><li>rezervacija u nekoliko dodira, bez računa</li></ul>
+        <ul class="ticks mini en"><li>your logo and cover image</li><li>a short description of your salon</li><li>services with prices and duration</li><li>phone, Instagram and website</li><li>address with a Google Maps pin</li><li>booking in a few taps, no account needed</li></ul>
+        <p class="hr">Poveznicu staviš u Instagram bio, na Google profil tvrtke ili je pošalješ porukom. Već imaš web? Na njega dodaš traku za rezervacije.</p>
+        <p class="en">Put the link in your Instagram bio or Google Business Profile, or send it in a message. Already have a website? Add the booking bar to it.</p>
+      </div>
+      <figure class="shot reveal d1"><div class="frame"><img src="img/app/12-mini-web-salona.jpg" width="560" height="1214" loading="lazy" alt="Mini web stranica salona u Bukoteci: naslovna slika, logo, opis, adresa s kartom, telefon i Instagram (izmišljeni salon)"></div></figure>
     </div>
   </div>
 </section>
