@@ -19,18 +19,20 @@ JEZICI = {  # mapa: (lang, oznaka, naziv, trgovina, locale)
     'bs': ('bs', 'BS', 'Bosanski', 'ba', 'bs_BA'),
     'cg': ('cnr', 'CG', 'Crnogorski', 'me', 'sr_ME'),
 }
+Z = [(r'\bpodijeli', 'podeli'), (r'\bdijeli', 'deli'), (r'\bcijen', 'cen'), (r'\bCijen', 'Cen'), (r'podsjetnik', 'podsetnik'), (r'\bmobitel', 'telefon'), (r'\bMobitel', 'Telefon'),
+     (r'\bjavit ćemo', 'javićemo'), (r'\bodgovorit ćemo', 'odgovorićemo'), (r'\bprenijeti', 'preneti'), (r'\bzamijeniti', 'zameniti'), (r'\bvrijeme', 'vreme'), (r'\bvremena', 'vremena'),
+     (r'\bsvijet', 'svet'), (r'\bdvije\b', 'dve'), (r'\bnjegov', 'njegov'), (r'\bvlastitu', 'sopstvenu'), (r'\bmjest', 'mest'), (r'\bmjeseč', 'meseč'), (r'\bmjesec', 'mesec'), (r'\bsedmice', 'nedelje'),
+     (r'\bsedmica', 'nedelja'), (r'ahtjev', 'ahtev'), (r'\b([Kk])lijentic', r'\1lijentkinj')]
+def ekz(t):
+    t = ek(t)
+    for a_, b_ in Z: t = re.sub(a_, b_, t)
+    return t
+
 def rjecnik(k):
     if k == 'sl': return P.SL
     if k == 'bs': return P.BS
     cg = {**P.BS, **P.CG_RAZLIKE}
     if k == 'cg': return cg
-    Z = [(r'\bpodijeli', 'podeli'), (r'\bdijeli', 'deli'), (r'\bcijen', 'cen'), (r'\bCijen', 'Cen'), (r'podsjetnik', 'podsetnik'), (r'\bmobitel', 'telefon'), (r'\bMobitel', 'Telefon'),
-         (r'\bjavit ćemo', 'javićemo'), (r'\bodgovorit ćemo', 'odgovorićemo'), (r'\bprenijeti', 'preneti'), (r'\bzamijeniti', 'zameniti'), (r'\bvrijeme', 'vreme'), (r'\bvremena', 'vremena'),
-         (r'\bsvijet', 'svet'), (r'\bdvije\b', 'dve'), (r'\bnjegov', 'njegov'), (r'\bvlastitu', 'sopstvenu'), (r'\bmjest', 'mest'), (r'\bmjeseč', 'meseč'), (r'\bmjesec', 'mesec'), (r'\bsedmice', 'nedelje')]
-    def ekz(t):
-        t = ek(t)
-        for a_, b_ in Z: t = re.sub(a_, b_, t)
-        return t
     sr = {h: ekz(t) for h, t in cg.items()}
     for h, t in P.SR_RAZLIKE.items(): sr[h] = t
     return sr
@@ -84,6 +86,8 @@ def složi(src, k):
     s = re.sub(r'\b(src|href|poster|srcset)="(?!https?:|#|/|mailto:|tel:|data:|sms:|whatsapp:)([^"]+)"', r'\1="/\2"', s)
     s = re.sub(r'url\((["\']?)(?!https?:|/|data:|#)([^)"\']+)\1\)', r'url(\1/\2\1)', s)
     s = s.replace('/privatnost?lang=en', '/privatnost?lang=en')
+    # odredišne stranice djelatnosti na istom jeziku (alati/djelatnosti.py)
+    s = re.sub(r'href="/(za-[a-z-]+)"', rf'href="/{k}/\1"', s)
     # App Store po zemlji
     s = s.replace('https://apps.apple.com/hr/app/', f'https://apps.apple.com/{trg}/app/')
     # JS: jezik stranice, poruke, prekidač EN vraća na jezik stranice

@@ -10,6 +10,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://bukoteka.hr/za-frizere">
+<link rel="alternate" hreflang="hr" href="https://bukoteka.hr/za-frizere">
+<link rel="alternate" hreflang="sl" href="https://bukoteka.hr/sl/za-frizere">
+<link rel="alternate" hreflang="sr-Latn" href="https://bukoteka.hr/sr/za-frizere">
+<link rel="alternate" hreflang="bs" href="https://bukoteka.hr/bs/za-frizere">
+<link rel="alternate" hreflang="cnr" href="https://bukoteka.hr/cg/za-frizere">
+<link rel="alternate" hreflang="x-default" href="https://bukoteka.hr/za-frizere">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bukoteka">
 <meta property="og:locale" content="hr_HR">
@@ -50,6 +56,8 @@ img{max-width:100%}
 .topnav .links{display:none;gap:4px;margin-right:6px}
 .topnav .links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;transition:background .16s,color .16s}
 .topnav .links a:hover{background:var(--paper);color:var(--ink)}
+.langmenu{position:relative}.langmenu summary{list-style:none;display:grid;place-items:center}.langmenu summary::-webkit-details-marker{display:none}.langmenu summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 0 0 6px;display:inline-block}.langmenu summary{display:inline-flex;align-items:center}
+.langs{position:absolute;right:0;top:calc(100% + 8px);background:var(--paper);box-shadow:var(--sh2);border-radius:16px;list-style:none;margin:0;padding:6px;min-width:180px;z-index:60}.langs a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font:500 14px var(--font)}.langs a:hover,.langs a[aria-current]{background:var(--accent-soft)}
 .lang{border:0;background:var(--paper);box-shadow:var(--sh1);border-radius:999px;padding:6px 12px;font:600 13px var(--font);color:var(--ink);cursor:pointer;min-height:40px;min-width:44px}
 
 /* gumbi */
@@ -148,6 +156,11 @@ section.tight{padding-top:0}
 .ic svg{width:22px;height:22px}
 .ic.teal{background:var(--teal-soft);color:var(--teal)}
 .ic.sage{background:var(--sage);color:#5d7745}
+.ticks.mini{list-style:none;padding:0;margin:4px 0 18px}
+.ticks.mini li+li{margin-top:10px}
+.ticks.mini li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.ticks.mini li:before{content:'✓';flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:12px;font-weight:600;margin-top:2px}
+#mini-web h2{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.035em;margin:0 0 14px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .pills li{background:var(--paper);box-shadow:var(--sh1);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
 .shot{position:relative;justify-self:center;width:min(300px,78vw);margin:0}
@@ -337,8 +350,8 @@ footer .social a:hover{color:var(--ink,inherit)}
     <div class="cta"><a class="btn btn-primary" href="https://app.bukoteka.hr/?utm_source=web&utm_medium=odredisna&utm_campaign=za-frizere"><span class="plus" aria-hidden="true">+</span>Isprobaj 30 dana besplatno</a></div>
     <p class="note">Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računalu, a aplikaciju možeš preuzeti i u trgovini.</p>
     <div class="stores">
-      <a class="badge" href="https://apps.apple.com/hr/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img src="img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"></a>
-      <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img src="img/google-play-hr.png?v=2" alt="Preuzmite na Google Playu"></a>
+      <a class="badge" href="https://apps.apple.com/hr/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img src="/img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"></a>
+      <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img src="/img/google-play-hr.png?v=2" alt="Preuzmite na Google Playu"></a>
     </div>
   </div>
 </section>
@@ -347,7 +360,7 @@ footer .social a:hover{color:var(--ink,inherit)}
     <div>
       <p class="eyebrow">Kako počinješ</p>
       <h2>Usluge su već predložene<span class="dot">.</span></h2>
-      <p class="sub">Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije koraljna boju. Sve možeš promijeniti.</p>
+      <p class="sub">Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije koraljnu boju. Sve možeš promijeniti.</p>
       <ul class="lp-list"><li>Muško šišanje<span>15 min</span></li><li>Žensko šišanje<span>30 min</span></li><li>Feniranje<span>20 min</span></li><li>Šišanje i feniranje<span>50 min</span></li></ul>
     </div>
     <figure class="lp-shot"><img src="/img/app/03-brzi-upis.jpg" width="560" height="1214" loading="lazy" alt="Brzi upis termina za frizerski salon u Bukoteci (testni podaci)"></figure>
