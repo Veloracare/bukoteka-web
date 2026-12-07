@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bukoteka.hr/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://bukoteka.hr/privatnost</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bukoteka.hr/uvjeti</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://bukoteka.hr/podrska</loc><lastmod>2026-11-21</lastmod></url>
@@ -15,28 +11,4 @@
   <url><loc>https://bukoteka.hr/za-groomere</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://bukoteka.hr/za-masazu</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://bukoteka.hr/za-osobne-trenere</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-frizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-barbere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-vulkanizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-groomere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-masazu</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sl/za-osobne-trenere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-frizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-barbere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-vulkanizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-groomere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-masazu</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/sr/za-osobne-trenere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-frizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-barbere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-vulkanizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-groomere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-masazu</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/bs/za-osobne-trenere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-frizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-barbere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-vulkanizere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-groomere</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-masazu</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://bukoteka.hr/cg/za-osobne-trenere</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>

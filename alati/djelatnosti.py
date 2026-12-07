@@ -116,6 +116,7 @@ ALL = [('za-frizere', 'frizeri'), ('za-barbere', 'barberi'), ('za-vulkanizere', 
 
 JEZ = {'hr': ('hr', 'hr_HR', 'hr', ''), 'sl': ('sl', 'sl_SI', 'si', 'sl/'), 'sr': ('sr-Latn', 'sr_RS', 'rs', 'sr/'), 'bs': ('bs', 'bs_BA', 'ba', 'bs/'), 'cg': ('cnr', 'sr_ME', 'me', 'cg/')}
 NEDOSTAJE = set()
+DOM = {j: 'https://bukoteka.hr/' if j == 'hr' else 'https://bukoteka.com/' for j in JEZ}  # SL/SR/BS/CG su na .com (Ivan 7. 12. 2026.)
 def rjecnik(k):
     if k == 'hr': return None
     import prevedi, djelatnosti_prijevodi as DP
@@ -131,13 +132,14 @@ def page(p, k='hr'):
         if D is None: return t
         if t not in D: NEDOSTAJE.add(t); return t
         return D[t]
-    url = f"https://bukoteka.hr/{pre}{p['slug']}"
-    app = f"https://app.bukoteka.hr/?utm_source=web&utm_medium=odredisna&utm_campaign={p['slug']}" + (f"-{k}" if k != 'hr' else '')
+    dom = DOM[k]
+    url = f"{dom}{pre}{p['slug']}"
+    app = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/?utm_source=web&utm_medium=odredisna&utm_campaign={p['slug']}" + (f"-{k}" if k != 'hr' else '')
     ime = T(p['ime'])
-    alt = '\n'.join(f'<link rel="alternate" hreflang="{JEZ[j][0]}" href="https://bukoteka.hr/{JEZ[j][3]}{p["slug"]}">' for j in JEZ) + f'\n<link rel="alternate" hreflang="x-default" href="https://bukoteka.hr/{p["slug"]}">'
+    alt = '\n'.join(f'<link rel="alternate" hreflang="{JEZ[j][0]}" href="{DOM[j]}{JEZ[j][3]}{p["slug"]}">' for j in JEZ) + f'\n<link rel="alternate" hreflang="x-default" href="https://bukoteka.hr/{p["slug"]}">'
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Bukoteka", "item": f"https://bukoteka.hr/{pre}"},
+            {"@type": "ListItem", "position": 1, "name": "Bukoteka", "item": f"{dom}{pre}"},
             {"@type": "ListItem", "position": 2, "name": ime, "item": url}]},
         {"@type": "WebApplication", "name": "Bukoteka", "url": "https://app.bukoteka.hr/", "applicationCategory": "BusinessApplication",
          "operatingSystem": "Web", "inLanguage": lang, "publisher": {"@id": "https://bukoteka.hr/#organization"},

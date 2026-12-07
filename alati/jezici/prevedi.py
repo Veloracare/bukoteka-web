@@ -58,15 +58,20 @@ OSTALO = {  # tekst izvan blokova .hr (maketa rasporeda, djelatnosti): doslovne 
 OSTALO['cg'] = OSTALO['bs']
 OSTALO['sr'] = [('class="sel">sri<b>', 'class="sel">sre<b>'), ('>Barberi i brijačnice</a>', '>Berbernice</a>'), ('>Osobni treneri, joga i pilates</a>', '>Lični treneri, joga i pilates</a>')]
 
+# Ivan 7. 12. 2026. („Preseli na .com”): SL, SR, BS i CG su na bukoteka.com/<jezik>/ (Worker ih dohvaća s ovog repozitorija),
+# hrvatski ostaje na bukoteka.hr. Gumbi „Isprobaj” za SR, BS i CG vode na app.bukoteka.com (D-77).
+COM = 'https://bukoteka.com'
+APP_COM = ('sr', 'bs', 'cg')
+
 def jezicni_izbornik(trenutni):
-    stavke = [('hr', '/', 'HR', 'Hrvatski')] + [(k, f'/{k}/', v[1], v[2]) for k, v in JEZICI.items()]
+    stavke = [('hr', 'https://bukoteka.hr/', 'HR', 'Hrvatski')] + [(k, f'{COM}/{k}/', v[1], v[2]) for k, v in JEZICI.items()]
     cur = ' aria-current="page"'
     li = ''.join(f'<li><a href="{u}" hreflang="{"hr" if k == "hr" else JEZICI[k][0]}"{cur if k == trenutni else ""}>{n} · {o}</a></li>' for k, u, o, n in stavke)
     return li
 
 def hreflang():
     out = ['<link rel="alternate" hreflang="hr" href="https://bukoteka.hr/">']
-    out += [f'<link rel="alternate" hreflang="{v[0]}" href="https://bukoteka.hr/{k}/">' for k, v in JEZICI.items()]
+    out += [f'<link rel="alternate" hreflang="{v[0]}" href="{COM}/{k}/">' for k, v in JEZICI.items()]
     out += ['<link rel="alternate" hreflang="x-default" href="https://bukoteka.hr/">']
     return '\n'.join(out)
 
@@ -79,8 +84,8 @@ def složi(src, k):
         s = s[:a] + D[t] + s[b:]
     if nedostaje: sys.exit(f'{k}: nedostaje prijevod za:\n  ' + '\n  '.join(sorted(set(nedostaje))))
     s = s.replace('<html lang="hr">', f'<html lang="{lang}">', 1)
-    s = s.replace('<link rel="canonical" href="https://bukoteka.hr/">', f'<link rel="canonical" href="https://bukoteka.hr/{k}/">', 1)
-    s = re.sub(r'(<meta property="og:url" content=")https://bukoteka.hr/(")', rf'\1https://bukoteka.hr/{k}/\2', s)
+    s = s.replace('<link rel="canonical" href="https://bukoteka.hr/">', f'<link rel="canonical" href="{COM}/{k}/">', 1)
+    s = re.sub(r'(<meta property="og:url" content=")https://bukoteka.hr/(")', rf'\1{COM}/{k}/\2', s)
     s = re.sub(r'(<meta property="og:locale" content=")[^"]*(")', rf'\1{loc}\2', s)
     # relativne putanje → apsolutne
     s = re.sub(r'\b(src|href|poster|srcset)="(?!https?:|#|/|mailto:|tel:|data:|sms:|whatsapp:)([^"]+)"', r'\1="/\2"', s)
@@ -88,6 +93,7 @@ def složi(src, k):
     s = s.replace('/privatnost?lang=en', '/privatnost?lang=en')
     # odredišne stranice djelatnosti na istom jeziku (alati/djelatnosti.py)
     s = re.sub(r'href="/(za-[a-z-]+)"', rf'href="/{k}/\1"', s)
+    if k in APP_COM: s = re.sub(r'https://app\.bukoteka\.hr(?!/api/)', 'https://app.bukoteka.com', s)
     # App Store po zemlji
     s = s.replace('https://apps.apple.com/hr/app/', f'https://apps.apple.com/{trg}/app/')
     # JS: jezik stranice, poruke, prekidač EN vraća na jezik stranice
