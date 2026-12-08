@@ -205,7 +205,7 @@ def page(p, k='hr'):
       <p class="sub">{e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije"))} {e(T(p['tema']))} {e(T("boju. Sve možeš promijeniti."))}</p>
       <ul class="lp-list">{usl}</ul>
     </div>
-    <figure class="lp-shot"><img src="/img/app/{p['shot'][0]}.jpg" width="560" height="1214" loading="lazy" alt="{e(T(p['shot'][1]))}"></figure>
+    <figure class="lp-shot"><img src="/img/app/{p['shot'][0]}.jpg?v=3" width="560" height="1214" loading="lazy" alt="{e(T(p['shot'][1]))}"></figure>
   </div>
 </section>
 <section class="tight">
