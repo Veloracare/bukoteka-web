@@ -52,7 +52,9 @@
 @supports (animation-timing-function:linear(0,1)){:root{--spring:linear(0,0.079,0.259,0.472,0.672,0.836,0.955,1.031,1.071,1.083,1.079,1.064,1.047,1.03,1.016,1.005,0.998,0.994,0.993,0.993,0.994,0.996,0.997,0.999,1)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:clip}
+html{overflow-x:clip}
+strong,b{font-weight:600}
 h1,h2,h3,.h1{font-family:var(--font);font-weight:600;color:var(--ink)}
 a{color:var(--teal)}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-strong);outline-offset:3px}
@@ -60,7 +62,7 @@ img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
 
 /* zaglavlje */
-.top{position:sticky;top:0;z-index:20;background:#f6f3f0d9;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.top{position:sticky;top:0;z-index:20;background:#f6f3f0;border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .top.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 20px -16px #2a2b3040}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px;font:600 26px var(--font);letter-spacing:-1px}
@@ -100,7 +102,7 @@ h2 .dot{color:var(--accent-strong)}
 .note{font-size:13px;color:var(--muted);margin:14px 0 0}
 
 /* hero */
-.hero{position:relative;padding:36px 0 56px;isolation:isolate}
+.hero{position:relative;padding:36px 0 56px;isolation:isolate;overflow-x:clip}
 .hero>.wrap{display:grid;gap:40px;align-items:center}
 .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:-1}
 .blob.b1{width:420px;height:420px;background:var(--accent);top:-120px;right:-140px;animation:drift 18s ease-in-out infinite alternate}
@@ -123,6 +125,47 @@ h2 .dot{color:var(--accent-strong)}
 .stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}.stores .soon.ready:before{background:#3f9d6b;animation:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #e0a94a80}70%{box-shadow:0 0 0 8px #e0a94a00}100%{box-shadow:0 0 0 0 #e0a94a00}}
 [lang=en] .stores .hr,html:not([lang=en]) .stores .en{display:none}
+
+/* vizitka P1 */
+.checks{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--ink)}
+.checks li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.linkcta{display:inline-block;margin-top:12px;font-weight:600;color:var(--ink)}
+#za-koga{padding:28px 0 8px}
+#za-koga h2{margin:4px 0 14px}
+.pills.djel a.more{background:transparent;color:var(--muted)}
+@media (max-width:400px){.brand{font-size:22px;gap:8px}.brandicon{width:30px;height:30px}.topnav{gap:6px}.top .btn-small{padding-left:12px;padding-right:12px}}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:18px;padding:14px 16px;padding-bottom:calc(14px + env(safe-area-inset-bottom));font-weight:600;box-shadow:var(--sh2);transform:translateY(140%);transition:transform .35s var(--ease)}
+.stickycta small{font-weight:400;opacity:.8}
+.stickycta.on{transform:none}
+@media (max-width:719px){.stickycta{display:flex}.stage{min-height:460px}.top .btn-small .long{display:none}}
+@media (min-width:720px){.top .btn-small .short{display:none}}
+[lang=en] .stickycta .hr,html:not([lang=en]) .stickycta .en{display:none}
+
+/* vizitka P2 */
+.g3{display:grid;gap:16px}
+@media (min-width:720px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pain{padding:22px}
+.pain .q{margin:0 0 10px;font-weight:600;color:var(--muted);font-size:15px}
+.pain .q:before{content:'“';color:var(--accent-strong)}
+.pain h3{margin:0 0 6px;font-size:19px}
+.pain p{margin:0;color:var(--muted)}
+.mini3{margin-top:28px}
+.mini3 .card{padding:22px}
+.mini3 h3{margin:10px 0 6px;font-size:18px}
+.mini3 p{margin:0;color:var(--muted);font-size:15px}
+.flow{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px;counter-reset:f}
+.flow li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.flow li:before{content:counter(f);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-weight:600}
+.subhead{margin:26px 0 8px;font-size:20px}
+#video .videos{grid-template-columns:minmax(0,1fr)!important;max-width:620px;margin-left:auto;margin-right:auto}
+#video .more-video,#video .note{max-width:620px;margin-left:auto;margin-right:auto}
+.more-video{margin-top:16px}
+.more-video summary{cursor:pointer;font-weight:600}
+.more-video .videobox{margin-top:14px;max-width:420px}
+.nofine{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:15px}
+.nofine li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.offer .cta{margin-top:auto;padding-top:16px}
+@media (max-width:719px){.contact .wa{order:-1}#online .shot.d2{display:none}}
 
 /* telefon */
 .stage{position:relative;display:grid;place-items:center;min-height:560px}
@@ -354,12 +397,13 @@ footer .social a:hover{color:var(--ink,inherit)}
       <nav class="links" aria-label="Navigacija">
         <a href="#sto-radi"><span class="hr">Šta radi</span><span class="en">Features</span></a>
         <a href="#video">Video</a>
-        <a href="#ponude"><span class="hr">Paketi</span><span class="en">Plans</span></a>
+        <a href="#ponude"><span class="hr">Cene</span><span class="en">Pricing</span></a>
         <a href="#pitanja"><span class="hr">Pitanja</span><span class="en">FAQ</span></a>
+        <a href="#kontakt"><span class="hr">Kontakt</span><span class="en">Contact</span></a>
       </nav>
       <details class="langmenu"><summary class="lang" aria-label="Jezik / Language">SR</summary><ul class="langs"><li><a href="https://bukoteka.hr/" hreflang="hr">Hrvatski · HR</a></li><li><a href="https://bukoteka.com/sl/" hreflang="sl">Slovenščina · SL</a></li><li><a href="https://bukoteka.com/sr/" hreflang="sr-Latn" aria-current="page">Srpski · SR</a></li><li><a href="https://bukoteka.com/bs/" hreflang="bs">Bosanski · BS</a></li><li><a href="https://bukoteka.com/cg/" hreflang="cnr">Crnogorski · CG</a></li></ul></details>
       <button class="lang" type="button" id="langBtn" aria-label="Switch to English">EN</button>
-      <a class="btn btn-accent btn-small" href="#kontakt"><span class="hr">Kontakt</span><span class="en">Contact</span></a>
+      <a class="btn btn-accent btn-small" href="https://app.bukoteka.com/"><span class="hr"><span class="short">Isprobaj</span><span class="long">Isprobaj besplatno</span></span><span class="en"><span class="short">Try it</span><span class="long">Try for free</span></span></a>
     </div>
   </div>
 </header>
@@ -370,27 +414,21 @@ footer .social a:hover{color:var(--ink,inherit)}
   <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
   <div class="wrap">
     <div>
-      <p class="eyebrow"><span class="hr">Raspored za salone i male uslužne delatnosti</span><span class="en">Scheduling for salons and small service businesses</span></p>
+      <p class="eyebrow"><span class="hr">Za frizere, kozmetičare, berbere, masažu i sve koji rade po terminima</span><span class="en">For hair and beauty salons, barbers, massage and everyone who works by appointment</span></p>
       <h1 class="hr">Svi termini <em>na jednom mestu.</em></h1>
       <p class="h1 en" role="heading" aria-level="1">Every appointment <em>in its place.</em></p>
-      <p class="lead lead-m hr">Raspored za tvoj salon. Upiši termin nakon poziva ili dozvoli klijentima da sami zakažu.</p>
-      <p class="lead lead-m en">A schedule for your business. Add an appointment after a call, or let clients book by themselves.</p>
-      <p class="lead lead-d hr">Bukoteka je jednostavan raspored termina za frizere, kozmetičare, salone za nokte, berbernice, masažu i druge uslužne delatnosti. Termine upisuješ sam nakon poziva, a po želji klijenti mogu i sami zakazati preko linka.</p>
-      <p class="lead lead-d en">Bukoteka is a simple appointment schedule for hair and beauty salons, nail studios, barbers, massage and other service businesses. Add appointments yourself after a call, or let clients book through a link.</p>
+      <p class="lead hr"><strong>Raspored termina i online zakazivanje</strong> za tvoj salon ili radnju. Termin upišeš u par dodira, a klijenti mogu i sami zakazati. Ti potvrđuješ.</p>
+      <p class="lead en"><strong>Appointment schedule and online booking</strong> for your salon or business. Add an appointment in a few taps, or let clients book themselves. You confirm.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://app.bukoteka.com/"><span class="plus" aria-hidden="true">+</span><span class="hr">Isprobaj 30 dana besplatno</span><span class="en">Try free for 30 days</span></a>
-        <a class="btn btn-light" href="#video"><span class="hr">Pogledaj kako radi (1 min)</span><span class="en">See how it works (1 min)</span></a>
-      </div>
-      <p class="note hr">Prvih 30 dana besplatno, ne treba ti bankovna kartica. Radi u pregledniku na telefonu i računaru, uz internet vezu.</p>
-      <p class="note en">First 30 days free, no bank card needed. Works in the browser on phone and computer, with an internet connection.</p>
+        </div>
+      <ul class="checks hr"><li>30 dana besplatno, bez kartice</li><li>iPhone, Android i preglednik</li><li>Pomoć na WhatsAppu</li></ul>
+      <ul class="checks en"><li>30 days free, no card</li><li>iPhone, Android and browser</li><li>Help on WhatsApp</li></ul>
+      <a class="linkcta hr" href="#video">▶ Pogledaj kako radi (1 min)</a><a class="linkcta en" href="#video">▶ See how it works (1 min)</a>
       <div class="stores" id="trgovine">
         <a class="badge" href="https://apps.apple.com/rs/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img class="hr" src="/img/app-store-hr.svg?v=2" alt="Preuzmi u App Storeu"><img class="en" src="/img/app-store-en.svg?v=2" alt="Download on the App Store"></a>
         <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img class="hr" src="/img/google-play-hr.png?v=2" alt="Preuzmi na Google Playu"><img class="en" src="/img/google-play-en.png?v=2" alt="Get it on Google Play"></a>
-        <p class="soon ready hr">Aplikacija je u App Storeu za iPhone i na Google Playu za Android.</p>
-        <p class="soon ready en">The app is on the App Store for iPhone and on Google Play for Android.</p>
       </div>
-      <p class="note who-m hr">Za frizere, kozmetičare, salone za nokte, berbernice, masažu, grooming salone, vulkanizere, trenere i druge uslužne delatnosti.</p>
-      <p class="note who-m en">For hair and beauty salons, nail studios, barbers, massage, pet groomers, tyre shops, trainers and other service businesses.</p>
     </div>
 
     <div class="stage" aria-hidden="true">
@@ -420,6 +458,16 @@ footer .social a:hover{color:var(--ink,inherit)}
   </div>
 </div>
 
+<!-- ZA KOGA -->
+<section id="za-koga">
+  <div class="wrap">
+    <p class="eyebrow"><span class="hr">Za koga je Bukoteka</span><span class="en">Who it is for</span></p>
+    <h2 class="hr">Za sve koji rade po terminima<span class="dot">.</span></h2>
+    <h2 class="en">For everyone who works by appointment<span class="dot">.</span></h2>
+    <ul class="pills djel"><li><a href="/sr/za-frizere">Frizeri</a></li><li><a href="/sr/za-kozmeticare">Kozmetičari</a></li><li><a href="/sr/za-nokte">Saloni za nokte</a></li><li><a href="/sr/za-barbere">Berbernice</a></li><li><a href="/sr/za-masazu">Masaža i wellness</a></li><li><a href="/sr/za-osobne-trenere">Lični treneri, joga i pilates</a></li><li><a href="/sr/za-groomere">Grooming saloni</a></li><li><a href="/sr/za-vulkanizere">Vulkanizeri</a></li><li><a class="more" href="#kontakt"><span class="hr">+ i druge uslužne delatnosti</span><span class="en">+ other service businesses</span></a></li></ul>
+  </div>
+</section>
+
 <div class="ticker" aria-hidden="true">
   <ul class="hr">
     <li>Prvih 30 dana besplatno, ne treba ti bankovna kartica</li><li>Praznici već upisani</li><li>Online zakazivanje</li><li>Mini web stranica salona</li><li>Više zaposlenih</li><li>6 jezika: HR, SL, SR, BS, CG, EN</li><li>Uvoz iz Excela</li><li>Logo i slika salona</li><li>Telefon, tablet i računar</li><li>Bez reklama</li>
@@ -431,45 +479,58 @@ footer .social a:hover{color:var(--ink,inherit)}
   </ul>
 </div>
 
+<!-- PROBLEM -->
+<section id="problem" class="tight">
+  <div class="wrap">
+    <p class="eyebrow reveal"><span class="hr">Zvuči poznato?</span><span class="en">Sound familiar?</span></p>
+    <h2 class="reveal hr">Manje poziva usred posla. Manje poruka na pet mesta<span class="dot">.</span></h2>
+    <h2 class="reveal en">Fewer calls mid-appointment. Fewer messages in five places<span class="dot">.</span></h2>
+    <div class="g3" style="margin-top:22px">
+      <div class="card pain reveal"><p class="q hr">Klijent zove dok radiš.</p><p class="q en">A client calls while you're working.</p>
+        <h3 class="hr">Upišeš termin kad stigneš</h3><h3 class="en">Add it when you have a moment</h3>
+        <p class="hr">U par dodira, tačno na minutu. Raspored ti odmah pokaže šta je slobodno.</p><p class="en">In a few taps, to the minute. The schedule shows you right away what's free.</p></div>
+      <div class="card pain reveal d1"><p class="q hr">Termini u svesci, porukama i glavi.</p><p class="q en">Appointments in a notebook, in messages, in your head.</p>
+        <h3 class="hr">Sve na jednom rasporedu</h3><h3 class="en">Everything on one schedule</h3>
+        <p class="hr">Za tebe i zaposlene, na telefonu, tabletu i računaru. Praznici su već upisani.</p><p class="en">For you and your staff, on phone, tablet and computer. Public holidays are built in.</p></div>
+      <div class="card pain reveal d2"><p class="q hr">„Imaš li slobodno sutra?”</p><p class="q en">“Are you free tomorrow?”</p>
+        <h3 class="hr">Klijenti sami vide slobodne termine</h3><h3 class="en">Clients see free times themselves</h3>
+        <p class="hr">Pošalju zahtev preko tvog linka, a ti ga potvrdiš jednim dodirom.</p><p class="en">They send a request through your link, and you confirm it with one tap.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ŠTO RADI -->
 <section id="sto-radi">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="hr">Šta Bukoteka radi</span><span class="en">What Bukoteka does</span></p>
     <h2 class="reveal hr">Sve za termine, na jednom mestu<span class="dot">.</span></h2>
     <h2 class="reveal en">Everything for appointments, in one place<span class="dot">.</span></h2>
-    <p class="sub reveal hr">Ono što ti treba za vođenje termina, bez sveske i dugog traženja slobodnog vremena.</p>
-    <p class="sub reveal en">What you need to manage appointments, without a paper diary or hunting for free time.</p>
 
-    <div class="feature">
+    <div class="feature" style="margin-top:28px">
       <div class="text reveal">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4"/></svg></div>
         <h3 class="hr">Raspored</h3><h3 class="en">Schedule</h3>
-        <p class="hr">Usluge i trajanja, radno vreme, dnevne pauze, slobodni dani i državni praznici na jednom mestu. Praznici su već upisani za Srbiju, Bosnu i Hercegovinu (Federacija BiH i Republika Srpska), Crnu Goru, Hrvatsku i Sloveniju.</p>
-        <p class="en">Services and durations, opening hours, daily breaks, days off and public holidays in one place. Public holidays are built in for Croatia, Slovenia, Bosnia and Herzegovina, Serbia and Montenegro.</p>
-        <ul class="pills hr"><li>dnevni pregled</li><li>dve nedelje na dlanu</li><li>praznici već upisani</li></ul>
-        <ul class="pills en"><li>day view</li><li>two weeks at a glance</li><li>holidays built in</li></ul>
+        <p class="hr">Usluge i trajanja, radno vreme, pauze i slobodni dani na jednom mestu. Dodirni prazno mesto, izaberi uslugu i klijenta i termin je upisan. Državni praznici su već upisani za Srbiju, Bosnu i Hercegovinu (Federacija BiH i Republika Srpska), Crnu Goru, Hrvatsku i Sloveniju.</p>
+        <p class="en">Services and durations, opening hours, breaks and days off in one place. Tap an empty slot, choose a service and a client, and the appointment is in. Public holidays are built in for Croatia, Slovenia, Bosnia and Herzegovina, Serbia and Montenegro.</p>
+        <ul class="pills hr"><li>dnevni pregled</li><li>dve nedelje na dlanu</li><li>ponavljajući termini</li><li>praznici već upisani</li></ul>
+        <ul class="pills en"><li>day view</li><li>two weeks at a glance</li><li>repeating appointments</li><li>holidays built in</li></ul>
       </div>
       <figure class="shot reveal d1"><div class="frame"><img src="/img/app/02-raspored-satnica.jpg?v=3" width="560" height="1214" loading="lazy" alt="Raspored u Bukoteci: dnevni pregled s terminima (testni podaci)"></div></figure>
     </div>
 
-    <div class="feature flip">
-      <div class="text reveal">
-        <div class="ic teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h3 class="hr">Brzi upis</h3><h3 class="en">Quick entry</h3>
-        <p class="hr">Dodirni prazno mesto u rasporedu, izaberi uslugu i klijenta. Vreme početka možeš podesiti na bilo koju minutu.</p>
-        <p class="en">Tap an empty slot, choose a service and a client. The start time can be set to any minute.</p>
-      </div>
-      <figure class="shot teal cropped reveal d1"><div class="frame"><img src="/img/app/05-detalji-termina-poziv.jpg?v=3" width="560" height="1214" loading="lazy" alt="Detalji termina s dugmetom za poziv (testni podaci)"></div></figure>
-    </div>
-
-    <div class="feature">
-      <div class="text reveal">
-        <div class="ic sage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>
-        <h3 class="hr">Klijenti</h3><h3 class="en">Clients</h3>
-        <p class="hr">Ime i telefon, sačuvani klijenti, izbor kontakta na podržanim telefonima ili uvoz .vcf kontakta. Postojeći spisak usluga i klijenata preneseš iz Excela ili tabele u jednom koraku.</p>
-        <p class="en">Name and phone, saved clients, contact picker on supported phones or .vcf contact import. Bring your existing list of services and clients over from Excel or a spreadsheet in one step.</p>
-      </div>
-      <figure class="shot sage cropped reveal d1"><div class="frame"><img src="/img/app/06-spremljeni-klijenti.jpg?v=3" width="560" height="1214" loading="lazy" alt="Sačuvani klijenti (izmišljena imena)"></div></figure>
+    <div class="g3 mini3">
+      <div class="card reveal"><div class="ic teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
+        <h3 class="hr">Javi klijentu jednim dodirom</h3><h3 class="en">Message the client in one tap</h3>
+        <p class="hr">Poruka s datumom, vremenom i uslugom je spremna čim upišeš termin. Šalješ je WhatsAppom ili SMS-om sa svog broja, bez naplate po poruci.</p>
+        <p class="en">A message with date, time and service is ready as soon as you add the appointment. Send it by WhatsApp or SMS from your own number, with no per-message fees.</p></div>
+      <div class="card reveal d1"><div class="ic sage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.8-3.4 3.4-5.2 6.5-5.2s5.7 1.8 6.5 5.2M15.5 15c2.6 0 4.5 1.5 5.5 4"/></svg></div>
+        <h3 class="hr">Više zaposlenih</h3><h3 class="en">Several staff members</h3>
+        <p class="hr">Svako ima svoj raspored i svoju prijavu, a ti vidiš sve.</p>
+        <p class="en">Everyone has their own schedule and login, and you see it all.</p></div>
+      <div class="card reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></div>
+        <h3 class="hr">Cenovnik s fotografije</h3><h3 class="en">Price list from a photo</h3>
+        <p class="hr">Uslikaj cenovnik ili ga zalepi iz Excela, a usluge, trajanja i cene se upišu same. Klijente preneseš iz kontakata ili tabele.</p>
+        <p class="en">Snap your price list or paste it from Excel, and services, durations and prices fill in by themselves. Bring clients over from contacts or a spreadsheet.</p></div>
     </div>
   </div>
 </section>
@@ -480,38 +541,30 @@ footer .social a:hover{color:var(--ink,inherit)}
     <div class="online reveal">
       <span class="glow" aria-hidden="true"></span>
       <p class="eyebrow">Bukoteka Online</p>
-      <h2 class="hr">Klijenti zakazuju i sami<span class="dot">.</span></h2>
-      <h2 class="en">Clients can also book themselves<span class="dot">.</span></h2>
+      <h2 class="hr">Klijenti zakazuju sami. Ti potvrđuješ<span class="dot">.</span></h2>
+      <h2 class="en">Clients book themselves. You confirm<span class="dot">.</span></h2>
       <div class="pair">
         <div>
-          <p class="sub hr">Sve iz paketa Bukoteka, uz sopstvenu stranicu salona koja ti može zameniti web stranicu. Link deliš na društvenim mrežama i na Google profilu firme.</p>
-          <p class="sub en">Everything in Bukoteka, plus your own salon page that can replace a website. Share the link on social media and your Google Business Profile.</p>
-          <ul class="ticks hr"><li>klijentu ne treba nalog</li><li>ti određuješ pravila izmene i otkazivanja</li><li>online zakazivanje uključuješ i isključuješ u Podešavanjima</li><li>mini web stranica salona: logo, naslovna slika, opis, cene, telefon, Instagram i Google Maps pin</li><li>traka za zakazivanje na tvojoj web stranici</li></ul>
-          <ul class="ticks en"><li>clients don't need an account</li><li>you set the change and cancellation rules</li><li>turn online booking on or off in Settings</li><li>a mini website for your salon: logo, cover image, description, prices, phone, Instagram and Google Maps pin</li><li>a booking bar for your website</li></ul>
+          <ol class="flow hr">
+            <li><span>Klijent otvori tvoj link: s Instagrama, Google profila ili iz poruke.</span></li>
+            <li><span>Izabere uslugu, osobu i slobodan termin. Ne treba mu nalog.</span></li>
+            <li><span>Zahtev ti stigne u aplikaciju, a ti ga potvrdiš ili odbiješ. Dok zahtev čeka, taj termin niko drugi ne može uzeti.</span></li>
+          </ol>
+          <ol class="flow en">
+            <li><span>The client opens your link: from Instagram, your Google profile or a message.</span></li>
+            <li><span>They pick a service, a person and a free time. No account needed.</span></li>
+            <li><span>The request arrives in your app, and you confirm or decline. While it waits, nobody else can take that time.</span></li>
+          </ol>
+          <p class="hr">Nijedan termin ne odgovara? Klijent se upiše na <strong>listu čekanja</strong>, a ti mu javiš kad se termin oslobodi. Pravila izmene i otkazivanja određuješ ti.</p>
+          <p class="en">No time suits them? The client joins the <strong>waiting list</strong>, and you let them know when a slot opens. You set the change and cancellation rules.</p>
+          <h3 class="subhead hr">Nemaš web stranicu? Ne treba ti.</h3>
+          <h3 class="subhead en">No website? You don't need one.</h3>
+          <ul class="ticks mini hr"><li>tvoj logo, naslovna slika i kratak opis</li><li>usluge s cenama i trajanjem</li><li>telefon, Instagram i adresa s Google Maps pinom</li><li>već imaš web stranicu? dodaš traku za zakazivanje</li></ul>
+          <ul class="ticks mini en"><li>your logo, cover image and a short description</li><li>services with prices and duration</li><li>phone, Instagram and address with a Google Maps pin</li><li>already have a website? add the booking bar</li></ul>
         </div>
-        <figure class="shot cropped reveal d1"><div class="frame"><img src="/img/app/11-javna-stranica-usluge.jpg?v=3" width="560" height="1214" loading="lazy" alt="Javna stranica salona za online zakazivanje (testni podaci)"></div></figure>
-        <figure class="shot cropped reveal d2"><div class="frame"><img src="/img/app/09-online-postavke.jpg?v=3" width="560" height="1214" loading="lazy" alt="Podešavanja online zakazivanja"></div></figure>
+        <figure class="shot cropped reveal d1"><div class="frame"><img src="/img/app/12-mini-web-salona.jpg?v=3" width="560" height="1214" loading="lazy" alt="Mini web stranica salona u Bukoteci (izmišljeni salon)"></div></figure>
+        <figure class="shot cropped reveal d2"><div class="frame"><img src="/img/app/11-javna-stranica-usluge.jpg?v=3" width="560" height="1214" loading="lazy" alt="Izbor usluge na stranici salona (testni podaci)"></div></figure>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- MINI WEB -->
-<section id="mini-web" class="tight">
-  <div class="wrap">
-    <div class="feature">
-      <div class="text reveal">
-        <p class="eyebrow"><span class="hr">Novo · mini web stranica</span><span class="en">New · mini website</span></p>
-        <h2 class="hr">Nemaš web stranicu? Ne treba ti<span class="dot">.</span></h2>
-        <h2 class="en">No website? You don't need one<span class="dot">.</span></h2>
-        <p class="hr">Uz Bukoteku Online salon dobija svoju stranicu. Klijent na njoj vidi sve bitno o salonu i odmah zakaže termin, bez poziva i poruka.</p>
-        <p class="en">With Bukoteka Online your salon gets its own page. Clients see everything that matters and book straight away, with no calls or messages.</p>
-        <ul class="ticks mini hr"><li>tvoj logo i naslovna slika</li><li>kratak opis salona</li><li>usluge s cenama i trajanjem</li><li>telefon, Instagram i web</li><li>adresa s Google Maps pinom</li><li>zakazivanje u nekoliko dodira, bez naloga</li></ul>
-        <ul class="ticks mini en"><li>your logo and cover image</li><li>a short description of your salon</li><li>services with prices and duration</li><li>phone, Instagram and website</li><li>address with a Google Maps pin</li><li>booking in a few taps, no account needed</li></ul>
-        <p class="hr">Link staviš u Instagram bio, na Google profil firme ili ga pošalješ porukom. Već imaš web stranicu? Na nju dodaš traku za zakazivanje.</p>
-        <p class="en">Put the link in your Instagram bio or Google Business Profile, or send it in a message. Already have a website? Add the booking bar to it.</p>
-      </div>
-      <figure class="shot reveal d1"><div class="frame"><img src="/img/app/12-mini-web-salona.jpg?v=3" width="560" height="1214" loading="lazy" alt="Mini web stranica salona u Bukoteci: naslovna slika, logo, opis, adresa s mapom, telefon i Instagram (izmišljeni salon)"></div></figure>
     </div>
   </div>
 </section>
@@ -532,111 +585,78 @@ footer .social a:hover{color:var(--ink,inherit)}
           </video>
         </figure>
       </div>
-      <!-- UPUTE (video odobren, odluka D-42) -->
-      <div class="card vcard reveal d1" id="upute">
-        <h3 class="hr">Kako se koristi Bukoteka</h3><h3 class="en">How to use Bukoteka</h3>
-        <p class="hr">Devet kratkih koraka u aplikaciji, od podešavanja usluga i mini web stranice salona do potvrde online termina. S glasom i naslovima koraka (na hrvatskom).</p>
-        <p class="en">Nine short steps in the app, from setting up services and your salon's mini website to confirming an online booking. Croatian voice-over, with step titles on screen.</p>
-        <figure class="videobox">
-          <video controls preload="none" playsinline poster="/video/bukoteka-kako-se-koristi-poster.jpg?v=g4" aria-label="Kako se koristi Bukoteka">
-            <source src="/video/bukoteka-kako-se-koristi.mp4?v=g5" type="video/mp4">
-          </video>
-        </figure>
-      </div>
     </div>
-    <p class="note hr">Videi se ne pokreću automatski. Prikazani podaci su testni (izmišljeni salon i klijenti).</p>
-    <p class="note en">The videos do not play automatically. All data shown is test data (a fictional salon and clients).</p>
-  </div>
-</section>
-
-<!-- DVIJE PONUDE -->
-<!-- NAPOMENA: odluka D-13 kaže jedan paket s uključenim online rezervacijama. Struktura s dva paketa i cijene ostaju dok Ivan ne odobri izmjenu. -->
-<section id="ponude" class="tight">
-  <div class="wrap">
-    <p class="eyebrow reveal"><span class="hr">Paketi</span><span class="en">Plans</span></p>
-    <h2 class="reveal hr">Dva paketa<span class="dot">.</span></h2><h2 class="reveal en">Two plans<span class="dot">.</span></h2>
-    <p class="sub reveal hr">Biraš da li ćeš termine upisivati samo ti ili ćeš klijentima dati i link za zakazivanje.</p>
-    <p class="sub reveal en">Choose whether only you add appointments, or clients can also book through a link.</p>
-    <div class="grid g2">
-      <div class="card offer reveal">
-        <span class="tag">Bukoteka</span>
-        <h3 class="hr">Ti upisuješ termine</h3><h3 class="en">You add the appointments</h3>
-        <p class="hr">Za salone koji se dogovaraju telefonom ili porukom. Nakon razgovora termin upišeš u nekoliko dodira.</p>
-        <p class="en">For businesses that book by phone or message. After the call, add the appointment in a few taps.</p>
-        <ul class="hr"><li>raspored, usluge, radno vreme i pauze</li><li>klijenti i brzi upis</li><li>6 jezika, praznici za 5 zemalja</li><li>uvoz usluga i klijenata iz Excela</li></ul>
-        <ul class="en"><li>schedule, services, hours and breaks</li><li>clients and quick entry</li><li>6 languages, holidays for 5 countries</li><li>import services and clients from Excel</li></ul>
-        <p class="price"><b>6 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ili 60 € godišnje (2 meseca gratis)</small><small class="en">or €60 per year (2 months free)</small></p>
-      </div>
-      <div class="card offer hl reveal d1">
-        <span class="tag">Bukoteka Online</span>
-        <h3 class="hr">Klijenti zakazuju i sami</h3><h3 class="en">Clients can also book themselves</h3>
-        <p class="hr">Sve iz paketa Bukoteka, uz sopstvenu stranicu salona koja ti može zameniti web stranicu. Link deliš na društvenim mrežama i na Google profilu firme.</p>
-        <p class="en">Everything in Bukoteka, plus your own salon page that can replace a website. Share the link on social media and your Google Business Profile.</p>
-        <ul class="hr"><li>klijentu ne treba nalog</li><li>ti određuješ pravila izmene i otkazivanja</li><li>online zakazivanje uključuješ i isključuješ u Podešavanjima</li><li>mini web stranica salona: logo, naslovna slika, opis, cene, telefon, Instagram i Google Maps pin</li><li>traka za zakazivanje na tvojoj web stranici</li></ul>
-        <ul class="en"><li>clients don't need an account</li><li>you set the change and cancellation rules</li><li>turn online booking on or off in Settings</li><li>a mini website for your salon: logo, cover image, description, prices, phone, Instagram and Google Maps pin</li><li>a booking bar for your website</li></ul>
-        <p class="price"><b>10 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ili 100 € godišnje (2 meseca gratis)</small><small class="en">or €100 per year (2 months free)</small></p>
-      </div>
-    </div>
-    <div class="cta cta-center reveal"><a class="btn btn-primary" href="https://app.bukoteka.com/"><span class="plus" aria-hidden="true">+</span><span class="hr">Isprobaj 30 dana besplatno</span><span class="en">Try free for 30 days</span></a></div>
-    <p class="note note-center hr">Cene su konačne: Velora nije u sistemu PDV-a. Prvih 30 dana besplatno. Bez upisa podataka za plaćanje.</p>
-    <p class="note note-center en">Prices are final: Velora is not registered for VAT. The first 30 days are free. No payment details required.</p>
-  </div>
-</section>
-
-<!-- PROBA -->
-<section id="proba" class="tight">
-  <div class="wrap">
-    <div class="trial reveal">
-      <div class="big" aria-hidden="true">30</div>
-      <div>
-        <h2 class="hr">30 dana besplatno<span class="dot">.</span></h2><h2 class="en">30 days free<span class="dot">.</span></h2>
-        <p class="hr">Probni period počinje kad otvoriš svoj salon u aplikaciji i traje 30 dana.</p>
-        <p class="en">The trial starts when you set up your business in the app and lasts 30 days.</p>
-        <ul class="hr">
-          <li><strong>Ne treba ti bankovna kartica</strong> i nema automatske naplate.</li>
-          <li>Nakon probnog perioda i dalje možeš pregledati i izvesti svoje podatke.</li>
-          <li>Za nove upise i izmene potrebna je pretplata.</li>
-        </ul>
-        <ul class="en">
-          <li><strong>No bank card needed</strong> and no automatic charge.</li>
-          <li>After the trial you can still view and export your data.</li>
-          <li>New entries and changes require a subscription.</li>
-        </ul>
-      </div>
-    </div>
+    <details class="more-video reveal" id="upute">
+      <summary><span class="hr">Uputstvo korak po korak (77 s, na hrvatskom): od podešavanja do potvrde online termina</span><span class="en">Step-by-step guide (77 s): from setup to confirming an online booking</span></summary>
+      <figure class="videobox">
+        <video controls preload="none" playsinline poster="/video/bukoteka-kako-se-koristi-poster.jpg?v=g4" aria-label="Kako se koristi Bukoteka">
+          <source src="/video/bukoteka-kako-se-koristi.mp4?v=g5" type="video/mp4">
+        </video>
+      </figure>
+    </details>
+    <p class="note hr">Prikazani podaci su testni (izmišljeni salon i klijenti).</p>
+    <p class="note en">All data shown is test data (a fictional salon and clients).</p>
   </div>
 </section>
 
 <!-- KAKO RADI -->
 <section id="kako">
   <div class="wrap">
-    <p class="eyebrow reveal"><span class="hr">Kako počinješ</span><span class="en">How it works</span></p>
+    <p class="eyebrow reveal"><span class="hr">Kako počinješ</span><span class="en">How to start</span></p>
     <h2 class="reveal hr">Tri koraka do prvog termina<span class="dot">.</span></h2><h2 class="reveal en">Three steps to your first appointment<span class="dot">.</span></h2>
-    <p class="sub reveal hr">Kratak vodič u aplikaciji provede te kroz prve korake. Možeš ga preskočiti i ponovo pokrenuti.</p>
-    <p class="sub reveal en">A short guide in the app walks you through the first steps. You can skip it and run it again later.</p>
     <ol class="steps">
-      <li class="card reveal"><h3 class="hr">Prijavi se</h3><h3 class="en">Sign in</h3>
-        <p class="hr">Otvori Bukoteku i prijavi se Google nalogom, e-mailom i lozinkom ili, na iPhoneu, Apple nalogom. Svaki salon ima svoj odvojeni nalog.</p>
-        <p class="en">Open Bukoteka and sign in with Google, with e-mail and password or, on iPhone, with Apple. Each business has its own separate account.</p></li>
-      <li class="card reveal d1"><h3 class="hr">Podesi salon</h3><h3 class="en">Set up your business</h3>
-        <p class="hr">Upiši usluge i trajanja, radne dane, pauze i slobodne dane.</p>
-        <p class="en">Add services and durations, working days, breaks and days off.</p></li>
-      <li class="card reveal d2"><h3 class="hr">Upisuj termine</h3><h3 class="en">Add appointments</h3>
-        <p class="hr">Dodirni prazno mesto u rasporedu. Uz Bukoteku Online podeli link za zakazivanje.</p>
-        <p class="en">Tap an empty slot in the schedule. With Bukoteka Online, share your booking link.</p></li>
+      <li class="card reveal"><h3 class="hr">Otvori nalog</h3><h3 class="en">Open an account</h3>
+        <p class="hr">Prijavi se Google ili Apple nalogom ili e-mailom. Bez kartice.</p>
+        <p class="en">Sign in with Google, Apple or e-mail. No card.</p></li>
+      <li class="card reveal d1"><h3 class="hr">Uslikaj cenovnik</h3><h3 class="en">Snap your price list</h3>
+        <p class="hr">Usluge, trajanja i cene se upišu same. Ili kreni od predloženih usluga za svoju delatnost.</p>
+        <p class="en">Services, durations and prices fill in by themselves. Or start from suggested services for your trade.</p></li>
+      <li class="card reveal d2"><h3 class="hr">Upiši prvi termin</h3><h3 class="en">Add your first appointment</h3>
+        <p class="hr">Ili podeli link za zakazivanje, pa neka klijenti zakazuju sami.</p>
+        <p class="en">Or share your booking link and let clients book themselves.</p></li>
     </ol>
+    <p class="note note-center reveal hr">Treba ti pomoć? <a href="https://wa.me/385919767046">Javi se na WhatsApp</a> i zajedno podesimo salon.</p>
+    <p class="note note-center reveal en">Need help? <a href="https://wa.me/385919767046">Message us on WhatsApp</a> and we'll set up your business together.</p>
+  </div>
+</section>
+
+<!-- PONUDE -->
+<section id="ponude" class="tight">
+  <div class="wrap">
+    <p class="eyebrow reveal"><span class="hr">Cene</span><span class="en">Pricing</span></p>
+    <h2 class="reveal hr">Jednostavne cene. Prvih 30 dana besplatno<span class="dot">.</span></h2><h2 class="reveal en">Simple pricing. First 30 days free<span class="dot">.</span></h2>
+    <p class="sub reveal hr">Bez kartice, bez ugovorne obaveze i bez automatske naplate. Nakon probnog perioda biraš paket, a svoje podatke uvek možeš izvesti.</p>
+    <p class="sub reveal en">No card, no contract and no automatic charge. After the trial you choose a plan, and you can always export your data.</p>
+    <div class="grid g2">
+      <div class="card offer reveal">
+        <span class="tag">Bukoteka</span>
+        <h3 class="hr">Ti upisuješ termine</h3><h3 class="en">You add the appointments</h3>
+        <p class="hr">Kad se s klijentima dogovaraš telefonom ili porukom.</p>
+        <p class="en">When you arrange appointments by phone or message.</p>
+        <ul class="hr"><li>raspored, usluge, radno vreme i pauze</li><li>klijenti, brzi upis i „Javi klijentu”</li><li>više zaposlenih, 6 jezika, praznici za 5 zemalja</li></ul>
+        <ul class="en"><li>schedule, services, hours and breaks</li><li>clients, quick entry and “Message client”</li><li>several staff, 6 languages, holidays for 5 countries</li></ul>
+        <p class="price"><b>6 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ili 60 € godišnje (2 meseca gratis)</small><small class="en">or €60 per year (2 months free)</small></p>
+        <div class="cta"><a class="btn btn-light" href="https://app.bukoteka.com/"><span class="hr">Isprobaj besplatno</span><span class="en">Try for free</span></a></div>
+      </div>
+      <div class="card offer hl reveal d1">
+        <span class="tag">Bukoteka Online</span>
+        <h3 class="hr">Klijenti zakazuju i sami</h3><h3 class="en">Clients can also book themselves</h3>
+        <p class="hr">Sve iz Bukoteke, plus online zakazivanje i mini web stranica salona.</p>
+        <p class="en">Everything in Bukoteka, plus online booking and a mini website for your salon.</p>
+        <ul class="hr"><li>zakazivanje bez naloga, ti potvrđuješ</li><li>potvrda ili odbijanje jednim dodirom</li><li>mini web stranica i lista čekanja</li></ul>
+        <ul class="en"><li>booking without an account, you confirm</li><li>confirm or decline in one tap</li><li>mini website and waiting list</li></ul>
+        <p class="price"><b>10 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ili 100 € godišnje (2 meseca gratis)</small><small class="en">or €100 per year (2 months free)</small></p>
+        <div class="cta"><a class="btn btn-primary" href="https://app.bukoteka.com/"><span class="plus" aria-hidden="true">+</span><span class="hr">Isprobaj 30 dana besplatno</span><span class="en">Try free for 30 days</span></a></div>
+      </div>
+    </div>
+    <ul class="nofine reveal hr"><li>bez provizije po rezervaciji</li><li>bez naplate po poruci</li><li>bez ugovorne obaveze</li><li>cena je konačna</li></ul>
+    <ul class="nofine reveal en"><li>no commission per booking</li><li>no per-message fees</li><li>no contract</li><li>the price is final</li></ul>
+    <p class="note note-center hr">Velora nije u sistemu PDV-a, pa se PDV ne dodaje na cenu. Probni period počinje kad podesiš salon ili radnju u aplikaciji. Nakon probnog perioda i dalje vidiš i izvoziš svoje podatke, a za nove upise treba pretplata.</p>
+    <p class="note note-center en">Velora is not registered for VAT, so no VAT is added. The trial starts when you set up your business in the app. After the trial you can still view and export your data; new entries need a subscription.</p>
   </div>
 </section>
 
 <!-- FAQ -->
-<!-- DJELATNOSTI -->
-<section id="djelatnosti" class="tight">
-  <div class="wrap">
-    <p class="eyebrow"><span class="hr">Za koga je Bukoteka</span><span class="en">Who it is for</span></p>
-    <ul class="pills djel"><li><a href="/sr/za-frizere">Frizeri</a></li><li><a href="/sr/za-barbere">Berbernice</a></li><li><a href="/sr/za-vulkanizere">Vulkanizeri</a></li><li><a href="/sr/za-groomere">Grooming saloni</a></li><li><a href="/sr/za-masazu">Masaža i wellness</a></li><li><a href="/sr/za-osobne-trenere">Lični treneri, joga i pilates</a></li></ul>
-  </div>
-</section>
-
 <section id="pitanja" class="tight">
   <div class="wrap">
     <p class="eyebrow reveal"><span class="hr">Česta pitanja</span><span class="en">FAQ</span></p>
@@ -645,7 +665,7 @@ footer .social a:hover{color:var(--ink,inherit)}
       <details><summary>Da li moram instalirati aplikaciju?</summary><p>Ne moraš. Bukoteka radi u pregledniku na telefonu, tabletu i računaru, bez instalacije. Ako želiš, aplikaciju možeš preuzeti u App Storeu (iPhone) ili na Google Playu (Android). Potrebna je internet veza.</p></details>
       <details><summary>Šta se dešava nakon 30 dana probnog perioda?</summary><p>Ništa se ne naplaćuje automatski. Podatke i dalje možeš pregledati i izvesti, a za nove upise i izmene biraš pretplatu.</p></details>
       <details><summary>Da li moji klijenti moraju imati nalog?</summary><p>Ne. Uz Bukoteku Online klijent otvara link salona, bira uslugu i vreme te upisuje ime i telefon. Dobija svoj link za izmenu ili otkazivanje prema tvojim pravilima.</p></details>
-      <details><summary>Da li Bukoteka šalje SMS podsetnike klijentima?</summary><p>Ne. Bukoteka trenutno ne šalje automatske SMS ni e-mail poruke.</p></details>
+      <details><summary>Mogu li klijentu poslati podsetnik?</summary><p>Da, jednim dodirom. Nakon upisa termina Bukoteka pripremi poruku s datumom, vremenom i uslugom, a ti je pošalješ WhatsAppom ili SMS-om sa svog telefona. Bukoteka sama ne šalje automatske SMS ni e-mail poruke i ne naplaćuje poruke.</p></details>
       <details><summary>Da li mi treba web stranica?</summary><p>Ne. Uz Bukoteku Online salon dobija svoju stranicu s logom, naslovnom slikom, opisom, uslugama i cenama, telefonom, Instagramom i adresom s Google Maps pinom, a klijenti na njoj odmah zakazuju termin. Ako već imaš web stranicu, na nju dodaš traku za zakazivanje.</p></details>
       <details><summary>U kojim zemljama i na kojim jezicima radi Bukoteka?</summary><p>Bukoteka radi na srpskom, crnogorskom, bosanskom, hrvatskom, slovenačkom i engleskom. Za Srbiju, Bosnu i Hercegovinu (Federacija BiH i Republika Srpska), Crnu Goru, Hrvatsku i Sloveniju državni praznici su već upisani, a cene usluga prikazuju se u valuti te zemlje (dinar, KM ili €).</p></details>
       <details><summary>Mogu li preneti usluge i klijente koje već imam?</summary><p>Da. U Podešavanjima izabereš „Uvezi spisak ili Excel” i učitaš tabelu ili zalepiš kolone iz Excela. Klijente možeš preneti i iz kontakata (.vcf). Pre čuvanja vidiš šta će se upisati.</p></details>
@@ -655,7 +675,7 @@ footer .social a:hover{color:var(--ink,inherit)}
       <details><summary>Do I need to install an app?</summary><p>You don't have to. Bukoteka runs in the browser on phone, tablet and computer, with nothing to install. You can also get the app on the App Store (iPhone) or Google Play (Android). An internet connection is required.</p></details>
       <details><summary>What happens after the 30-day trial?</summary><p>Nothing is charged automatically. You can still view and export your data; new entries and changes need a subscription.</p></details>
       <details><summary>Do my clients need an account?</summary><p>No. With Bukoteka Online, clients open your booking link, pick a service and time, and enter their name and phone. They get their own link to change or cancel under your rules.</p></details>
-      <details><summary>Does Bukoteka send SMS reminders?</summary><p>No. Bukoteka does not currently send automatic SMS or email messages.</p></details>
+      <details><summary>Can I send a client a reminder?</summary><p>Yes, with one tap. After you add an appointment, Bukoteka prepares a message with the date, time and service, and you send it by WhatsApp or SMS from your own phone. Bukoteka itself sends no automatic SMS or email and charges nothing per message.</p></details>
       <details><summary>Do I need a website?</summary><p>No. With Bukoteka Online your salon gets its own page with logo, cover image, description, services and prices, phone, Instagram and address with a Google Maps pin, and clients book right there. If you already have a website, add the booking bar to it.</p></details>
       <details><summary>Which countries and languages does Bukoteka support?</summary><p>Bukoteka is available in Croatian, Slovenian, Serbian, Bosnian, Montenegrin and English. Public holidays are built in for Croatia, Slovenia, Bosnia and Herzegovina (Federation and Republika Srpska), Serbia and Montenegro, and service prices are shown in that country's currency (€, KM or dinar).</p></details>
       <details><summary>Can I bring over the services and clients I already have?</summary><p>Yes. In Settings, choose “Import list or Excel” and load a spreadsheet or paste columns from Excel. You can also import clients from contacts (.vcf). You see what will be added before saving.</p></details>
@@ -672,6 +692,8 @@ footer .social a:hover{color:var(--ink,inherit)}
       <p class="hr">Prvih 30 dana besplatno, ne treba ti bankovna kartica. Salon podesiš za nekoliko minuta.</p>
       <p class="en">First 30 days free, no bank card needed. Set up your business in a few minutes.</p>
       <div class="cta cta-center"><a class="btn btn-primary" href="https://app.bukoteka.com/"><span class="plus" aria-hidden="true">+</span><span class="hr">Isprobaj 30 dana besplatno</span><span class="en">Try free for 30 days</span></a></div>
+      <p class="hr" style="margin-top:16px">Radije uz pomoć? <a href="https://wa.me/385919767046">Pošalji poruku na WhatsApp</a> i zajedno podesimo salon, ili <a href="#kontakt">ostavi kontakt</a>.</p>
+      <p class="en" style="margin-top:16px">Prefer some help? <a href="https://wa.me/385919767046">Message us on WhatsApp</a> and we'll set it up together, or <a href="#kontakt">leave your details</a>.</p>
     </div>
   </div>
 </section>
@@ -701,6 +723,9 @@ footer .social a:hover{color:var(--ink,inherit)}
               <option>Salon za nokte / Nail studio</option>
               <option>Berbernica / Barber</option>
               <option>Masaža / Massage</option>
+              <option>Osobni trener, joga, pilates / Trainer, yoga, pilates</option>
+              <option>Grooming salon / Pet grooming</option>
+              <option>Vulkanizer / Tyre service</option>
               <option>Drugo / Other</option>
             </select></label>
           <label class="full"><span class="hr">Grad</span><span class="en">Town or city</span>
@@ -738,6 +763,8 @@ footer .social a:hover{color:var(--ink,inherit)}
     </div>
   </div>
 </section>
+<a class="stickycta" id="stickyCta" href="https://app.bukoteka.com/"><span class="hr">Isprobaj 30 dana besplatno <small>· bez kartice</small></span><span class="en">Try free for 30 days <small>· no card</small></span></a>
+<script>(function(){var c=document.getElementById('stickyCta');if(!c||!('IntersectionObserver' in window))return;var hero=document.querySelector('.hero'),hide=[hero,document.getElementById('kreni'),document.getElementById('kontakt')].filter(Boolean),vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});c.classList.toggle('on',vis.size===0)});hide.forEach(function(el){io.observe(el)})})();</script>
 </main>
 
 <footer>

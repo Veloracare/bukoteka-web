@@ -38,7 +38,9 @@
 @supports (animation-timing-function:linear(0,1)){:root{--spring:linear(0,0.079,0.259,0.472,0.672,0.836,0.955,1.031,1.071,1.083,1.079,1.064,1.047,1.03,1.016,1.005,0.998,0.994,0.993,0.993,0.994,0.996,0.997,0.999,1)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:clip}
+html{overflow-x:clip}
+strong,b{font-weight:600}
 h1,h2,h3,.h1{font-family:var(--font);font-weight:600;color:var(--ink)}
 a{color:var(--teal)}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-strong);outline-offset:3px}
@@ -46,7 +48,7 @@ img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
 
 /* zaglavlje */
-.top{position:sticky;top:0;z-index:20;background:#f6f3f0d9;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.top{position:sticky;top:0;z-index:20;background:#f6f3f0;border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .top.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 20px -16px #2a2b3040}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px;font:600 26px var(--font);letter-spacing:-1px}
@@ -86,7 +88,7 @@ h2 .dot{color:var(--accent-strong)}
 .note{font-size:13px;color:var(--muted);margin:14px 0 0}
 
 /* hero */
-.hero{position:relative;padding:36px 0 56px;isolation:isolate}
+.hero{position:relative;padding:36px 0 56px;isolation:isolate;overflow-x:clip}
 .hero>.wrap{display:grid;gap:40px;align-items:center}
 .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:-1}
 .blob.b1{width:420px;height:420px;background:var(--accent);top:-120px;right:-140px;animation:drift 18s ease-in-out infinite alternate}
@@ -109,6 +111,47 @@ h2 .dot{color:var(--accent-strong)}
 .stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}.stores .soon.ready:before{background:#3f9d6b;animation:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #e0a94a80}70%{box-shadow:0 0 0 8px #e0a94a00}100%{box-shadow:0 0 0 0 #e0a94a00}}
 [lang=en] .stores .hr,html:not([lang=en]) .stores .en{display:none}
+
+/* vizitka P1 */
+.checks{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--ink)}
+.checks li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.linkcta{display:inline-block;margin-top:12px;font-weight:600;color:var(--ink)}
+#za-koga{padding:28px 0 8px}
+#za-koga h2{margin:4px 0 14px}
+.pills.djel a.more{background:transparent;color:var(--muted)}
+@media (max-width:400px){.brand{font-size:22px;gap:8px}.brandicon{width:30px;height:30px}.topnav{gap:6px}.top .btn-small{padding-left:12px;padding-right:12px}}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:18px;padding:14px 16px;padding-bottom:calc(14px + env(safe-area-inset-bottom));font-weight:600;box-shadow:var(--sh2);transform:translateY(140%);transition:transform .35s var(--ease)}
+.stickycta small{font-weight:400;opacity:.8}
+.stickycta.on{transform:none}
+@media (max-width:719px){.stickycta{display:flex}.stage{min-height:460px}.top .btn-small .long{display:none}}
+@media (min-width:720px){.top .btn-small .short{display:none}}
+[lang=en] .stickycta .hr,html:not([lang=en]) .stickycta .en{display:none}
+
+/* vizitka P2 */
+.g3{display:grid;gap:16px}
+@media (min-width:720px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pain{padding:22px}
+.pain .q{margin:0 0 10px;font-weight:600;color:var(--muted);font-size:15px}
+.pain .q:before{content:'“';color:var(--accent-strong)}
+.pain h3{margin:0 0 6px;font-size:19px}
+.pain p{margin:0;color:var(--muted)}
+.mini3{margin-top:28px}
+.mini3 .card{padding:22px}
+.mini3 h3{margin:10px 0 6px;font-size:18px}
+.mini3 p{margin:0;color:var(--muted);font-size:15px}
+.flow{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px;counter-reset:f}
+.flow li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.flow li:before{content:counter(f);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-weight:600}
+.subhead{margin:26px 0 8px;font-size:20px}
+#video .videos{grid-template-columns:minmax(0,1fr)!important;max-width:620px;margin-left:auto;margin-right:auto}
+#video .more-video,#video .note{max-width:620px;margin-left:auto;margin-right:auto}
+.more-video{margin-top:16px}
+.more-video summary{cursor:pointer;font-weight:600}
+.more-video .videobox{margin-top:14px;max-width:420px}
+.nofine{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:15px}
+.nofine li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.offer .cta{margin-top:auto;padding-top:16px}
+@media (max-width:719px){.contact .wa{order:-1}#online .shot.d2{display:none}}
 
 /* telefon */
 .stage{position:relative;display:grid;place-items:center;min-height:560px}
@@ -345,7 +388,7 @@ footer .social a:hover{color:var(--ink,inherit)}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/bs/" aria-label="Bukoteka"><img class="brandicon" src="/favicon.svg" width="34" height="34" alt=""><span>bukoteka</span></a>
-    <div class="topnav"><a class="btn btn-accent btn-small" href="/bs/#kontakt">Kontakt</a></div>
+    <div class="topnav"><a class="btn btn-accent btn-small" href="https://app.bukoteka.com/">Isprobaj besplatno</a></div>
   </div>
 </header>
 <main>
@@ -395,7 +438,7 @@ footer .social a:hover{color:var(--ink,inherit)}
   <div class="wrap">
     <p class="eyebrow">Česta pitanja</p>
     <h2>Pitanja i odgovori<span class="dot">.</span></h2>
-    <div class="faq"><details><summary>Mogu li dodati kupanje ili sječenje noktiju?</summary><p>Da. Usluge i trajanja upisuješ sam, šabloni su samo početak.</p></details><details><summary>Kako vlasnik zakazuje termin?</summary><p>Uz Bukoteku Online vlasnik otvori tvoj link, izabere uslugu i vrijeme. Ti potvrdiš ili odbiješ zahtjev.</p></details><details><summary>Da li Bukoteka šalje podsjetnike?</summary><p>Ne, automatske SMS ni e-mail poruke zasad ne šalje. Nakon potvrde vlasnik termin može dodati u svoj kalendar na mobitelu.</p></details></div>
+    <div class="faq"><details><summary>Mogu li dodati kupanje ili sječenje noktiju?</summary><p>Da. Usluge i trajanja upisuješ sam, šabloni su samo početak.</p></details><details><summary>Kako vlasnik zakazuje termin?</summary><p>Uz Bukoteku Online vlasnik otvori tvoj link, izabere uslugu i vrijeme. Ti potvrdiš ili odbiješ zahtjev.</p></details><details><summary>Mogu li vlasniku ljubimca poslati podsjetnik?</summary><p>Da, jednim dodirom. Bukoteka pripremi poruku s datumom, vremenom i uslugom, a ti je pošalješ WhatsAppom ili SMS-om sa svog mobitela. Bukoteka sama ne šalje automatske poruke i ne naplaćuje ih.</p></details></div>
     <div class="lp-related"><a href="/bs/za-vulkanizere">Bukoteka za vulkanizere</a><a href="/bs/za-masazu">Bukoteka za masažu i wellness</a><a href="/bs/">Početna</a></div>
   </div>
 </section>

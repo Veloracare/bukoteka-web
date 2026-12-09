@@ -51,7 +51,7 @@ HR_OPCIJE = ['— odaberi / choose —', 'Frizerski salon / Hair salon', 'Kozmet
 
 OSTALO = {  # tekst izvan blokova .hr (maketa rasporeda, djelatnosti): doslovne zamjene
     'sl': [('<span>pon<b>', '<span>pon<b>'), ('<span>uto<b>', '<span>tor<b>'), ('class="sel">sri<b>', 'class="sel">sre<b>'), ('<span>čet<b>', '<span>čet<b>'),
-           ('>Frizeri</a>', '>Frizerji</a>'), ('>Barberi i brijačnice</a>', '>Brivnice in barberji</a>'), ('>Vulkanizeri</a>', '>Vulkanizerji</a>'), ('>Grooming saloni</a>', '>Pasji saloni</a>'),
+           ('>Frizeri</a>', '>Frizerji</a>'), ('>Kozmetičari</a>', '>Kozmetičarke</a>'), ('>Saloni za nokte</a>', '>Saloni za nohte</a>'), ('>Barberi i brijačnice</a>', '>Brivnice in barberji</a>'), ('>Vulkanizeri</a>', '>Vulkanizerji</a>'), ('>Grooming saloni</a>', '>Pasji saloni</a>'),
            ('>Masaža i wellness</a>', '>Masaže in wellness</a>'), ('>Osobni treneri, joga i pilates</a>', '>Osebni trenerji, joga in pilates</a>')],
     'bs': [('class="sel">sri<b>', 'class="sel">sri<b>'), ('>Barberi i brijačnice</a>', '>Berbernice</a>'), ('>Osobni treneri, joga i pilates</a>', '>Lični treneri, joga i pilates</a>')],
 }

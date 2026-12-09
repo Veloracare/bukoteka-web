@@ -6,7 +6,7 @@ Upotreba (iz korijena weba, nakon prevedi.py i djelatnosti.py): python3 -I alati
 import os, re, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 JEZ = ['sl', 'sr', 'bs', 'cg']
-SLUGS = ['za-frizere', 'za-barbere', 'za-vulkanizere', 'za-groomere', 'za-masazu', 'za-osobne-trenere']
+SLUGS = ['za-frizere', 'za-barbere', 'za-vulkanizere', 'za-groomere', 'za-masazu', 'za-osobne-trenere', 'za-kozmeticare', 'za-nokte']
 DAN = datetime.date.today().isoformat()
 HL = {'sl': 'sl', 'sr': 'sr-Latn', 'bs': 'bs', 'cg': 'cnr'}
 KARTICE = [  # (adresa, jezik, zemlja, opis na tom jeziku, hreflang)

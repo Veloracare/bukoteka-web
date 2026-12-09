@@ -3,7 +3,7 @@
 Stil i podnožje preuzimaju se iz index.html (isti <style>), pa stranice prate dizajn naslovnice.
 Usluge i trajanja = predlošci iz aplikacije (~/code/termino/web/app.js, `presets`), boja = TEMA_PO_DJELATNOSTI.
 Tvrdnje samo o onome što aplikacija radi (vidi FAQ na naslovnici). Pokretanje iz korijena repoa:
-    python3 alati/djelatnosti.py
+    python3 -I alati/djelatnosti.py
 """
 import html, json, re, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "jezici"))
@@ -30,6 +30,7 @@ EXTRA = """<style>
 .crumbs{font-size:14px;color:var(--muted);margin:0 0 14px}.crumbs a{color:inherit}
 </style>"""
 
+PODSJETNIK = 'Da, jednim dodirom. Bukoteka pripremi poruku s datumom, vremenom i uslugom, a ti je pošalješ WhatsAppom ili SMS-om sa svog mobitela. Bukoteka sama ne šalje automatske poruke i ne naplaćuje ih.'
 PAGES = [
   dict(slug='za-frizere', ime='Frizeri', title='Aplikacija za frizere: termini i online naručivanje · Bukoteka',
        desc='Bukoteka za frizerske salone: muško i žensko šišanje, feniranje i trajanja upisana unaprijed. Termin upisuješ dodirom, klijenti mogu i sami. 30 dana besplatno.',
@@ -42,7 +43,7 @@ PAGES = [
               ('Više frizerki, jedan pregled', 'Svaka osoba ima svoje radno vrijeme i usluge, a ti vidiš cijeli salon na jednom mjestu.')],
        faq=[('Mogu li promijeniti usluge i trajanja?', 'Da. Predložene usluge su samo početak: dodaješ, brišeš i mijenjaš usluge i njihova trajanja kako radiš u svom salonu.'),
             ('Može li klijentica odabrati frizerku?', 'Uz Bukoteku Online klijentica na poveznici bira uslugu, vrijeme i osobu kod koje želi, ili „bilo tko slobodan”. Ti potvrdiš zahtjev.'),
-            ('Šalje li Bukoteka podsjetnike klijenticama?', 'Ne. Bukoteka trenutno ne šalje automatske SMS ni e-mail poruke. Nakon potvrde online rezervacije klijentica termin može dodati u svoj kalendar na mobitelu.')],
+            ('Mogu li klijentici poslati podsjetnik?', PODSJETNIK)],
        srodne=['za-barbere', 'za-masazu']),
   dict(slug='za-barbere', ime='Barberi i brijačnice', title='Aplikacija za barbere i brijačnice: raspored termina · Bukoteka',
        desc='Raspored termina za barber shop i brijačnicu: šišanje, brada ili oboje, svaki brijač sa svojim rasporedom. Klijenti biraju termin preko poveznice. 30 dana besplatno.',
@@ -81,7 +82,7 @@ PAGES = [
               ('Vlasnici na jednom mjestu', 'Ime i telefon upišeš jednom, sljedeći put vlasnika samo odabereš.')],
        faq=[('Mogu li dodati kupanje ili rezanje noktiju?', 'Da. Usluge i trajanja upisuješ sam, predlošci su samo početak.'),
             ('Kako vlasnik rezervira termin?', 'Uz Bukoteku Online vlasnik otvori tvoju poveznicu, odabere uslugu i vrijeme. Ti potvrdiš ili odbiješ zahtjev.'),
-            ('Šalje li Bukoteka podsjetnike?', 'Ne, automatske SMS ni e-mail poruke zasad ne šalje. Nakon potvrde vlasnik termin može dodati u svoj kalendar na mobitelu.')],
+            ('Mogu li vlasniku ljubimca poslati podsjetnik?', PODSJETNIK)],
        srodne=['za-vulkanizere', 'za-masazu']),
   dict(slug='za-masazu', ime='Masaža i wellness', title='Raspored termina za masažu i wellness · Bukoteka',
        desc='Raspored za masažu, wellness i spa: masaža leđa ili tijela s trajanjem koje postaviš, klijent bira terapeuta ili bilo tko slobodan. 30 dana besplatno.',
@@ -109,9 +110,36 @@ PAGES = [
             ('Radi li i za instrukcije ili fotografe?', 'Da. Ako radiš po terminima, postaviš svoje usluge i trajanja. Predlošci postoje i za instrukcije, fotografiju i savjetovanje.'),
             ('Što nakon 30 dana probe?', 'Ništa se ne naplaćuje automatski. Podatke možeš pregledati i izvesti, a za nove upise biraš pretplatu.')],
        srodne=['za-masazu', 'za-barbere']),
+  # kozmetičari i nokti (9. 12. 2026.): bez boje teme u rečenici „Kako počinješ” (tema=None)
+  dict(slug='za-kozmeticare', ime='Kozmetičari', title='Aplikacija za kozmetički salon: termini i online naručivanje · Bukoteka',
+       desc='Bukoteka za kozmetičke salone: njega lica, depilacija i obrve s trajanjima upisanima unaprijed. Termin upisuješ dodirom, klijentice mogu i same. 30 dana besplatno.',
+       h1='Aplikacija za kozmetički salon: <em>termini dodirom.</em>',
+       lead='Klijentica piše dok radiš tretman? U Bukoteci dodirneš prazno mjesto, odabereš uslugu i klijenticu, i termin je upisan. Bez bilježnice i bez traženja po porukama.',
+       usluge=[('Njega lica', 60), ('Depilacija', 30), ('Obrve', 15)], tema=None,
+       shot=('03-brzi-upis', 'Brzi upis termina u Bukoteci (testni podaci)'),
+       tocke=[('Tretmani različitih trajanja', 'Njega lica traje sat, obrve petnaest minuta. Svaka usluga ima svoje trajanje, pa se termini ne preklapaju.'),
+              ('Spremljene klijentice', 'Ime i telefon upišeš jednom. Sljedeći put klijenticu samo odabereš s popisa.'),
+              ('Podsjetnik jednim dodirom', 'Poruku s terminom pošalješ WhatsAppom ili SMS-om sa svog broja, bez naplate po poruci.')],
+       faq=[('Mogu li promijeniti usluge i trajanja?', 'Da. Predložene usluge su samo početak: dodaješ, brišeš i mijenjaš usluge i trajanja kako radiš. Cjenik možeš i uslikati, pa se usluge upišu same.'),
+            ('Mogu li klijentice rezervirati same?', 'Uz Bukoteku Online klijentica na poveznici bira tretman i slobodno vrijeme, bez računa. Ti potvrdiš zahtjev.'),
+            ('Mogu li klijentici poslati podsjetnik?', PODSJETNIK)],
+       srodne=['za-nokte', 'za-masazu']),
+  dict(slug='za-nokte', ime='Saloni za nokte', title='Aplikacija za salon za nokte: termini i online naručivanje · Bukoteka',
+       desc='Bukoteka za salone za nokte: manikura, trajni lak i pedikura s trajanjima upisanima unaprijed. Termin upisuješ dodirom, klijentice mogu i same. 30 dana besplatno.',
+       h1='Aplikacija za salon za nokte: <em>termini dodirom.</em>',
+       lead='Lak se suši, a klijentica pita za sljedeći termin? U Bukoteci dodirneš prazno mjesto, odabereš uslugu i klijenticu, i termin je upisan. Bez traženja olovke.',
+       usluge=[('Manikura', 45), ('Trajni lak', 60), ('Pedikura', 60)], tema=None,
+       shot=('03-brzi-upis', 'Brzi upis termina u Bukoteci (testni podaci)'),
+       tocke=[('Ponavljajući termini', 'Klijentica dolazi svaka tri tjedna? Termin upišeš jednom i ponoviš ga, pa mjesto ostaje njezino.'),
+              ('Spremljene klijentice', 'Ime i telefon upišeš jednom. Sljedeći put klijenticu samo odabereš s popisa.'),
+              ('Podsjetnik jednim dodirom', 'Poruku s terminom pošalješ WhatsAppom ili SMS-om sa svog broja, bez naplate po poruci.')],
+       faq=[('Mogu li promijeniti usluge i trajanja?', 'Da. Predložene usluge su samo početak: dodaješ, brišeš i mijenjaš usluge i trajanja kako radiš. Cjenik možeš i uslikati, pa se usluge upišu same.'),
+            ('Mogu li klijentice rezervirati same?', 'Uz Bukoteku Online klijentica na poveznici bira uslugu i slobodno vrijeme, bez računa. Ti potvrdiš zahtjev.'),
+            ('Mogu li klijentici poslati podsjetnik?', PODSJETNIK)],
+       srodne=['za-kozmeticare', 'za-frizere']),
 ]
 NAZIV = {p['slug']: p['ime'] for p in PAGES}
-ALL = [('za-frizere', 'frizeri'), ('za-barbere', 'barberi'), ('za-vulkanizere', 'vulkanizeri'), ('za-groomere', 'groomeri'), ('za-masazu', 'masaža'), ('za-osobne-trenere', 'treneri')]
+ALL = [('za-frizere', 'frizeri'), ('za-barbere', 'barberi'), ('za-vulkanizere', 'vulkanizeri'), ('za-groomere', 'groomeri'), ('za-masazu', 'masaža'), ('za-osobne-trenere', 'treneri'), ('za-kozmeticare', 'kozmetičari'), ('za-nokte', 'nokti')]
 
 
 JEZ = {'hr': ('hr', 'hr_HR', 'hr', ''), 'sl': ('sl', 'sl_SI', 'si', 'sl/'), 'sr': ('sr-Latn', 'sr_RS', 'rs', 'sr/'), 'bs': ('bs', 'bs_BA', 'ba', 'bs/'), 'cg': ('cnr', 'sr_ME', 'me', 'cg/')}
@@ -150,6 +178,9 @@ def page(p, k='hr'):
     toc = ''.join(f'<li><b>{e(T(a))}</b>{e(T(b))}</li>' for a, b in p['tocke'])
     faq = ''.join(f'<details><summary>{e(T(q))}</summary><p>{e(T(a))}</p></details>' for q, a in p['faq'])
     rel = ''.join(f'<a href="/{pre}{s}">{e(T("Bukoteka za: " + NAZIV[s].lower()))}</a>' for s in p['srodne']) + f'<a href="/{pre}">{e(T("Naslovnica"))}</a>'
+    vrh = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/"
+    sub = (f'{e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije"))} {e(T(p["tema"]))} {e(T("boju. Sve možeš promijeniti."))}'
+           if p['tema'] else e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja. Sve možeš promijeniti.")))
     badge = 'hr' if k in ('hr', 'sr', 'bs', 'cg') else 'en'
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -180,7 +211,7 @@ def page(p, k='hr'):
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/{pre}" aria-label="Bukoteka"><img class="brandicon" src="/favicon.svg" width="34" height="34" alt=""><span>bukoteka</span></a>
-    <div class="topnav"><a class="btn btn-accent btn-small" href="/{pre}#kontakt">{e(T("Kontakt"))}</a></div>
+    <div class="topnav"><a class="btn btn-accent btn-small" href="{vrh}">{e(T("Isprobaj besplatno"))}</a></div>
   </div>
 </header>
 <main>
@@ -202,7 +233,7 @@ def page(p, k='hr'):
     <div>
       <p class="eyebrow">{e(T("Kako počinješ"))}</p>
       <h2>{e(T("Usluge su već predložene"))}<span class="dot">.</span></h2>
-      <p class="sub">{e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije"))} {e(T(p['tema']))} {e(T("boju. Sve možeš promijeniti."))}</p>
+      <p class="sub">{sub}</p>
       <ul class="lp-list">{usl}</ul>
     </div>
     <figure class="lp-shot"><img src="/img/app/{p['shot'][0]}.jpg?v=3" width="560" height="1214" loading="lazy" alt="{e(T(p['shot'][1]))}"></figure>
