@@ -157,13 +157,15 @@ h2 .dot{color:var(--accent-strong)}
 .flow li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
 .flow li:before{content:counter(f);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-weight:600}
 .subhead{margin:26px 0 8px;font-size:20px}
+#video .videos{grid-template-columns:minmax(0,1fr)!important;max-width:620px;margin-left:auto;margin-right:auto}
+#video .more-video,#video .note{max-width:620px;margin-left:auto;margin-right:auto}
 .more-video{margin-top:16px}
 .more-video summary{cursor:pointer;font-weight:600}
 .more-video .videobox{margin-top:14px;max-width:420px}
 .nofine{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:15px}
 .nofine li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
 .offer .cta{margin-top:auto;padding-top:16px}
-@media (max-width:719px){.contact .wa{order:-1}}
+@media (max-width:719px){.contact .wa{order:-1}#online .shot.d2{display:none}}
 
 /* telefon */
 .stage{position:relative;display:grid;place-items:center;min-height:560px}
@@ -647,10 +649,10 @@ footer .social a:hover{color:var(--ink,inherit)}
         <div class="cta"><a class="btn btn-primary" href="https://app.bukoteka.hr/"><span class="plus" aria-hidden="true">+</span><span class="hr">Isprobaj 30 dana besplatno</span><span class="en">Try free for 30 days</span></a></div>
       </div>
     </div>
-    <ul class="nofine reveal hr"><li>bez provizije po rezervaciji</li><li>bez naplate po poruci</li><li>bez ugovorne obveze</li><li>cijene su konačne (Velora nije u sustavu PDV-a)</li></ul>
-    <ul class="nofine reveal en"><li>no commission per booking</li><li>no per-message fees</li><li>no contract</li><li>prices are final (Velora is not registered for VAT)</li></ul>
-    <p class="note note-center hr">Proba počinje kad postaviš salon ili obrt u aplikaciji. Nakon probe i dalje vidiš i izvoziš svoje podatke, a za nove upise treba pretplata.</p>
-    <p class="note note-center en">The trial starts when you set up your business in the app. After the trial you can still view and export your data; new entries need a subscription.</p>
+    <ul class="nofine reveal hr"><li>bez provizije po rezervaciji</li><li>bez naplate po poruci</li><li>bez ugovorne obveze</li><li>cijena je konačna</li></ul>
+    <ul class="nofine reveal en"><li>no commission per booking</li><li>no per-message fees</li><li>no contract</li><li>the price is final</li></ul>
+    <p class="note note-center hr">Velora nije u sustavu PDV-a, pa nema PDV-a na vrh. Proba počinje kad postaviš salon ili obrt u aplikaciji. Nakon probe i dalje vidiš i izvoziš svoje podatke, a za nove upise treba pretplata.</p>
+    <p class="note note-center en">Velora is not registered for VAT, so no VAT is added. The trial starts when you set up your business in the app. After the trial you can still view and export your data; new entries need a subscription.</p>
   </div>
 </section>
 
