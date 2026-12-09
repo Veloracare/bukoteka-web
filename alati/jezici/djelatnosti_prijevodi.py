@@ -2,6 +2,7 @@
 Redak: (hrvatski, slovenski, bosanski). Crnogorski = bosanski + CG_RAZLIKE; srpski = ekavica iz crnogorskog (prevedi.ekz) + SR_RAZLIKE.
 Nazivi usluga su isti kao u aplikaciji (termino/web/messages.*.js)."""
 R = [
+("Radno vrijeme i odmori u Bukoteci (testni podaci)", "Delovni čas in odmori v Bukoteki (testni podatki)", "Radno vrijeme i pauze u Bukoteci (testni podaci)"),
 # predložak
 ("Isprobaj 30 dana besplatno", "Preizkusi 30 dni brezplačno", "Isprobaj 30 dana besplatno"),
 ("Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računalu, a aplikaciju možeš preuzeti i u trgovini.", "Brez kartice in brez samodejnega plačila. Deluje v brskalniku na telefonu in računalniku, aplikacijo pa lahko preneseš tudi iz trgovine.", "Bez kartice i bez automatske naplate. Radi u pregledniku na mobitelu i računaru, a aplikaciju možeš preuzeti i u prodavnici."),

@@ -3,7 +3,7 @@
 # Nazivi iz aplikacije prate locales/*.tsv u ~/code/termino (Podešavanja, Online zakazivanje, link, Sačuvani klijenti …).
 
 SL = {
-"Bukoteka — aplikacija za naručivanje i raspored termina": "Bukoteka — aplikacija za naročanje in urnik terminov",
+"Bukoteka — raspored termina i online rezervacije za salone i obrte": "Bukoteka — urnik terminov in spletno naročanje za salone in obrti",
 "Online rezervacije i raspored termina za salone, brijačnice, masažu, groomere, vulkanizere i male obrte. Mobitel i računalo. 30 dana besplatno.": "Spletno naročanje in urnik terminov za salone, brivnice, masaže, pasje salone, vulkanizerje in male obrti. Telefon in računalnik. 30 dni brezplačno.",
 "Raspored termina i online rezervacije za salone i male uslužne obrte. 30 dana besplatno, bez kartice.": "Urnik terminov in spletno naročanje za salone in male storitvene obrti. 30 dni brezplačno, brez kartice.",
 "Bukoteka": "Bukoteka",
@@ -229,7 +229,7 @@ SL = {
 }
 
 BS = {
-"Bukoteka — aplikacija za naručivanje i raspored termina": "Bukoteka — aplikacija za zakazivanje i raspored termina",
+"Bukoteka — raspored termina i online rezervacije za salone i obrte": "Bukoteka — raspored termina i online zakazivanje za salone i radnje",
 "Online rezervacije i raspored termina za salone, brijačnice, masažu, groomere, vulkanizere i male obrte. Mobitel i računalo. 30 dana besplatno.": "Online zakazivanje i raspored termina za salone, berbernice, masažu, grooming salone, vulkanizere i male zanate. Mobitel i računar. 30 dana besplatno.",
 "Raspored termina i online rezervacije za salone i male uslužne obrte. 30 dana besplatno, bez kartice.": "Raspored termina i online zakazivanje za salone i male uslužne djelatnosti. 30 dana besplatno, bez kartice.",
 "Bukoteka": "Bukoteka",

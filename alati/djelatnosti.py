@@ -116,7 +116,7 @@ PAGES = [
        h1='Aplikacija za kozmetički salon: <em>termini dodirom.</em>',
        lead='Klijentica piše dok radiš tretman? U Bukoteci dodirneš prazno mjesto, odabereš uslugu i klijenticu, i termin je upisan. Bez bilježnice i bez traženja po porukama.',
        usluge=[('Njega lica', 60), ('Depilacija', 30), ('Obrve', 15)], tema=None,
-       shot=('03-brzi-upis', 'Brzi upis termina u Bukoteci (testni podaci)'),
+       shot=('07-radno-vrijeme-odmori', 'Radno vrijeme i odmori u Bukoteci (testni podaci)'),
        tocke=[('Tretmani različitih trajanja', 'Njega lica traje sat, obrve petnaest minuta. Svaka usluga ima svoje trajanje, pa se termini ne preklapaju.'),
               ('Spremljene klijentice', 'Ime i telefon upišeš jednom. Sljedeći put klijenticu samo odabereš s popisa.'),
               ('Podsjetnik jednim dodirom', 'Poruku s terminom pošalješ WhatsAppom ili SMS-om sa svog broja, bez naplate po poruci.')],
@@ -129,7 +129,7 @@ PAGES = [
        h1='Aplikacija za salon za nokte: <em>termini dodirom.</em>',
        lead='Lak se suši, a klijentica pita za sljedeći termin? U Bukoteci dodirneš prazno mjesto, odabereš uslugu i klijenticu, i termin je upisan. Bez traženja olovke.',
        usluge=[('Manikura', 45), ('Trajni lak', 60), ('Pedikura', 60)], tema=None,
-       shot=('03-brzi-upis', 'Brzi upis termina u Bukoteci (testni podaci)'),
+       shot=('07-radno-vrijeme-odmori', 'Radno vrijeme i odmori u Bukoteci (testni podaci)'),
        tocke=[('Ponavljajući termini', 'Klijentica dolazi svaka tri tjedna? Termin upišeš jednom i ponoviš ga, pa mjesto ostaje njezino.'),
               ('Spremljene klijentice', 'Ime i telefon upišeš jednom. Sljedeći put klijenticu samo odabereš s popisa.'),
               ('Podsjetnik jednim dodirom', 'Poruku s terminom pošalješ WhatsAppom ili SMS-om sa svog broja, bez naplate po poruci.')],
@@ -162,7 +162,8 @@ def page(p, k='hr'):
         return D[t]
     dom = DOM[k]
     url = f"{dom}{pre}{p['slug']}"
-    app = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/?utm_source=web&utm_medium=odredisna&utm_campaign={p['slug']}" + (f"-{k}" if k != 'hr' else '')
+    jz = 'cnr' if k == 'cg' else k
+    app = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/?jezik={jz}&utm_source=web&utm_medium=odredisna&utm_campaign={p['slug']}" + (f"-{k}" if k != 'hr' else '')
     ime = T(p['ime'])
     alt = '\n'.join(f'<link rel="alternate" hreflang="{JEZ[j][0]}" href="{DOM[j]}{JEZ[j][3]}{p["slug"]}">' for j in JEZ) + f'\n<link rel="alternate" hreflang="x-default" href="https://bukoteka.hr/{p["slug"]}">'
     ld = {"@context": "https://schema.org", "@graph": [
@@ -178,7 +179,7 @@ def page(p, k='hr'):
     toc = ''.join(f'<li><b>{e(T(a))}</b>{e(T(b))}</li>' for a, b in p['tocke'])
     faq = ''.join(f'<details><summary>{e(T(q))}</summary><p>{e(T(a))}</p></details>' for q, a in p['faq'])
     rel = ''.join(f'<a href="/{pre}{s}">{e(T("Bukoteka za: " + NAZIV[s].lower()))}</a>' for s in p['srodne']) + f'<a href="/{pre}">{e(T("Naslovnica"))}</a>'
-    vrh = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/"
+    vrh = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/?jezik={jz}"
     sub = (f'{e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije"))} {e(T(p["tema"]))} {e(T("boju. Sve možeš promijeniti."))}'
            if p['tema'] else e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja. Sve možeš promijeniti.")))
     badge = 'hr' if k in ('hr', 'sr', 'bs', 'cg') else 'en'

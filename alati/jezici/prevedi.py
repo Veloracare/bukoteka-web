@@ -90,7 +90,9 @@ def složi(src, k):
         if t not in D: nedostaje.append(t); continue
         s = s[:a] + D[t] + s[b:]
     if nedostaje: sys.exit(f'{k}: nedostaje prijevod za:\n  ' + '\n  '.join(sorted(set(nedostaje))))
-    s = s.replace('<html lang="hr">', f'<html lang="{lang}">', 1)
+    jz = 'cnr' if k == 'cg' else k  # kod jezika u aplikaciji (?jezik=)
+    s = s.replace('<html lang="hr" data-jezik="hr">', f'<html lang="{lang}" data-jezik="{jz}">', 1)
+    s = s.replace('?jezik=hr"', f'?jezik={jz}"')
     s = s.replace('<link rel="canonical" href="https://bukoteka.hr/">', f'<link rel="canonical" href="{COM}/{k}/">', 1)
     s = re.sub(r'(<meta property="og:url" content=")https://bukoteka.hr/(")', rf'\1{COM}/{k}/\2', s)
     s = re.sub(r'(<meta property="og:locale" content=")[^"]*(")', rf'\1{loc}\2', s)
@@ -113,6 +115,8 @@ def složi(src, k):
         assert h in s, (k, h); s = s.replace(h, t, 1)
     for h, t in zip(HR_OPCIJE, OPCIJE[k]): s = s.replace(f'>{h}</option>', f'>{t}</option>', 1)
     if k in APP_COM: s = regionalne_cijene(s)
+    if k == 'sl':  # nema slovenskih oznaka trgovina: engleske umjesto hrvatskih (9. 12. 2026.)
+        s = s.replace('/img/app-store-hr.svg', '/img/app-store-en.svg').replace('/img/google-play-hr.png', '/img/google-play-en.png')
     s = s.replace('<!--JEZICI-->', jezicni_izbornik(k)).replace('>HR</summary>', f'>{oznaka}</summary>', 1)
     return s
 

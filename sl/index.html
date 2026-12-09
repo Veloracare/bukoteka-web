@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="sl">
+<html lang="sl" data-jezik="sl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bukoteka — aplikacija za naročanje in urnik terminov</title>
+<title>Bukoteka — urnik terminov in spletno naročanje za salone in obrti</title>
 <meta name="description" content="Spletno naročanje in urnik terminov za salone, brivnice, masaže, pasje salone, vulkanizerje in male obrti. Telefon in računalnik. 30 dni brezplačno.">
 <meta name="theme-color" content="#f6f3f0">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -23,7 +23,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bukoteka">
 <meta property="og:locale" content="sl_SI">
-<meta property="og:title" content="Bukoteka — aplikacija za naročanje in urnik terminov">
+<meta property="og:title" content="Bukoteka — urnik terminov in spletno naročanje za salone in obrti">
 <meta property="og:description" content="Urnik terminov in spletno naročanje za salone in male storitvene obrti. 30 dni brezplačno, brez kartice.">
 <meta property="og:url" content="https://bukoteka.com/sl/">
 <meta property="og:image" content="https://bukoteka.hr/og-image.png">
@@ -153,6 +153,7 @@ h2 .dot{color:var(--accent-strong)}
 .mini3 .card{padding:22px}
 .mini3 h3{margin:10px 0 6px;font-size:18px}
 .mini3 p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:719px){.mini3{margin-top:20px}.mini3.g3{gap:12px}.mini3 .card{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center;padding:18px 20px;border-radius:22px}.mini3 .ic{margin:0;width:40px;height:40px;border-radius:12px}.mini3 .ic svg{width:20px;height:20px}.mini3 h3{margin:0;font-size:17px;line-height:1.25}.mini3 p{grid-column:1/-1;margin-top:8px;font-size:14.5px;line-height:1.5}}
 .flow{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px;counter-reset:f}
 .flow li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
 .flow li:before{content:counter(f);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-weight:600}
@@ -384,7 +385,7 @@ footer .social a:hover{color:var(--ink,inherit)}
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://bukoteka.hr/#organization","name":"Bukoteka","url":"https://bukoteka.hr/","logo":"https://bukoteka.hr/icon-192.png","email":"bok@bukoteka.hr","sameAs":["https://www.facebook.com/bukoteka.hr"]},
 {"@type":"WebSite","@id":"https://bukoteka.hr/#website","name":"Bukoteka","alternateName":["bukoteka.hr"],"url":"https://bukoteka.hr/","inLanguage":"hr","publisher":{"@id":"https://bukoteka.hr/#organization"}},
-{"@type":"WebApplication","name":"Bukoteka","url":"https://app.bukoteka.hr/","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","inLanguage":["hr","en"],"description":"Raspored termina i online rezervacije za salone i male uslužne obrte.","publisher":{"@id":"https://bukoteka.hr/#organization"},"offers":[{"@type":"Offer","name":"Bukoteka","price":"9.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Bukoteka Online","price":"15.00","priceCurrency":"EUR"}]}
+{"@type":"WebApplication","name":"Bukoteka","url":"https://app.bukoteka.hr/","applicationCategory":"BusinessApplication","operatingSystem":"Web, iOS, Android","sameAs":["https://apps.apple.com/si/app/bukoteka-termini-za-salone/id6837406347","https://play.google.com/store/apps/details?id=hr.bukoteka.app"],"inLanguage":["hr","en"],"description":"Raspored termina i online rezervacije za salone i male uslužne obrte.","publisher":{"@id":"https://bukoteka.hr/#organization"},"offers":[{"@type":"Offer","name":"Bukoteka","price":"9.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Bukoteka Online","price":"15.00","priceCurrency":"EUR"}]}
 ]}
 </script>
 </head>
@@ -403,7 +404,7 @@ footer .social a:hover{color:var(--ink,inherit)}
       </nav>
       <details class="langmenu"><summary class="lang" aria-label="Jezik / Language">SL</summary><ul class="langs"><li><a href="https://bukoteka.hr/" hreflang="hr">Hrvatski · HR</a></li><li><a href="https://bukoteka.com/sl/" hreflang="sl" aria-current="page">Slovenščina · SL</a></li><li><a href="https://bukoteka.com/sr/" hreflang="sr-Latn">Srpski · SR</a></li><li><a href="https://bukoteka.com/bs/" hreflang="bs">Bosanski · BS</a></li><li><a href="https://bukoteka.com/cg/" hreflang="cnr">Crnogorski · CG</a></li></ul></details>
       <button class="lang" type="button" id="langBtn" aria-label="Switch to English">EN</button>
-      <a class="btn btn-accent btn-small" href="https://app.bukoteka.hr/"><span class="hr"><span class="short">Preizkusi</span><span class="long">Preizkusi brezplačno</span></span><span class="en"><span class="short">Try it</span><span class="long">Try for free</span></span></a>
+      <a class="btn btn-accent btn-small" href="https://app.bukoteka.hr/?jezik=sl"><span class="hr"><span class="short">Preizkusi</span><span class="long">Preizkusi brezplačno</span></span><span class="en"><span class="short">Try it</span><span class="long">Try for free</span></span></a>
     </div>
   </div>
 </header>
@@ -420,14 +421,14 @@ footer .social a:hover{color:var(--ink,inherit)}
       <p class="lead hr"><strong>Urnik terminov in spletno naročanje</strong> za tvoj salon ali obrt. Termin vpišeš v nekaj dotikih, stranke pa se lahko naročijo tudi same. Ti potrdiš.</p>
       <p class="lead en"><strong>Appointment schedule and online booking</strong> for your salon or business. Add an appointment in a few taps, or let clients book themselves. You confirm.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="https://app.bukoteka.hr/"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a>
+        <a class="btn btn-primary" href="https://app.bukoteka.hr/?jezik=sl"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a>
         </div>
       <ul class="checks hr"><li>30 dni brezplačno, brez kartice</li><li>iPhone, Android in brskalnik</li><li>Pomoč na WhatsAppu</li></ul>
       <ul class="checks en"><li>30 days free, no card</li><li>iPhone, Android and browser</li><li>Help on WhatsApp</li></ul>
       <a class="linkcta hr" href="#video">▶ Poglej, kako deluje (1 min)</a><a class="linkcta en" href="#video">▶ See how it works (1 min)</a>
       <div class="stores" id="trgovine">
-        <a class="badge" href="https://apps.apple.com/si/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img class="hr" src="/img/app-store-hr.svg?v=2" alt="Prenesi iz App Stora"><img class="en" src="/img/app-store-en.svg?v=2" alt="Download on the App Store"></a>
-        <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img class="hr" src="/img/google-play-hr.png?v=2" alt="Prenesi iz Google Playa"><img class="en" src="/img/google-play-en.png?v=2" alt="Get it on Google Play"></a>
+        <a class="badge" href="https://apps.apple.com/si/app/bukoteka-termini-za-salone/id6837406347" target="_blank" rel="noopener"><img class="hr" src="/img/app-store-en.svg?v=2" alt="Prenesi iz App Stora"><img class="en" loading="lazy" src="/img/app-store-en.svg?v=2" alt="Download on the App Store"></a>
+        <a class="badge gp" href="https://play.google.com/store/apps/details?id=hr.bukoteka.app" target="_blank" rel="noopener"><img class="hr" src="/img/google-play-en.png?v=2" alt="Prenesi iz Google Playa"><img class="en" loading="lazy" src="/img/google-play-en.png?v=2" alt="Get it on Google Play"></a>
       </div>
     </div>
 
@@ -580,8 +581,8 @@ footer .social a:hover{color:var(--ink,inherit)}
         <p class="hr">Minuta v aplikaciji, na izmišljenem testnem salonu.</p>
         <p class="en">One minute in the app, using a fictional test salon.</p>
         <figure class="videobox">
-          <video id="promo" controls preload="none" playsinline poster="/video/bukoteka-poster.jpg?v=g3" aria-label="Bukoteka — kako deluje">
-            <source src="/video/bukoteka-promo.mp4?v=g3" type="video/mp4">
+          <video id="promo" controls preload="none" playsinline poster="/video/bukoteka-poster.jpg?v=g6" aria-label="Bukoteka — kako deluje">
+            <source src="/video/bukoteka-promo.mp4?v=g6" type="video/mp4">
           </video>
         </figure>
       </div>
@@ -589,8 +590,9 @@ footer .social a:hover{color:var(--ink,inherit)}
     <details class="more-video reveal" id="upute">
       <summary><span class="hr">Navodila korak za korakom (77 s, v hrvaščini): od nastavitve do potrditve spletnega naročila</span><span class="en">Step-by-step guide (77 s): from setup to confirming an online booking</span></summary>
       <figure class="videobox">
-        <video controls preload="none" playsinline poster="/video/bukoteka-kako-se-koristi-poster.jpg?v=g4" aria-label="Kako uporabljati Bukoteko">
-          <source src="/video/bukoteka-kako-se-koristi.mp4?v=g5" type="video/mp4">
+        <video controls preload="none" playsinline poster="/video/bukoteka-kako-se-koristi-poster.jpg?v=g6" aria-label="Kako uporabljati Bukoteko">
+          <source src="/video/bukoteka-kako-se-koristi.mp4?v=g6" type="video/mp4">
+          <track kind="captions" src="/video/bukoteka-kako-se-koristi.hr.vtt?v=1" srclang="hr" label="Hrvatski">
         </video>
       </figure>
     </details>
@@ -636,7 +638,7 @@ footer .social a:hover{color:var(--ink,inherit)}
         <ul class="hr"><li>urnik, storitve, delovni čas in odmori</li><li>stranke, hiter vpis in »Obvesti stranko«</li><li>več zaposlenih, 6 jezikov, prazniki za 5 držav</li></ul>
         <ul class="en"><li>schedule, services, hours and breaks</li><li>clients, quick entry and “Message client”</li><li>several staff, 6 languages, holidays for 5 countries</li></ul>
         <p class="price"><b>9 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ali 90 € letno (2 meseca gratis)</small><small class="en">or €90 per year (2 months free)</small></p>
-        <div class="cta"><a class="btn btn-light" href="https://app.bukoteka.hr/"><span class="hr">Preizkusi brezplačno</span><span class="en">Try for free</span></a></div>
+        <div class="cta"><a class="btn btn-light" href="https://app.bukoteka.hr/?jezik=sl"><span class="hr">Preizkusi brezplačno</span><span class="en">Try for free</span></a></div>
       </div>
       <div class="card offer hl reveal d1">
         <span class="tag">Bukoteka Online</span>
@@ -646,7 +648,7 @@ footer .social a:hover{color:var(--ink,inherit)}
         <ul class="hr"><li>naročanje brez računa, ti potrdiš</li><li>potrditev ali zavrnitev z enim dotikom</li><li>mini spletna stran in čakalni seznam</li></ul>
         <ul class="en"><li>booking without an account, you confirm</li><li>confirm or decline in one tap</li><li>mini website and waiting list</li></ul>
         <p class="price"><b>15 €</b> <span class="per hr">mesečno</span><span class="per en">per month</span><small class="hr">ali 150 € letno (2 meseca gratis)</small><small class="en">or €150 per year (2 months free)</small></p>
-        <div class="cta"><a class="btn btn-primary" href="https://app.bukoteka.hr/"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a></div>
+        <div class="cta"><a class="btn btn-primary" href="https://app.bukoteka.hr/?jezik=sl"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a></div>
       </div>
     </div>
     <ul class="nofine reveal hr"><li>brez provizije za naročila</li><li>brez plačila za sporočila</li><li>brez vezave</li><li>cena je končna</li></ul>
@@ -691,7 +693,7 @@ footer .social a:hover{color:var(--ink,inherit)}
       <h2 class="hr">Začni danes<span class="dot">.</span></h2><h2 class="en">Start today<span class="dot">.</span></h2>
       <p class="hr">Prvih 30 dni brezplačno, bančne kartice ne potrebuješ. Salon nastaviš v nekaj minutah.</p>
       <p class="en">First 30 days free, no bank card needed. Set up your business in a few minutes.</p>
-      <div class="cta cta-center"><a class="btn btn-primary" href="https://app.bukoteka.hr/"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a></div>
+      <div class="cta cta-center"><a class="btn btn-primary" href="https://app.bukoteka.hr/?jezik=sl"><span class="plus" aria-hidden="true">+</span><span class="hr">Preizkusi 30 dni brezplačno</span><span class="en">Try free for 30 days</span></a></div>
       <p class="hr" style="margin-top:16px">Raje s pomočjo? <a href="https://wa.me/385919767046">Pošlji sporočilo na WhatsApp</a> in skupaj nastavimo salon ali pa <a href="#kontakt">pusti kontakt</a>.</p>
       <p class="en" style="margin-top:16px">Prefer some help? <a href="https://wa.me/385919767046">Message us on WhatsApp</a> and we'll set it up together, or <a href="#kontakt">leave your details</a>.</p>
     </div>
@@ -763,7 +765,7 @@ footer .social a:hover{color:var(--ink,inherit)}
     </div>
   </div>
 </section>
-<a class="stickycta" id="stickyCta" href="https://app.bukoteka.hr/"><span class="hr">Preizkusi 30 dni brezplačno <small>· brez kartice</small></span><span class="en">Try free for 30 days <small>· no card</small></span></a>
+<a class="stickycta" id="stickyCta" href="https://app.bukoteka.hr/?jezik=sl"><span class="hr">Preizkusi 30 dni brezplačno <small>· brez kartice</small></span><span class="en">Try free for 30 days <small>· no card</small></span></a>
 <script>(function(){var c=document.getElementById('stickyCta');if(!c||!('IntersectionObserver' in window))return;var hero=document.querySelector('.hero'),hide=[hero,document.getElementById('kreni'),document.getElementById('kontakt')].filter(Boolean),vis=new Set();var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?vis.add(e.target):vis.delete(e.target)});c.classList.toggle('on',vis.size===0)});hide.forEach(function(el){io.observe(el)})})();</script>
 </main>
 
@@ -780,6 +782,7 @@ footer .social a:hover{color:var(--ink,inherit)}
   b.addEventListener('click',function(){
     var en=h.lang!=='en';
     h.lang=en?'en':'sl';
+    document.querySelectorAll('a[href*="?jezik="]').forEach(function(x){x.href=x.href.replace(/jezik=[a-z]+/,'jezik='+(en?'en':h.getAttribute('data-jezik')))});
     b.textContent=en?'SL':'EN';
     b.setAttribute('aria-label',en?'Slovenščina':'Switch to English');
   });
