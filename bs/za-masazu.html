@@ -460,5 +460,6 @@ footer .social a:hover{color:var(--ink,inherit)}
     <div><a href="/privatnost">Zaštita privatnosti</a> · <a href="/uvjeti">Uslovi korištenja</a> · <a href="/podrska">Podrška</a> · Stranica ne koristi kolačiće.</div>
   </div>
 </footer>
+<script>/* D-65: oznake s letka, e-pošte ili koda partnera prenose se u poveznice na aplikaciju (bez kolačića). */(function(){try{var q=new URLSearchParams(location.search),p=[];['utm_source','utm_medium','utm_campaign','utm_content','ref','kod'].forEach(function(n){var v=q.get(n);if(v)p.push([n,v])});if(!p.length)return;var land=location.pathname.replace(/\.html$/,'').replace(/[^a-z0-9-]/gi,'').slice(0,40)||'naslovnica';document.querySelectorAll('a[href*="app.bukoteka."]').forEach(function(a){if(a.href.indexOf('/api/')>-1)return;var u=new URL(a.href);p.forEach(function(x){if(!u.searchParams.has(x[0]))u.searchParams.set(x[0],x[1])});u.searchParams.set('utm_landing',land);a.href=u.toString()})}catch(e){}})();</script>
 </body>
 </html>
