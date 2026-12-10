@@ -226,6 +226,11 @@ SL = {
 "i postavimo salon zajedno, ili": "in skupaj nastavimo salon ali pa",
 "ostavi kontakt": "pusti kontakt",
 "· bez kartice": "· brez kartice",
+# Teka (D-90, 10. 12. 2026.)
+"Raspored kao bilježnica": "Urnik kot zvezek",
+"Svaki dan je jedna stranica. Povučeš prstom i list se okrene na idući dan, a na računalu vidiš dva dana jedan uz drugi. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Vsak dan je ena stran. Povlečeš s prstom in list se obrne na naslednji dan, na računalniku pa vidiš dva dneva drug ob drugem. Tapni prazno mesto, izberi storitev in stranko in termin je vpisan. Državni prazniki so že vpisani za Hrvaško, Slovenijo, Bosno in Hercegovino, Srbijo in Črno goro.",
+"listaš dane prstom": "dneve listaš s prstom",
+"Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Urnik v Bukoteki: dan kot stran zvezka s termini (testni podatki)",
 }
 
 BS = {
@@ -452,6 +457,11 @@ BS = {
 "i postavimo salon zajedno, ili": "i zajedno podesimo salon, ili",
 "ostavi kontakt": "ostavi kontakt",
 "· bez kartice": "· bez kartice",
+# Teka (D-90, 10. 12. 2026.)
+"Raspored kao bilježnica": "Raspored kao sveska",
+"Svaki dan je jedna stranica. Povučeš prstom i list se okrene na idući dan, a na računalu vidiš dva dana jedan uz drugi. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Svaki dan je jedna stranica. Povučeš prstom i list se okrene na sljedeći dan, a na računaru vidiš dva dana jedan pored drugog. Dodirni prazno mjesto, izaberi uslugu i klijenta i termin je upisan. Državni praznici su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.",
+"listaš dane prstom": "listaš dane prstom",
+"Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Raspored u Bukoteci: dan kao stranica sveske s terminima (testni podaci)",
 }
 
 # Crnogorski: kao bosanski, uz „nalog” umjesto „račun” (kao u aplikaciji) i redoslijed zemalja/valute za Crnu Goru.
@@ -480,4 +490,6 @@ SR_RAZLIKE = {
 "Online rezervacije i raspored termina za salone, brijačnice, masažu, groomere, vulkanizere i male obrte. Mobitel i računalo. 30 dana besplatno.": "Online zakazivanje i raspored termina za salone, berbernice, masažu, grooming salone, vulkanizere i male zanate. Telefon i računar. 30 dana besplatno.",
 # Nova naslovnica (P2, 9. 12. 2026.)
 "Usluge i trajanja, radno vrijeme, odmori i slobodni dani na jednom mjestu. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Usluge i trajanja, radno vreme, pauze i slobodni dani na jednom mestu. Dodirni prazno mesto, izaberi uslugu i klijenta i termin je upisan. Državni praznici su već upisani za Srbiju, Bosnu i Hercegovinu (Federacija BiH i Republika Srpska), Crnu Goru, Hrvatsku i Sloveniju.",
+# Teka (D-90, 10. 12. 2026.)
+"Svaki dan je jedna stranica. Povučeš prstom i list se okrene na idući dan, a na računalu vidiš dva dana jedan uz drugi. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Svaki dan je jedna stranica. Povučeš prstom i list se okrene na sledeći dan, a na računaru vidiš dva dana jedan pored drugog. Dodirni prazno mesto, izaberi uslugu i klijenta i termin je upisan. Državni praznici su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.",
 }
