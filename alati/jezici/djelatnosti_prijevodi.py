@@ -2,6 +2,8 @@
 Redak: (hrvatski, slovenski, bosanski). Crnogorski = bosanski + CG_RAZLIKE; srpski = ekavica iz crnogorskog (prevedi.ekz) + SR_RAZLIKE.
 Nazivi usluga su isti kao u aplikaciji (termino/web/messages.*.js)."""
 R = [
+("Dan kozmetičkog salona u Bukoteci (testni podaci)", "Dan kozmetičnega salona v Bukoteki (testni podatki)", "Dan kozmetičkog salona u Bukoteci (testni podaci)"),
+("Dan salona za nokte u Bukoteci (testni podaci)", "Dan salona za nohte v Bukoteki (testni podatki)", "Dan salona za nokte u Bukoteci (testni podaci)"),
 ("Radno vrijeme i odmori u Bukoteci (testni podaci)", "Delovni čas in odmori v Bukoteki (testni podatki)", "Radno vrijeme i pauze u Bukoteci (testni podaci)"),
 # predložak
 ("Isprobaj 30 dana besplatno", "Preizkusi 30 dni brezplačno", "Isprobaj 30 dana besplatno"),
