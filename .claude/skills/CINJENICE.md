@@ -46,7 +46,11 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - Nema web stranice salona s adresom, galerijom i cijenama.
 
 ## Najave (samo odobrene formulacije)
-- Fiskalizacija: ČEKA IVANOVU ODLUKU. Dok je ovdje ne upiše, ne spominji fiskalizaciju javno.
+- Fiskalizacija (Ivanova odluka 11. 12. 2026.): smije se reći samo ovo, bez „uskoro” i bez datuma:
+  „Bukoteka radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.”
+  „Razmatramo izdavanje fiskalnih računa izravno iz Bukoteke. Još nije dostupno i nemamo datum. Ako te zanima, javi nam interes (bok@bukoteka.hr), bez obveze.”
+  Fiskalizacija se ne navodi kao značajka, ne ide u cjenik ni usporedbe i nije razlog za pretplatu.
+  Javljanja interesa bilježe se u evidenciji outreacha na Driveu (list „Interes fiskalizacija”).
 
 ## Brend i ton
 - Ime: Bukoteka = booking + teka. „Teka” je naš stil: bilježnica, linije, rukom pisano, s poštovanjem prema teki.
