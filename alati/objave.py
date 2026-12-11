@@ -119,6 +119,12 @@ def shell(title, desc, url, body, ld, ogtype='article'):
 <main>
 {body}
 <section class="tight">
+  <div class="wrap" style="max-width:792px">
+    <h2>Za sve koji rade po terminima<span class="dot">.</span></h2>
+    <ul class="pills djel"><li><a href="/za-frizere">Frizeri</a></li><li><a href="/za-kozmeticare">Kozmetičari</a></li><li><a href="/za-nokte">Saloni za nokte</a></li><li><a href="/za-barbere">Barberi i brijačnice</a></li><li><a href="/za-masazu">Masaža i wellness</a></li><li><a href="/za-osobne-trenere">Osobni treneri, joga i pilates</a></li><li><a href="/za-groomere">Grooming saloni</a></li><li><a href="/za-vulkanizere">Vulkanizeri</a></li></ul>
+  </div>
+</section>
+<section class="tight">
   <div class="wrap">
     <div class="final">
       <h2>Prebaci teku u mobitel<span class="dot">.</span></h2>
@@ -179,12 +185,12 @@ def index_page(posts):
   <div class="wrap" style="max-width:792px">
     <p class="crumbs"><a href="/">Bukoteka</a> › Objave</p>
     <h1>Iz teke<span class="dot">.</span></h1>
-    <p class="meta">Kratki savjeti za salone i male obrte: termini, raspored, klijenti i godina unaprijed.</p>
+    <p class="meta">Kratki savjeti za salone, obrte i sve koji rade po terminima: raspored, klijenti, online rezervacije i godina unaprijed.</p>
     <ul class="ob-list">{items}</ul>
   </div>
 </section>"""
-    return shell("Objave: savjeti za salone i male obrte · Bukoteka",
-                 "Kratki savjeti za salone i male uslužne obrte: kako voditi termine, postaviti godinu i primati online rezervacije.",
+    return shell("Objave: savjeti za salone i obrte koji rade po terminima · Bukoteka",
+                 "Kratki savjeti za frizere, kozmetičare, barbere, masažu, groomere, vulkanizere, trenere i sve koji rade po terminima.",
                  url, body, ld, 'website').replace('{APP}', app('objave'))
 
 

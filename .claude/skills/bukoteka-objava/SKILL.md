@@ -12,17 +12,21 @@ Kvaliteta je važnija od broja: Google kažnjava masovni AI sadržaj. Najviše 1
 1. Pročitaj `.claude/skills/CINJENICE.md`. Tvrdnje o aplikaciji smiju biti samo odande.
 2. Pogledaj postojeće objave u `objave/izvori/` da ne ponoviš temu.
 3. Odaberi temu s popisa ispod (prva koja još nije napisana) ili onu koju je Ivan zadao.
-   Tema mora odgovarati na stvarno pitanje vlasnika salona, ne opisivati Bukoteku.
+   Tema mora odgovarati na stvarno pitanje vlasnika salona ili obrta, ne opisivati Bukoteku.
+   Svaka objava ima barem jedan primjer izvan beauty djelatnosti ili je posvećena jednoj od njih.
 
-## Popis tema (redom)
-- Kako smanjiti „nedolaske” bez SMS podsjetnika (poruka dan prije, pravila otkazivanja, kapara izvan aplikacije) — pošteno navesti da Bukoteka ne šalje SMS.
-- Kako postaviti Google profil tvrtke za salon (korak po korak) i gdje staviti poveznicu za rezervacije.
-- Koliko traju usluge: primjeri trajanja za frizere, nokte, kozmetiku (iz predložaka u aplikaciji, vidi alati/djelatnosti.py).
-- Kako organizirati raspored kad u salonu radi više osoba.
-- Pravila otkazivanja termina: primjeri teksta za salon.
-- Rokovnik vs. aplikacija za barbere / za kozmetičarke (inačica objave „teka ili aplikacija” po djelatnosti).
-- Godišnji odmor salona: kako ga najaviti klijentima.
-- Prvi tjedan s aplikacijom: kako prebaciti termine iz teke.
+## Popis tema (redom; djelatnosti se izmjenjuju, vidi CINJENICE.md „Djelatnosti”)
+- Kako smanjiti „nedolaske”: poruka dan prije jednim dodirom (WhatsApp/SMS sa svog broja), pravila otkazivanja, lista čekanja. Pošteno: Bukoteka sama ne šalje automatske SMS-ove.
+- Vulkanizeri: kako preživjeti sezonu zamjene guma bez gužve na telefonu (objaviti u veljači/ožujku i rujnu/listopadu).
+- Kako postaviti Google profil tvrtke korak po korak i gdje staviti poveznicu na mini web stranicu i rezervacije.
+- Osobni treneri: stalni klijenti i ponavljajući termini; siječanjski val novih klijenata.
+- Koliko traju usluge: primjeri trajanja po djelatnosti (s odredišnih stranica / alati/djelatnosti.py).
+- Grooming: mali i veliki pas, različita trajanja, vlasnici kao klijenti.
+- Kako organizirati raspored kad radi više osoba (salon, wellness, barber shop).
+- Masaža i wellness: odmor između tretmana, klijent bira osobu.
+- Cjenik iz fotografije: kako prebaciti teku i cjenik u aplikaciju za 10 minuta.
+- Pravila otkazivanja termina: primjeri teksta za različite djelatnosti.
+- Godišnji odmor: kako ga najaviti klijentima.
 
 ## Pisanje
 - Datoteka: `objave/izvori/GGGG-MM-DD-slug.md`, zaglavlje kao u postojećim objavama
