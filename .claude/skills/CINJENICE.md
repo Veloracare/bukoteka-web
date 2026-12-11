@@ -56,6 +56,7 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   i „postavimo zajedno” za njihove klijente. Poruka: Bukoteka ne izdaje račune i radi uz postojeću blagajnu, pa se u knjigovodstvu ništa ne mijenja.
 - Strukovne škole (frizer, kozmetičar, pediker, maser): Bukoteka besplatno za nastavu do kraja školske godine 2026./2027. (31. 8. 2027.),
   za vježbu s izmišljenim klijentima (bez osobnih podataka učenika i stvarnih klijenata). Po želji online gostujući sat (oko 45 minuta).
+- Opis za urede: PDF „Bukoteka za salone (za knjigovodstvene urede).pdf” u mapi Bukoteke na Driveu. Kad ured odgovori „može”, pripremi odgovor s tim PDF-om u privitku.
 - Partnerima jedna poruka i najviše jedan podsjetnik, nacrti u Gmailu, šalje Ivan.
 
 ## Najave (samo odobrene formulacije)
