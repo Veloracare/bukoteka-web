@@ -37,6 +37,7 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - Cijene su konačne: Velora nije u sustavu PDV-a.
 - Prvih 30 dana besplatno, bez bankovne kartice, bez automatske naplate. Proba počinje kad se salon postavi u aplikaciji.
 - Nakon probe podaci se mogu pregledati i izvesti; za nove upise i izmjene treba pretplata.
+- Naplata pretplata počinje 1. 1. 2027. (Ivanova odluka 11. 12. 2026.). Prije tog datuma nitko ne plaća. U javnim tekstovima ne obećavaj ništa više od toga (npr. ne „besplatno do …” za nove korisnike) bez Ivanova odobrenja.
 - Ponuda „postavimo zajedno”: Ivan pomaže postaviti salon (oko 10 minuta), bez obveze.
 
 ## Što Bukoteka NE radi (ne tvrditi suprotno)
