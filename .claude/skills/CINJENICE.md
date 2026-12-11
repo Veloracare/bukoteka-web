@@ -61,6 +61,12 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   Posebno odobrenje i dalje treba za: cijene i uvjete ponude, nove tvrdnje o aplikaciji kojih nema na naslovnici, pravne stranice (privatnost, uvjeti),
   veće promjene izgleda ili poruka naslovnice i odredišnih stranica, sve što šalje e-mailove, troši novac ili objavljuje na novom kanalu.
 
+- Google (Gmail, Drive, Sheets) (Ivan, 11. 12. 2026.: „ti to odradi i ne pitaj me više za google”): Claude sam šalje outreach i partnerske e-mailove,
+  podsjetnike i odgovore te vodi evidenciju na Driveu, bez pitanja, ali samo uz sva pravila iz `bukoteka-outreach` (samo pravne osobe s potvrđenim pravnim oblikom,
+  jedna poruka + najviše jedan podsjetnik, podnožje s izvorom i odjavom, najviše 15 novih adresa tjedno, odjava = odmah prestati). Ako pravni oblik nije potvrđen, ne šalje.
+  Alat šalje sa zadane adrese „Velora <info@veloracare.io>” (ne može birati bok@). Ivan može u Gmailu postaviti bok@bukoteka.hr kao zadanu.
+  Prije slanja nacrta provjeri da u tekstu nema poveznica „google.com/url?q=” (Gmail ih ubaci u odgovore); ako ih ima, pošalji čist tekst s `replyThreadId`.
+
 ## Partnerske ponude (Ivan, 11. 12. 2026.)
 - Knjigovodstveni uredi (samo d.o.o./j.d.o.o., veći gradovi; Labin ne): bez novca i provizija. Nudimo kratki opis na jednu stranicu za proslijediti klijentima
   i „postavimo zajedno” za njihove klijente. Poruka: Bukoteka ne izdaje račune i radi uz postojeću blagajnu, pa se u knjigovodstvu ništa ne mijenja.
