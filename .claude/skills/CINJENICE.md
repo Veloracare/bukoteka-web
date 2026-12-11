@@ -1,0 +1,76 @@
+# Bukoteka: činjenice za prodaju (jedini izvor istine za tvrdnje)
+
+Stanje: 11. 12. 2026. Svaka tvrdnja u objavi, e-mailu ili oglasu mora se moći naći ovdje ili na naslovnici bukoteka.hr (FAQ).
+Ako nešto nije ovdje, ne tvrdi to. Pitaj Ivana i dopiši ovdje s datumom kad potvrdi.
+
+Ovaj repozitorij je javan (GitHub Pages). Ovdje nema imena primatelja, e-mail adresa, OIB-a kupaca ni drugih osobnih podataka.
+Popisi primatelja i evidencija outreacha su samo na Google Driveu.
+
+## Što Bukoteka radi (potvrđeno)
+- Raspored termina za salone i male uslužne obrte: frizeri, barberi, kozmetika, nokti, masaža, groomeri, vulkanizeri, osobni treneri, joga, pilates.
+- Radi u pregledniku na mobitelu, tabletu i računalu (app.bukoteka.hr). Potrebna je internetska veza.
+- Aplikacija je na Google Playu i u App Storeu (iPhone), uz rad u pregledniku. (Ispravljeno 11. 12. 2026. prema naslovnici.)
+- Brzi upis: dodir na prazno mjesto, odabir usluge i klijenta. Početak termina na bilo koju minutu.
+- Usluge i trajanja, radno vrijeme, dnevni odmori, slobodni dani. Državni blagdani su već upisani.
+- Pri odabiru djelatnosti aplikacija predloži usluge i trajanja; sve se može promijeniti.
+- Klijenti: ime i telefon, spremljeni klijenti, odabir kontakta na podržanim mobitelima, uvoz .vcf.
+- Uvoz usluga i klijenata iz tablice ili Excela (Postavke, „Uvezi popis ili Excel”).
+- Bukoteka sama ne šalje automatske SMS ni e-mail podsjetnike; podsjetnik salon šalje WhatsAppom ili SMS-om sa svog mobitela.
+- Više djelatnika: svatko ima svoje radno vrijeme i usluge; termin se veže uz osobu. Djelatniku se šalje poveznica za prijavu, pristup se može ukinuti.
+- Jezici: hrvatski, slovenski, srpski, bosanski, crnogorski i engleski. Blagdani upisani za HR, SI, BiH, RS i CG.
+- Bez oglasa.
+- Kratki vodič u aplikaciji za prve korake.
+- Prijava: Google, e-mail i lozinka, na iPhoneu Apple.
+
+## Bukoteka Online (15 €)
+- Poveznica za rezervacije koju salon dijeli (Google profil tvrtke, Facebook, WhatsApp, vizitka).
+- Mini web stranica salona (prema FAQ-u na naslovnici, 11. 12. 2026.): logo, naslovna slika, opis, usluge i cijene, telefon, Instagram i adresa s Google Maps pinom; klijent na njoj odmah rezervira termin i upisuje ime i telefon.
+- Ako salon već ima web, na njega doda traku za rezervacije.
+- Zato smijemo reći: „Ne treba ti web stranica: uz Bukoteku Online salon dobiva svoju stranicu.” Google profil tvrtke i dalje preporučujemo kao izvor posjeta.
+- Klijent ne treba račun. Dobiva svoju poveznicu za promjenu ili otkazivanje prema pravilima salona.
+- Salon bira: rezervacija se potvrđuje odmah ili čeka potvrdu (preporučeno). Pravila: sati unaprijed za rezervaciju, otkazivanje, promjenu; broj promjena; koliko dana unaprijed.
+- Klijent može odabrati osobu ili „bilo tko slobodan”.
+- Nakon potvrde klijent može termin dodati u kalendar na mobitelu.
+- Online rezervacije se uključuju i isključuju u Postavkama.
+
+## Cijene i proba
+- Bukoteka: 9 € mjesečno ili 90 € godišnje. Bukoteka Online: 15 € mjesečno ili 150 € godišnje (2 mjeseca gratis).
+- Cijene su konačne: Velora nije u sustavu PDV-a.
+- Prvih 30 dana besplatno, bez bankovne kartice, bez automatske naplate. Proba počinje kad se salon postavi u aplikaciji.
+- Nakon probe podaci se mogu pregledati i izvesti; za nove upise i izmjene treba pretplata.
+- Naplata pretplata počinje 1. 1. 2027. (Ivanova odluka 11. 12. 2026.). Prije tog datuma nitko ne plaća. U javnim tekstovima ne obećavaj ništa više od toga (npr. ne „besplatno do …” za nove korisnike) bez Ivanova odobrenja.
+- Ponuda „postavimo zajedno”: Ivan pomaže postaviti salon (oko 10 minuta), bez obveze.
+
+## Što Bukoteka NE radi (ne tvrditi suprotno)
+- NE šalje SMS ni e-mail podsjetnike klijentima.
+- NE izdaje račune i NE radi fiskalizaciju. Najava fiskalizacije samo u obliku koji je Ivan odobrio (vidi dolje).
+- NE prima plaćanja ni kapare.
+
+## Trajna odobrenja
+- Facebook (Ivan, 11. 12. 2026.: „odobravam stalno prema dogovorenom rasporedu”): objave na Facebook stranici Bukoteka smiju se zakazati bez pojedinačnog odobrenja,
+  3 tjedno (pon, sri, pet u 19:30), samo na kanalu „Bukoteka” u Bufferu, samo s tvrdnjama iz ovog dokumenta, bez najava „uskoro”.
+  Ne vrijedi za: web objave (pull request), e-mailove, plaćene oglase ni druge kanale.
+
+## Partnerske ponude (Ivan, 11. 12. 2026.)
+- Knjigovodstveni uredi (samo d.o.o./j.d.o.o., veći gradovi; Labin ne): bez novca i provizija. Nudimo kratki opis na jednu stranicu za proslijediti klijentima
+  i „postavimo zajedno” za njihove klijente. Poruka: Bukoteka ne izdaje račune i radi uz postojeću blagajnu, pa se u knjigovodstvu ništa ne mijenja.
+- Strukovne škole (frizer, kozmetičar, pediker, maser): Bukoteka besplatno za nastavu do kraja školske godine 2026./2027. (31. 8. 2027.),
+  za vježbu s izmišljenim klijentima (bez osobnih podataka učenika i stvarnih klijenata). Po želji online gostujući sat (oko 45 minuta).
+- Opis za urede: PDF „Bukoteka za salone (za knjigovodstvene urede).pdf” u mapi Bukoteke na Driveu. Kad ured odgovori „može”, pripremi odgovor s tim PDF-om u privitku.
+- Partnerima jedna poruka i najviše jedan podsjetnik, nacrti u Gmailu, šalje Ivan.
+
+## Najave (samo odobrene formulacije)
+- Fiskalizacija (Ivanova odluka 11. 12. 2026.): smije se reći samo ovo, bez „uskoro” i bez datuma:
+  „Bukoteka radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.”
+  „Razmatramo izdavanje fiskalnih računa izravno iz Bukoteke. Još nije dostupno i nemamo datum. Ako te zanima, javi nam interes (bok@bukoteka.hr), bez obveze.”
+  Fiskalizacija se ne navodi kao značajka, ne ide u cjenik ni usporedbe i nije razlog za pretplatu.
+  Javljanja interesa bilježe se u evidenciji outreacha na Driveu (list „Interes fiskalizacija”).
+
+## Brend i ton
+- Ime: Bukoteka = booking + teka. „Teka” je naš stil: bilježnica, linije, rukom pisano, s poštovanjem prema teki.
+  Ne rugamo se bilježnici. Poruka: „Teka radi. Bukoteka je teka koja pamti umjesto tebe.”
+- Web, objave i društvene mreže: „ti”. Hladni e-mail i prvi kontakt: „Vi”.
+- Kratke rečenice, bez marketinških superlativa („najbolji”, „revolucionarni”), bez izmišljenih brojki i recenzija.
+- Hrvatski standard, navodnici „ovako”, datumi „11. 12. 2026.”.
+- Kontakt: bok@bukoteka.hr, WhatsApp samo kao odgovor na upit (ne pišemo prvi). Facebook: facebook.com/bukoteka.hr. Instagrama nema.
+- Pravni subjekt: Velora, obrt Ivana Brezca, Kapelica 1A, 52220 Kapelica.
