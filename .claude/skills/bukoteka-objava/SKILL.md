@@ -50,4 +50,4 @@ Ako nije, spremi ih u tjedni paket na Driveu.
 
 ## Objavljivanje
 Web se objavljuje spajanjem u `main` (GitHub Pages). Nikad ne guraj izravno u `main`.
-Commitaj na radnu granu, otvori pull request s naslovom „Objava: <naslov>” i kratkim sažetkom; Ivan spaja jednim klikom.
+Commitaj na radnu granu i otvori pull request s naslovom „Objava: <naslov>” i kratkim sažetkom. Ako PR spada u trajno odobrenje za spajanje (CINJENICE.md, „Trajna odobrenja”) i provjere prolaze, spoji ga sam (`gh api -X PUT repos/Veloracare/bukoteka-web/pulls/<n>/merge -f merge_method=merge`) i javi Ivanu u tjednom paketu. Inače ga ostavi otvorenog za Ivana.

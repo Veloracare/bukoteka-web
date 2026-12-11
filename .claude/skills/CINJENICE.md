@@ -55,6 +55,12 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   3 tjedno (pon, sri, pet u 19:30), samo na kanalu „Bukoteka” u Bufferu, samo s tvrdnjama iz ovog dokumenta, bez najava „uskoro”.
   Ne vrijedi za: web objave (pull request), e-mailove, plaćene oglase ni druge kanale.
 
+- Spajanje PR-ova u `main` (Ivan, 11. 12. 2026.: „ubuduće spajaj sam sve što ne treba posebno odobrenje”). Claude smije sam spojiti PR koji sadrži samo:
+  nove ili ispravljene objave na /objave/, ispravke tvrdnji prema ovom dokumentu, sitne popravke (tipfeleri, poveznice, slike, SEO), promjene u `.claude/skills/`.
+  Prije spajanja: generator radi, Playwright pregled bez grešaka, `mergeable_state: clean`, nijedan tuđi rad na `main` se ne briše.
+  Posebno odobrenje i dalje treba za: cijene i uvjete ponude, nove tvrdnje o aplikaciji kojih nema na naslovnici, pravne stranice (privatnost, uvjeti),
+  veće promjene izgleda ili poruka naslovnice i odredišnih stranica, sve što šalje e-mailove, troši novac ili objavljuje na novom kanalu.
+
 ## Partnerske ponude (Ivan, 11. 12. 2026.)
 - Knjigovodstveni uredi (samo d.o.o./j.d.o.o., veći gradovi; Labin ne): bez novca i provizija. Nudimo kratki opis na jednu stranicu za proslijediti klijentima
   i „postavimo zajedno” za njihove klijente. Poruka: Bukoteka ne izdaje račune i radi uz postojeću blagajnu, pa se u knjigovodstvu ništa ne mijenja.
