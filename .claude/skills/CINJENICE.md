@@ -45,6 +45,11 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - NE prima plaćanja ni kapare.
 - Nema web stranice salona s adresom, galerijom i cijenama.
 
+## Trajna odobrenja
+- Facebook (Ivan, 11. 12. 2026.: „odobravam stalno prema dogovorenom rasporedu”): objave na Facebook stranici Bukoteka smiju se zakazati bez pojedinačnog odobrenja,
+  3 tjedno (pon, sri, pet u 19:30), samo na kanalu „Bukoteka” u Bufferu, samo s tvrdnjama iz ovog dokumenta, bez najava „uskoro”.
+  Ne vrijedi za: web objave (pull request), e-mailove, plaćene oglase ni druge kanale.
+
 ## Najave (samo odobrene formulacije)
 - Fiskalizacija (Ivanova odluka 11. 12. 2026.): smije se reći samo ovo, bez „uskoro” i bez datuma:
   „Bukoteka radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.”

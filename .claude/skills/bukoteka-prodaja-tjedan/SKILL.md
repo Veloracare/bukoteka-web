@@ -17,7 +17,7 @@ Ništa ne ide van (objava na webu, Facebook, e-mail) bez njegova odobrenja, osim
 2. **Objava na webu:** skill `bukoteka-objava` (najviše 1 tjedno). Otvori pull request.
 3. **Facebook:** 3 objave tjedno (pon, sri, pet u 19:30): 2 vezane uz novu objavu + 1 „iz teke” (savjet, anketa, humor iz salona).
    Preko Buffera samo ako je kanal Facebook stranice Bukoteke spojen (provjeri `list_channels`; NE koristi LinkedIn kanal Velora Advisory za Bukoteku).
-   Dok Ivan ne da trajno odobrenje, objave spremi kao ideje/nacrte, ne u red.
+   Trajno odobrenje (vidi CINJENICE.md): objave zakaži izravno (`customScheduled`, pon/sri/pet 19:30 Europe/Zagreb), samo na Facebook stranicu Bukoteka, samo s tvrdnjama iz CINJENICE.md. Besplatni Buffer drži najviše 10 zakazanih objava, pa zakazuj tjedan po tjedan.
 4. **Outreach:** skill `bukoteka-outreach` (nacrti u Gmailu + evidencija).
 5. **Paket za odobrenje:** jedan Google Doc na Driveu „Bukoteka — prodajni tjedan <datum>” u mapi Bukoteke (id mape 1ZNcUAWdJs8dSySFaXcn4nWt2FN22Kj54) s:
    - brojkama tjedna (tablica, usporedba s prošlim tjednom),
