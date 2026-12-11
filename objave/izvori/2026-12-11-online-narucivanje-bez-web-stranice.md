@@ -22,7 +22,9 @@ Ako ga još nemaš ili ga dugo nisi uređivao, provjeri:
 
 ## Dio 2: poveznica za online rezervacije
 
-Drugi dio je mjesto gdje klijent sam bira uslugu i termin. U Bukoteci Online to je tvoja poveznica za rezervacije. Klijent je otvori, odabere uslugu, vidi slobodne termine i upiše ime i telefon. **Ne treba mu račun ni aplikacija.**
+Drugi dio je mjesto gdje klijent sam bira uslugu i termin. U Bukoteci Online to je tvoja mala web stranica salona: logo, naslovna slika, opis, usluge i cijene, telefon, Instagram i adresa s pinom na Google karti. Klijent je otvori, odabere uslugu, vidi slobodne termine i upiše ime i telefon. **Ne treba mu račun ni aplikacija.**
+
+Ako već imaš web, na njega samo dodaš traku za rezervacije.
 
 Poveznicu staviš na Google profil (polje za web ili za rezervacije), na Facebook, u WhatsApp status ili na vizitku.
 
@@ -36,7 +38,7 @@ Online rezervacije uključuješ i isključuješ u postavkama. Ako želiš uzeti 
 
 ## Kad ipak treba web stranica
 
-Iskreno: ako želiš prodavati proizvode, pisati članke ili imati galeriju s puno radova, web stranica ima smisla. Također, naša stranica za rezervacije prikazuje usluge i slobodne termine, a adresu, telefon i fotografije klijenti nalaze na Google profilu. Zato preporučujemo oboje zajedno.
+Iskreno: ako želiš prodavati proizvode ili pisati članke, klasična web stranica ima smisla. Google profil svejedno preporučujemo, jer te ljudi prvo nađu na Google karti, a odande jednim dodirom stižu na tvoju stranicu za rezervacije.
 
 Za sve ostalo vrijedi: **Google profil + poveznica za naručivanje = gotovo**.
 

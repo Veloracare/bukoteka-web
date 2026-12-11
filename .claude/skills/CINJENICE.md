@@ -9,23 +9,24 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 ## Što Bukoteka radi (potvrđeno)
 - Raspored termina za salone i male uslužne obrte: frizeri, barberi, kozmetika, nokti, masaža, groomeri, vulkanizeri, osobni treneri, joga, pilates.
 - Radi u pregledniku na mobitelu, tabletu i računalu (app.bukoteka.hr). Potrebna je internetska veza.
-- Android aplikacija je na Google Playu. iPhone aplikacija: „uskoro u App Storeu” (nema datuma, ne obećavati datum).
+- Aplikacija je na Google Playu i u App Storeu (iPhone), uz rad u pregledniku. (Ispravljeno 11. 12. 2026. prema naslovnici.)
 - Brzi upis: dodir na prazno mjesto, odabir usluge i klijenta. Početak termina na bilo koju minutu.
 - Usluge i trajanja, radno vrijeme, dnevni odmori, slobodni dani. Državni blagdani su već upisani.
 - Pri odabiru djelatnosti aplikacija predloži usluge i trajanja; sve se može promijeniti.
 - Klijenti: ime i telefon, spremljeni klijenti, odabir kontakta na podržanim mobitelima, uvoz .vcf.
+- Uvoz usluga i klijenata iz tablice ili Excela (Postavke, „Uvezi popis ili Excel”).
+- Bukoteka sama ne šalje automatske SMS ni e-mail podsjetnike; podsjetnik salon šalje WhatsAppom ili SMS-om sa svog mobitela.
 - Više djelatnika: svatko ima svoje radno vrijeme i usluge; termin se veže uz osobu. Djelatniku se šalje poveznica za prijavu, pristup se može ukinuti.
-- Hrvatski i engleski.
+- Jezici: hrvatski, slovenski, srpski, bosanski, crnogorski i engleski. Blagdani upisani za HR, SI, BiH, RS i CG.
 - Bez oglasa.
 - Kratki vodič u aplikaciji za prve korake.
 - Prijava: Google, e-mail i lozinka, na iPhoneu Apple.
 
 ## Bukoteka Online (15 €)
 - Poveznica za rezervacije koju salon dijeli (Google profil tvrtke, Facebook, WhatsApp, vizitka).
-- Javna stranica prikazuje: naziv salona, usluge s trajanjem, slobodne termine; klijent upisuje ime i telefon.
-- Javna stranica NE prikazuje adresu, telefon, cijene, radno vrijeme ni fotografije (stanje 11. 12. 2026.).
-  Zato ne pišemo „ne treba vam web stranica”, nego „za online naručivanje ne treba vam web stranica”
-  i preporučujemo Google profil tvrtke + poveznicu.
+- Mini web stranica salona (prema FAQ-u na naslovnici, 11. 12. 2026.): logo, naslovna slika, opis, usluge i cijene, telefon, Instagram i adresa s Google Maps pinom; klijent na njoj odmah rezervira termin i upisuje ime i telefon.
+- Ako salon već ima web, na njega doda traku za rezervacije.
+- Zato smijemo reći: „Ne treba ti web stranica: uz Bukoteku Online salon dobiva svoju stranicu.” Google profil tvrtke i dalje preporučujemo kao izvor posjeta.
 - Klijent ne treba račun. Dobiva svoju poveznicu za promjenu ili otkazivanje prema pravilima salona.
 - Salon bira: rezervacija se potvrđuje odmah ili čeka potvrdu (preporučeno). Pravila: sati unaprijed za rezervaciju, otkazivanje, promjenu; broj promjena; koliko dana unaprijed.
 - Klijent može odabrati osobu ili „bilo tko slobodan”.
@@ -44,7 +45,6 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - NE šalje SMS ni e-mail podsjetnike klijentima.
 - NE izdaje račune i NE radi fiskalizaciju. Najava fiskalizacije samo u obliku koji je Ivan odobrio (vidi dolje).
 - NE prima plaćanja ni kapare.
-- Nema web stranice salona s adresom, galerijom i cijenama.
 
 ## Trajna odobrenja
 - Facebook (Ivan, 11. 12. 2026.: „odobravam stalno prema dogovorenom rasporedu”): objave na Facebook stranici Bukoteka smiju se zakazati bez pojedinačnog odobrenja,

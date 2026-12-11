@@ -24,7 +24,7 @@ description: Pripremi sljedeći val hladnih e-mailova salonima (samo d.o.o. i j.
 3. Podsjetnici: onima kojima je prva poruka poslana prije 4–7 radnih dana, bez odgovora i bez podsjetnika.
 4. Novi val: najviše 15 novih adresa tjedno s popisa kandidata. Prije uvrštavanja provjeri pravni oblik u registru i da salon već nema online sustav (Fresha, Zoyya, Booksy, Terminica, SrediMe na webu ili Instagramu).
 5. Tekst: personaliziraj prvu rečenicu (grad, djelatnost, nešto javno o salonu). Čisti tekst, bez slika i pixela, „Vi”.
-   Poruka mora biti istinita prema `.claude/skills/CINJENICE.md`. Kut za val 3: „za online naručivanje ne treba Vam web stranica” + „postavim Vam salon za 10 minuta”.
+   Poruka mora biti istinita prema `.claude/skills/CINJENICE.md`. Kut za val 3: „ne treba Vam web stranica: uz Bukoteku Online dobijete svoju stranicu salona s rezervacijama” + „postavim Vam salon za 10 minuta”.
    UTM: `?utm_source=email&utm_medium=outreach&utm_campaign=val<N>`.
 6. Napravi Gmail nacrte (ne šalji). Pošiljatelj bok@bukoteka.hr („Ivan iz Bukoteke”) ako alat to dopušta; ako ne, napiši u izvještaju da Ivan pri slanju odabere bok@.
 7. Upiši sve nacrte u evidenciju (datum, salon, e-mail, val, vrsta: prva/podsjetnik/odgovor, status: nacrt).

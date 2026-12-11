@@ -32,7 +32,9 @@
 @supports (animation-timing-function:linear(0,1)){:root{--spring:linear(0,0.079,0.259,0.472,0.672,0.836,0.955,1.031,1.071,1.083,1.079,1.064,1.047,1.03,1.016,1.005,0.998,0.994,0.993,0.993,0.994,0.996,0.997,0.999,1)}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--font);-webkit-text-size-adjust:100%;overflow-x:clip}
+html{overflow-x:clip}
+strong,b{font-weight:600}
 h1,h2,h3,.h1{font-family:var(--font);font-weight:600;color:var(--ink)}
 a{color:var(--teal)}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-strong);outline-offset:3px}
@@ -40,7 +42,7 @@ img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
 
 /* zaglavlje */
-.top{position:sticky;top:0;z-index:20;background:#f6f3f0d9;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.top{position:sticky;top:0;z-index:20;background:#f6f3f0;border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .top.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 20px -16px #2a2b3040}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
 .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px;font:600 26px var(--font);letter-spacing:-1px}
@@ -50,6 +52,8 @@ img{max-width:100%}
 .topnav .links{display:none;gap:4px;margin-right:6px}
 .topnav .links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;transition:background .16s,color .16s}
 .topnav .links a:hover{background:var(--paper);color:var(--ink)}
+.langmenu{position:relative}.langmenu summary{list-style:none;display:grid;place-items:center}.langmenu summary::-webkit-details-marker{display:none}.langmenu summary:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 0 0 6px;display:inline-block}.langmenu summary{display:inline-flex;align-items:center}
+.langs{position:absolute;right:0;top:calc(100% + 8px);background:var(--paper);box-shadow:var(--sh2);border-radius:16px;list-style:none;margin:0;padding:6px;min-width:180px;z-index:60}.langs a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font:500 14px var(--font)}.langs a:hover,.langs a[aria-current]{background:var(--accent-soft)}
 .lang{border:0;background:var(--paper);box-shadow:var(--sh1);border-radius:999px;padding:6px 12px;font:600 13px var(--font);color:var(--ink);cursor:pointer;min-height:40px;min-width:44px}
 
 /* gumbi */
@@ -78,7 +82,7 @@ h2 .dot{color:var(--accent-strong)}
 .note{font-size:13px;color:var(--muted);margin:14px 0 0}
 
 /* hero */
-.hero{position:relative;padding:36px 0 56px;isolation:isolate}
+.hero{position:relative;padding:36px 0 56px;isolation:isolate;overflow-x:clip}
 .hero>.wrap{display:grid;gap:40px;align-items:center}
 .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:-1}
 .blob.b1{width:420px;height:420px;background:var(--accent);top:-120px;right:-140px;animation:drift 18s ease-in-out infinite alternate}
@@ -97,13 +101,53 @@ h2 .dot{color:var(--accent-strong)}
 .stores .badge{display:inline-flex;align-items:center}
 .stores .badge img{display:block;height:46px;width:auto}
 .stores .gp img{height:44px}
-.stores .badge.off{position:relative;cursor:default}
-.stores .badge.off img{opacity:.4;filter:grayscale(1)}
-.stores .badge.off .tag{position:absolute;top:-8px;right:-6px;background:#e0a94a;color:#fff;font-size:11px;font-weight:700;letter-spacing:.03em;line-height:1;padding:4px 7px;border-radius:999px}
 .stores .soon{font-size:13px;color:var(--muted);width:100%;margin:0;display:flex;align-items:center;gap:8px}
-.stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}
+.stores .soon:before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:#e0a94a;animation:pulse 2s infinite}.stores .soon.ready:before{background:#3f9d6b;animation:none}
 @keyframes pulse{0%{box-shadow:0 0 0 0 #e0a94a80}70%{box-shadow:0 0 0 8px #e0a94a00}100%{box-shadow:0 0 0 0 #e0a94a00}}
 [lang=en] .stores .hr,html:not([lang=en]) .stores .en{display:none}
+
+/* vizitka P1 */
+.checks{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;color:var(--ink)}
+.checks li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.linkcta{display:inline-block;margin-top:12px;font-weight:600;color:var(--ink)}
+#za-koga{padding:28px 0 8px}
+#za-koga h2{margin:4px 0 14px}
+.pills.djel a.more{background:transparent;color:var(--muted)}
+@media (max-width:400px){.brand{font-size:22px;gap:8px}.brandicon{width:30px;height:30px}.topnav{gap:6px}.top .btn-small{padding-left:12px;padding-right:12px}}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:18px;padding:14px 16px;padding-bottom:calc(14px + env(safe-area-inset-bottom));font-weight:600;box-shadow:var(--sh2);transform:translateY(140%);transition:transform .35s var(--ease)}
+.stickycta small{font-weight:400;opacity:.8}
+.stickycta.on{transform:none}
+@media (max-width:719px){.stickycta{display:flex}.stage{min-height:460px}.top .btn-small .long{display:none}}
+@media (min-width:720px){.top .btn-small .short{display:none}}
+[lang=en] .stickycta .hr,html:not([lang=en]) .stickycta .en{display:none}
+
+/* vizitka P2 */
+.g3{display:grid;gap:16px}
+@media (min-width:720px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pain{padding:22px}
+.pain .q{margin:0 0 10px;font-weight:600;color:var(--muted);font-size:15px}
+.pain .q:before{content:'“';color:var(--accent-strong)}
+.pain h3{margin:0 0 6px;font-size:19px}
+.pain p{margin:0;color:var(--muted)}
+.mini3{margin-top:28px}
+.mini3 .card{padding:22px}
+.mini3 h3{margin:10px 0 6px;font-size:18px}
+.mini3 p{margin:0;color:var(--muted);font-size:15px}
+@media (max-width:719px){body section{padding:56px 0}ol.steps{gap:12px}ol.steps li{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center;padding:18px 20px;border-radius:22px}ol.steps li:before{position:static;grid-column:1;grid-row:1;width:40px;height:36px;font-size:17px}ol.steps h3{grid-column:2;grid-row:1;margin:0;font-size:18px;line-height:1.25}ol.steps p{grid-column:1/-1;grid-row:2;margin-top:8px;font-size:14.5px;line-height:1.5}.feature .text{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:center}.feature .text>*{grid-column:1/-1}.feature .text>.ic{grid-column:1;margin:0}.feature .text>h3{grid-column:2;margin:0}.feature .text>p{margin-top:12px}}
+@media (max-width:719px){.mini3{margin-top:20px}.mini3.g3{gap:12px}.mini3 .card{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center;padding:18px 20px;border-radius:22px}.mini3 .ic{margin:0;width:40px;height:40px;border-radius:12px}.mini3 .ic svg{width:20px;height:20px}.mini3 h3{margin:0;font-size:17px;line-height:1.25}.mini3 p{grid-column:1/-1;margin-top:8px;font-size:14.5px;line-height:1.5}}
+.flow{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px;counter-reset:f}
+.flow li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+.flow li:before{content:counter(f);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--ink);font-weight:600}
+.subhead{margin:26px 0 8px;font-size:20px}
+#video .videos{grid-template-columns:minmax(0,1fr)!important;max-width:620px;margin-left:auto;margin-right:auto}
+#video .more-video,#video .note{max-width:620px;margin-left:auto;margin-right:auto}
+.more-video{margin-top:16px}
+.more-video summary{cursor:pointer;font-weight:600}
+.more-video .videobox{margin-top:14px;max-width:420px}
+.nofine{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;font-size:15px}
+.nofine li:before{content:'✓';color:#3f9d6b;font-weight:600;margin-right:6px}
+.offer .cta{margin-top:auto;padding-top:16px}
+@media (max-width:719px){.contact .wa{order:-1}#online .shot.d2{display:none}}
 
 /* telefon */
 .stage{position:relative;display:grid;place-items:center;min-height:560px}
@@ -151,6 +195,11 @@ section.tight{padding-top:0}
 .ic svg{width:22px;height:22px}
 .ic.teal{background:var(--teal-soft);color:var(--teal)}
 .ic.sage{background:var(--sage);color:#5d7745}
+.ticks.mini{list-style:none;padding:0;margin:4px 0 18px}
+.ticks.mini li+li{margin-top:10px}
+.ticks.mini li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.ticks.mini li:before{content:'✓';flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-size:12px;font-weight:600;margin-top:2px}
+#mini-web h2{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.035em;margin:0 0 14px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
 .pills li{background:var(--paper);box-shadow:var(--sh1);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
 .shot{position:relative;justify-self:center;width:min(300px,78vw);margin:0}
@@ -226,6 +275,13 @@ summary{cursor:pointer;font-weight:500;font-size:17px;padding:18px 0;list-style:
 summary::-webkit-details-marker{display:none}
 summary:after{content:'+';flex:none;width:30px;height:30px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-size:18px;transition:transform .4s var(--spring),background .2s}
 details[open] summary:after{transform:rotate(45deg);background:var(--accent)}
+/* izbornik jezika u zaglavlju: bez stila FAQ-a (Ivan 7. 12. 2026.: na mobitelu se preklapao s imenom) */
+.langmenu,.langmenu[open]{background:none;box-shadow:none;padding:0;margin:0;border-radius:0}
+.langmenu summary.lang{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:6px 12px 6px 13px;font:600 13px var(--font)}
+.langmenu summary.lang:after{content:"";flex:none;width:6px;height:6px;border-radius:0;background:none;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);margin:0;font-size:0;transition:transform .2s}
+.langmenu[open] summary.lang:after{background:none;transform:translateY(2px) rotate(225deg)}
+.brand{flex-shrink:0}
+@media (max-width:374px){.brand{font-size:22px;gap:8px}.brand .brandicon{width:30px;height:30px}.topnav{gap:6px}}
 details p{margin:0 0 18px;color:var(--muted)}
 
 /* kontakt */
@@ -353,13 +409,14 @@ footer .social a:hover{color:var(--ink,inherit)}
 <p>Ako ga još nemaš ili ga dugo nisi uređivao, provjeri:</p>
 <ul><li>točnu adresu i radno vrijeme, uključujući blagdane,</li><li>broj telefona na koji se javljaš,</li><li>desetak stvarnih fotografija salona i radova,</li><li>popis usluga,</li><li>odgovore na recenzije, i dobre i one manje dobre.</li></ul>
 <h2>Dio 2: poveznica za online rezervacije</h2>
-<p>Drugi dio je mjesto gdje klijent sam bira uslugu i termin. U Bukoteci Online to je tvoja poveznica za rezervacije. Klijent je otvori, odabere uslugu, vidi slobodne termine i upiše ime i telefon. <strong>Ne treba mu račun ni aplikacija.</strong></p>
+<p>Drugi dio je mjesto gdje klijent sam bira uslugu i termin. U Bukoteci Online to je tvoja mala web stranica salona: logo, naslovna slika, opis, usluge i cijene, telefon, Instagram i adresa s pinom na Google karti. Klijent je otvori, odabere uslugu, vidi slobodne termine i upiše ime i telefon. <strong>Ne treba mu račun ni aplikacija.</strong></p>
+<p>Ako već imaš web, na njega samo dodaš traku za rezervacije.</p>
 <p>Poveznicu staviš na Google profil (polje za web ili za rezervacije), na Facebook, u WhatsApp status ili na vizitku.</p>
 <p>Ti odlučuješ o pravilima:</p>
 <ul><li>potvrđuje li se rezervacija odmah ili čeka tvoju potvrdu,</li><li>koliko sati unaprijed se netko može naručiti, promijeniti ili otkazati termin,</li><li>koliko dana unaprijed je raspored otvoren.</li></ul>
 <p>Online rezervacije uključuješ i isključuješ u postavkama. Ako želiš uzeti tjedan odmora od upita, jednostavno ih isključiš.</p>
 <h2>Kad ipak treba web stranica</h2>
-<p>Iskreno: ako želiš prodavati proizvode, pisati članke ili imati galeriju s puno radova, web stranica ima smisla. Također, naša stranica za rezervacije prikazuje usluge i slobodne termine, a adresu, telefon i fotografije klijenti nalaze na Google profilu. Zato preporučujemo oboje zajedno.</p>
+<p>Iskreno: ako želiš prodavati proizvode ili pisati članke, klasična web stranica ima smisla. Google profil svejedno preporučujemo, jer te ljudi prvo nađu na Google karti, a odande jednim dodirom stižu na tvoju stranicu za rezervacije.</p>
 <p>Za sve ostalo vrijedi: <strong>Google profil + poveznica za naručivanje = gotovo</strong>.</p>
 <h2>Koliko to košta</h2>
 <p>Google profil je besplatan. Bukoteka Online stoji 15 € mjesečno (150 € godišnje), a prvih 30 dana je besplatno, bez bankovne kartice. Za usporedbu, i najjednostavnija web stranica obično traži domenu, hosting i nekoga tko je održava.</p>
