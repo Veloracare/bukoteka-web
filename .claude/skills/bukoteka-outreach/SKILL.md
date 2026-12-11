@@ -26,7 +26,8 @@ description: Pripremi sljedeći val hladnih e-mailova salonima (samo d.o.o. i j.
 5. Tekst: personaliziraj prvu rečenicu (grad, djelatnost, nešto javno o salonu). Čisti tekst, bez slika i pixela, „Vi”.
    Poruka mora biti istinita prema `.claude/skills/CINJENICE.md`. Kut za val 3: „ne treba Vam web stranica: uz Bukoteku Online dobijete svoju stranicu salona s rezervacijama” + „postavim Vam salon za 10 minuta”.
    UTM: `?utm_source=email&utm_medium=outreach&utm_campaign=val<N>`.
-6. Pošalji poruke (Gmail `send_message`; podsjetnik i odgovor s `replyThreadId`). Prije slanja provjeri tekst: nema „google.com/url?q=”, ispravno ime i izvor u podnožju.
+6. Provjera pošiljatelja: napravi nacrte, pa `get_draft` na jednom. Ako `sender` nije bok@bukoteka.hr, STANI: ne šalji ništa i javi Ivanu (vidi CINJENICE.md, „POŠILJATELJ”).
+   Tek ako je pošiljatelj bok@bukoteka.hr, pošalji nacrte (`send_message` s `draftId`; podsjetnik i odgovor kao nacrt u istoj niti). Prije slanja provjeri tekst: nema „google.com/url?q=”, ispravno ime i izvor u podnožju.
 7. Upiši sve poslano u evidenciju (datum, salon, e-mail, val, vrsta: prva/podsjetnik/odgovor, Gmail thread ID).
 
 ## Slanje

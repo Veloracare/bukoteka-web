@@ -64,7 +64,10 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - Google (Gmail, Drive, Sheets) (Ivan, 11. 12. 2026.: „ti to odradi i ne pitaj me više za google”): Claude sam šalje outreach i partnerske e-mailove,
   podsjetnike i odgovore te vodi evidenciju na Driveu, bez pitanja, ali samo uz sva pravila iz `bukoteka-outreach` (samo pravne osobe s potvrđenim pravnim oblikom,
   jedna poruka + najviše jedan podsjetnik, podnožje s izvorom i odjavom, najviše 15 novih adresa tjedno, odjava = odmah prestati). Ako pravni oblik nije potvrđen, ne šalje.
-  Alat šalje sa zadane adrese „Velora <info@veloracare.io>” (ne može birati bok@). Ivan može u Gmailu postaviti bok@bukoteka.hr kao zadanu.
+  **POŠILJATELJ (Ivan, 11. 12. 2026., strogo):** sve Bukoteka poruke idu SAMO s „Ivan iz Bukoteke <bok@bukoteka.hr>”. Nikad s info@veloracare.io ni s druge adrese.
+  Gmail alat šalje sa zadane adrese računa i ne može je birati. Zato prije svakog slanja: napravi nacrt, `get_draft` i provjeri polje `sender`.
+  Ako `sender` nije bok@bukoteka.hr, NE ŠALJI ništa, ostavi nacrte i javi Ivanu da u Gmailu postavi bok@bukoteka.hr kao zadanu adresu za slanje.
+  (11. 12. 2026. je greškom 23 poruke otišlo s info@veloracare.io; ne ponavljati.)
   Prije slanja nacrta provjeri da u tekstu nema poveznica „google.com/url?q=” (Gmail ih ubaci u odgovore); ako ih ima, pošalji čist tekst s `replyThreadId`.
 
 ## Partnerske ponude (Ivan, 11. 12. 2026.)
