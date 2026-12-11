@@ -1,0 +1,58 @@
+# Bukoteka: činjenice za prodaju (jedini izvor istine za tvrdnje)
+
+Stanje: 11. 12. 2026. Svaka tvrdnja u objavi, e-mailu ili oglasu mora se moći naći ovdje ili na naslovnici bukoteka.hr (FAQ).
+Ako nešto nije ovdje, ne tvrdi to. Pitaj Ivana i dopiši ovdje s datumom kad potvrdi.
+
+Ovaj repozitorij je javan (GitHub Pages). Ovdje nema imena primatelja, e-mail adresa, OIB-a kupaca ni drugih osobnih podataka.
+Popisi primatelja i evidencija outreacha su samo na Google Driveu.
+
+## Što Bukoteka radi (potvrđeno)
+- Raspored termina za salone i male uslužne obrte: frizeri, barberi, kozmetika, nokti, masaža, groomeri, vulkanizeri, osobni treneri, joga, pilates.
+- Radi u pregledniku na mobitelu, tabletu i računalu (app.bukoteka.hr). Potrebna je internetska veza.
+- Android aplikacija je na Google Playu. iPhone aplikacija: „uskoro u App Storeu” (nema datuma, ne obećavati datum).
+- Brzi upis: dodir na prazno mjesto, odabir usluge i klijenta. Početak termina na bilo koju minutu.
+- Usluge i trajanja, radno vrijeme, dnevni odmori, slobodni dani. Državni blagdani su već upisani.
+- Pri odabiru djelatnosti aplikacija predloži usluge i trajanja; sve se može promijeniti.
+- Klijenti: ime i telefon, spremljeni klijenti, odabir kontakta na podržanim mobitelima, uvoz .vcf.
+- Više djelatnika: svatko ima svoje radno vrijeme i usluge; termin se veže uz osobu. Djelatniku se šalje poveznica za prijavu, pristup se može ukinuti.
+- Hrvatski i engleski.
+- Bez oglasa.
+- Kratki vodič u aplikaciji za prve korake.
+- Prijava: Google, e-mail i lozinka, na iPhoneu Apple.
+
+## Bukoteka Online (15 €)
+- Poveznica za rezervacije koju salon dijeli (Google profil tvrtke, Facebook, WhatsApp, vizitka).
+- Javna stranica prikazuje: naziv salona, usluge s trajanjem, slobodne termine; klijent upisuje ime i telefon.
+- Javna stranica NE prikazuje adresu, telefon, cijene, radno vrijeme ni fotografije (stanje 11. 12. 2026.).
+  Zato ne pišemo „ne treba vam web stranica”, nego „za online naručivanje ne treba vam web stranica”
+  i preporučujemo Google profil tvrtke + poveznicu.
+- Klijent ne treba račun. Dobiva svoju poveznicu za promjenu ili otkazivanje prema pravilima salona.
+- Salon bira: rezervacija se potvrđuje odmah ili čeka potvrdu (preporučeno). Pravila: sati unaprijed za rezervaciju, otkazivanje, promjenu; broj promjena; koliko dana unaprijed.
+- Klijent može odabrati osobu ili „bilo tko slobodan”.
+- Nakon potvrde klijent može termin dodati u kalendar na mobitelu.
+- Online rezervacije se uključuju i isključuju u Postavkama.
+
+## Cijene i proba
+- Bukoteka: 9 € mjesečno ili 90 € godišnje. Bukoteka Online: 15 € mjesečno ili 150 € godišnje (2 mjeseca gratis).
+- Cijene su konačne: Velora nije u sustavu PDV-a.
+- Prvih 30 dana besplatno, bez bankovne kartice, bez automatske naplate. Proba počinje kad se salon postavi u aplikaciji.
+- Nakon probe podaci se mogu pregledati i izvesti; za nove upise i izmjene treba pretplata.
+- Ponuda „postavimo zajedno”: Ivan pomaže postaviti salon (oko 10 minuta), bez obveze.
+
+## Što Bukoteka NE radi (ne tvrditi suprotno)
+- NE šalje SMS ni e-mail podsjetnike klijentima.
+- NE izdaje račune i NE radi fiskalizaciju. Najava fiskalizacije samo u obliku koji je Ivan odobrio (vidi dolje).
+- NE prima plaćanja ni kapare.
+- Nema web stranice salona s adresom, galerijom i cijenama.
+
+## Najave (samo odobrene formulacije)
+- Fiskalizacija: ČEKA IVANOVU ODLUKU. Dok je ovdje ne upiše, ne spominji fiskalizaciju javno.
+
+## Brend i ton
+- Ime: Bukoteka = booking + teka. „Teka” je naš stil: bilježnica, linije, rukom pisano, s poštovanjem prema teki.
+  Ne rugamo se bilježnici. Poruka: „Teka radi. Bukoteka je teka koja pamti umjesto tebe.”
+- Web, objave i društvene mreže: „ti”. Hladni e-mail i prvi kontakt: „Vi”.
+- Kratke rečenice, bez marketinških superlativa („najbolji”, „revolucionarni”), bez izmišljenih brojki i recenzija.
+- Hrvatski standard, navodnici „ovako”, datumi „11. 12. 2026.”.
+- Kontakt: bok@bukoteka.hr, WhatsApp samo kao odgovor na upit (ne pišemo prvi). Facebook: facebook.com/bukoteka.hr. Instagrama nema.
+- Pravni subjekt: Velora, obrt Ivana Brezca, Kapelica 1A, 52220 Kapelica.
