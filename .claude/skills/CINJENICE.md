@@ -51,6 +51,13 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   3 tjedno (pon, sri, pet u 19:30), samo na kanalu „Bukoteka” u Bufferu, samo s tvrdnjama iz ovog dokumenta, bez najava „uskoro”.
   Ne vrijedi za: web objave (pull request), e-mailove, plaćene oglase ni druge kanale.
 
+## Partnerske ponude (Ivan, 11. 12. 2026.)
+- Knjigovodstveni uredi (samo d.o.o./j.d.o.o., veći gradovi; Labin ne): bez novca i provizija. Nudimo kratki opis na jednu stranicu za proslijediti klijentima
+  i „postavimo zajedno” za njihove klijente. Poruka: Bukoteka ne izdaje račune i radi uz postojeću blagajnu, pa se u knjigovodstvu ništa ne mijenja.
+- Strukovne škole (frizer, kozmetičar, pediker, maser): Bukoteka besplatno za nastavu do kraja školske godine 2026./2027. (31. 8. 2027.),
+  za vježbu s izmišljenim klijentima (bez osobnih podataka učenika i stvarnih klijenata). Po želji online gostujući sat (oko 45 minuta).
+- Partnerima jedna poruka i najviše jedan podsjetnik, nacrti u Gmailu, šalje Ivan.
+
 ## Najave (samo odobrene formulacije)
 - Fiskalizacija (Ivanova odluka 11. 12. 2026.): smije se reći samo ovo, bez „uskoro” i bez datuma:
   „Bukoteka radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.”
