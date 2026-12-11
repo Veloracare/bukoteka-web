@@ -35,3 +35,6 @@ Ništa ne ide van (objava na webu, Facebook, e-mail) bez njegova odobrenja, osim
 - Masovne AI stranice, lažne recenzije, izmišljene brojke korisnika.
 - Hladne poruke obrtnicima, WhatsApp ili SMS bez upita.
 - Plaćene oglase bez Ivanova budžeta.
+
+## Objava na web
+Otvori PR prema `main` s grane sesije. Ako PR spada u trajno odobrenje za spajanje (CINJENICE.md, „Trajna odobrenja”) i provjere prolaze, spoji ga sam (`gh api -X PUT repos/Veloracare/bukoteka-web/pulls/<n>/merge -f merge_method=merge`) i javi Ivanu u tjednom paketu. Inače ga ostavi otvorenog za Ivana.
