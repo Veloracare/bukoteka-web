@@ -4,13 +4,13 @@ datum: 2026-12-11
 slug: online-narucivanje-bez-web-stranice
 oznaka: Online rezervacije
 
-Mnogi vlasnici salona misle da za online naručivanje prvo trebaju web stranicu. Domena, izrada, održavanje, pa tek onda gumb „Naruči se”. Ne treba.
+Mnogi vlasnici salona i obrta misle da za online naručivanje prvo trebaju web stranicu. Domena, izrada, održavanje, pa tek onda gumb „Naruči se”. Ne treba.
 
-Za mali salon dovoljna su dva besplatna ili jeftina dijela koja zajedno rade posao web stranice.
+Za mali salon, radionicu ili studio dovoljna su dva besplatna ili jeftina dijela koja zajedno rade posao web stranice.
 
 ## Dio 1: Google profil tvrtke (besplatan)
 
-Kad netko u tvom gradu pretraži „frizer” ili „manikura”, prvo vidi Google kartu i profile salona. Tu ljudi gledaju **adresu, radno vrijeme, telefon, fotografije i recenzije**. Profil je besplatan i za većinu klijenata to i jest tvoja „web stranica”.
+Kad netko u tvom gradu pretraži „frizer”, „masaža” ili „vulkanizer”, prvo vidi Google kartu i profile salona. Tu ljudi gledaju **adresu, radno vrijeme, telefon, fotografije i recenzije**. Profil je besplatan i za većinu klijenata to i jest tvoja „web stranica”.
 
 Ako ga još nemaš ili ga dugo nisi uređivao, provjeri:
 
@@ -33,6 +33,8 @@ Ti odlučuješ o pravilima:
 - potvrđuje li se rezervacija odmah ili čeka tvoju potvrdu,
 - koliko sati unaprijed se netko može naručiti, promijeniti ili otkazati termin,
 - koliko dana unaprijed je raspored otvoren.
+
+Dok zahtjev čeka tvoju potvrdu, to vrijeme nitko drugi ne može uzeti. A ako klijentu nijedno slobodno vrijeme ne odgovara, upiše se na listu čekanja, pa mu javiš kad se termin oslobodi.
 
 Online rezervacije uključuješ i isključuješ u postavkama. Ako želiš uzeti tjedan odmora od upita, jednostavno ih isključiš.
 

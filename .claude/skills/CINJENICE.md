@@ -15,6 +15,10 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
 - Pri odabiru djelatnosti aplikacija predloži usluge i trajanja; sve se može promijeniti.
 - Klijenti: ime i telefon, spremljeni klijenti, odabir kontakta na podržanim mobitelima, uvoz .vcf.
 - Uvoz usluga i klijenata iz tablice ili Excela (Postavke, „Uvezi popis ili Excel”).
+- Nova verzija (stanje naslovnice 11. 12. 2026.): cjenik iz fotografije (uslikaš cjenik, usluge, trajanja i cijene se upišu same);
+  ponavljajući termini; raspored kao bilježnica (list se okreće prstom, na računalu dva dana jedan uz drugi, dva tjedna na dlanu);
+  poruka klijentu s datumom, vremenom i uslugom spremna jednim dodirom za WhatsApp ili SMS sa svog broja, bez naplate po poruci;
+  svaki djelatnik ima svoju prijavu; lista čekanja u Bukoteci Online; dok zahtjev čeka potvrdu, to vrijeme nitko drugi ne može uzeti.
 - Bukoteka sama ne šalje automatske SMS ni e-mail podsjetnike; podsjetnik salon šalje WhatsAppom ili SMS-om sa svog mobitela.
 - Više djelatnika: svatko ima svoje radno vrijeme i usluge; termin se veže uz osobu. Djelatniku se šalje poveznica za prijavu, pristup se može ukinuti.
 - Jezici: hrvatski, slovenski, srpski, bosanski, crnogorski i engleski. Blagdani upisani za HR, SI, BiH, RS i CG.
@@ -65,6 +69,12 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   „Razmatramo izdavanje fiskalnih računa izravno iz Bukoteke. Još nije dostupno i nemamo datum. Ako te zanima, javi nam interes (bok@bukoteka.hr), bez obveze.”
   Fiskalizacija se ne navodi kao značajka, ne ide u cjenik ni usporedbe i nije razlog za pretplatu.
   Javljanja interesa bilježe se u evidenciji outreacha na Driveu (list „Interes fiskalizacija”).
+
+## Djelatnosti (Ivan, 11. 12. 2026.: ne samo frizeri)
+- Bukoteka je za sve koji rade po terminima: frizeri, kozmetičari, nokti, barberi, masaža i wellness, osobni treneri/joga/pilates, grooming, vulkanizeri.
+- Svaka objava i svaki Facebook tekst ima barem jedan primjer izvan beauty djelatnosti ili je posvećen jednoj od njih. Djelatnosti se izmjenjuju iz tjedna u tjedan.
+- Odredišne stranice: /za-frizere, /za-kozmeticare, /za-nokte, /za-barbere, /za-masazu, /za-osobne-trenere, /za-groomere, /za-vulkanizere. Predložene usluge i trajanja po djelatnosti čitaj s tih stranica.
+- Sezonski kut: vulkanizeri (zamjena guma ožujak–travanj i listopad–studeni), treneri (siječanj, rujan), beauty (prosinac, proljeće, maturalne).
 
 ## Brend i ton
 - Ime: Bukoteka = booking + teka. „Teka” je naš stil: bilježnica, linije, rukom pisano, s poštovanjem prema teki.

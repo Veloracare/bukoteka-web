@@ -15,7 +15,9 @@ Ništa ne ide van (objava na webu, Facebook, e-mail) bez njegova odobrenja, osim
    - Buffer: statistika objava ako je Facebook stranica spojena.
    - Registracije i plaćeni korisnici: nemamo pristup bazi aplikacije. Pitaj Ivana za broj samo ako ga nije upisao u tjedni izvještaj na Driveu.
 2. **Objava na webu:** skill `bukoteka-objava` (najviše 1 tjedno). Otvori pull request.
-3. **Facebook:** 3 objave tjedno (pon, sri, pet u 19:30): 2 vezane uz novu objavu + 1 „iz teke” (savjet, anketa, humor iz salona).
+3. **Facebook:** 3 objave tjedno (pon, sri, pet u 19:30): 2 vezane uz novu objavu + 1 „iz teke” (savjet, anketa, humor iz salona, radionice ili teretane).
+   Djelatnosti se izmjenjuju: u tjednu barem jedna objava za ne-beauty djelatnost (vulkanizeri, groomeri, treneri, masaža) s poveznicom na njezinu stranicu /za-…
+   Prije zakazivanja pogledaj red u Bufferu (`list_posts`) da se tema ne ponovi.
    Preko Buffera samo ako je kanal Facebook stranice Bukoteke spojen (provjeri `list_channels`; NE koristi LinkedIn kanal Velora Advisory za Bukoteku).
    Trajno odobrenje (vidi CINJENICE.md): objave zakaži izravno (`customScheduled`, pon/sri/pet 19:30 Europe/Zagreb), samo na Facebook stranicu Bukoteka, samo s tvrdnjama iz CINJENICE.md. Besplatni Buffer drži najviše 10 zakazanih objava, pa zakazuj tjedan po tjedan.
 4. **Outreach:** skill `bukoteka-outreach` (nacrti u Gmailu + evidencija).
