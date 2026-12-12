@@ -58,6 +58,8 @@ OSTALO = {  # tekst izvan blokova .hr (maketa rasporeda, djelatnosti): doslovne 
 OSTALO['cg'] = OSTALO['bs']
 OSTALO['sr'] = [('class="sel">sri<b>', 'class="sel">sre<b>'), ('>Barberi i brijačnice</a>', '>Berbernice</a>'), ('>Osobni treneri, joga i pilates</a>', '>Lični treneri, joga i pilates</a>')]
 
+FISK_PREDMET = {'sl': 'Zanima%20me%20izdajanje%20ra%C4%8Dunov%20v%20Bukoteki', 'sr': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'bs': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'cg': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci'}
+
 # Ivan 7. 12. 2026. („Preseli na .com”): SL, SR, BS i CG su na bukoteka.com/<jezik>/ (Worker ih dohvaća s ovog repozitorija),
 # hrvatski ostaje na bukoteka.hr. Gumbi „Isprobaj” za SR, BS i CG vode na app.bukoteka.com (D-77).
 COM = 'https://bukoteka.com'
@@ -84,6 +86,8 @@ def hreflang():
 
 def složi(src, k):
     lang, oznaka, naziv, trg, loc = JEZICI[k]; D = rjecnik(k); nedostaje = []
+    # Objave postoje samo na hrvatskom: poveznica u podnožju ostaje samo na bukoteka.hr (12. 12. 2026.)
+    src, n = re.subn(r' · <a href="/objave/">.*?</a>', '', src); assert n == 1, (k, 'poveznica Objave', n)
     segs = segments(src); s = src
     for a, b, t, vrsta in sorted(segs, key=lambda x: -x[0]):
         if t in ('Switch to English', 'Jezik / Language'): continue
@@ -111,6 +115,8 @@ def složi(src, k):
     s = s.replace("b.textContent=en?'HR':'EN';", f"b.textContent=en?'{oznaka}':'EN';")
     s = s.replace("'Prebaci na hrvatski'", f"'{naziv}'")
     s = s.replace("lang:en?'en':'hr'", f"lang:en?'en':'{k}'")
+    h = 'subject=Zanima%20me%20fiskalizacija%20u%20Bukoteci'; assert h in s, (k, h)
+    s = s.replace(h, 'subject=' + FISK_PREDMET[k])
     for h, t in OSTALO[k]:
         assert h in s, (k, h); s = s.replace(h, t, 1)
     for h, t in zip(HR_OPCIJE, OPCIJE[k]): s = s.replace(f'>{h}</option>', f'>{t}</option>', 1)
@@ -125,9 +131,10 @@ if __name__ == '__main__':
     src = re.sub(r'(<ul class="langs">).*?(</ul>)', r'\1<!--JEZICI-->\2', src, count=1, flags=re.S)
     src = re.sub(r'<!--HREFLANG-->.*?<!--/HREFLANG-->', '<!--HREFLANG-->\n' + hreflang().replace('\\', '\\\\') + '\n<!--/HREFLANG-->', src, count=1, flags=re.S)
     assert '<!--JEZICI-->' in src
-    for k in JEZICI:
+    gotovo = {k: složi(src, k) for k in JEZICI}  # prvo sve složi, pa tek onda piši: greška ne smije isprazniti stranicu
+    for k, html in gotovo.items():
         os.makedirs(os.path.join(ROOT, k), exist_ok=True)
-        open(os.path.join(ROOT, k, 'index.html'), 'w', encoding='utf-8').write(složi(src, k))
+        with open(os.path.join(ROOT, k, 'index.html'), 'w', encoding='utf-8') as f: f.write(html)
         print('napisano', k + '/index.html')
     open(p, 'w', encoding='utf-8').write(src.replace('<!--JEZICI-->', jezicni_izbornik('hr')))
     print('osvježen index.html (izbornik jezika, hreflang)')
