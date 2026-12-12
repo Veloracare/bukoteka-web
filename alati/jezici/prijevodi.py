@@ -231,6 +231,10 @@ SL = {
 "Svaki dan je jedna stranica. Povučeš prstom i list se okrene na idući dan, a na računalu vidiš dva dana jedan uz drugi. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Vsak dan je ena stran. Povlečeš s prstom in list se obrne na naslednji dan, na računalniku pa vidiš dva dneva drug ob drugem. Tapni prazno mesto, izberi storitev in stranko in termin je vpisan. Državni prazniki so že vpisani za Hrvaško, Slovenijo, Bosno in Hercegovino, Srbijo in Črno goro.",
 "listaš dane prstom": "dneve listaš s prstom",
 "Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Urnik v Bukoteki: dan kot stran zvezka s termini (testni podatki)",
+# Fiskalni računi (kraći odgovor izvan HR) i Objave, 12. 12. 2026.
+"Izdaje li Bukoteka fiskalne račune?": "Ali Bukoteka izdaja davčno potrjene račune?",
+"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.": "Ne. Bukoteka vodi termine in deluje ob tvoji obstoječi davčni blagajni, zato račune izdajaš tako kot doslej.",
+"Objave": "Objave (v hrvaščini)",
 }
 
 BS = {
@@ -462,6 +466,10 @@ BS = {
 "Svaki dan je jedna stranica. Povučeš prstom i list se okrene na idući dan, a na računalu vidiš dva dana jedan uz drugi. Dodirni prazno mjesto, odaberi uslugu i klijenta, i termin je upisan. Državni blagdani su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.": "Svaki dan je jedna stranica. Povučeš prstom i list se okrene na sljedeći dan, a na računaru vidiš dva dana jedan pored drugog. Dodirni prazno mjesto, izaberi uslugu i klijenta i termin je upisan. Državni praznici su već upisani za Hrvatsku, Sloveniju, Bosnu i Hercegovinu, Srbiju i Crnu Goru.",
 "listaš dane prstom": "listaš dane prstom",
 "Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Raspored u Bukoteci: dan kao stranica sveske s terminima (testni podaci)",
+# Fiskalni računi (kraći odgovor izvan HR) i Objave, 12. 12. 2026.
+"Izdaje li Bukoteka fiskalne račune?": "Da li Bukoteka izdaje fiskalne račune?",
+"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.": "Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu kasu, pa račune izdaješ kao i do sada.",
+"Objave": "Objave (na hrvatskom)",
 }
 
 # Crnogorski: kao bosanski, uz „nalog” umjesto „račun” (kao u aplikaciji) i redoslijed zemalja/valute za Crnu Goru.

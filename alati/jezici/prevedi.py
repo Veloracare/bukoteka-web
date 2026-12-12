@@ -84,6 +84,10 @@ def hreflang():
 
 def složi(src, k):
     lang, oznaka, naziv, trg, loc = JEZICI[k]; D = rjecnik(k); nedostaje = []
+    # najava fiskalizacije i „javi nam interes” vrijede samo za Hrvatsku: ovdje ostaje samo kratki odgovor (hr i en)
+    for pocetak in (' Razmatramo izdavanje fiskalnih', ' We are considering issuing fiscal'):
+        src, n = re.subn(re.escape(pocetak) + r'.*?(</p>)', r'\1', src, flags=re.S); assert n == 1, (k, pocetak, n)
+    src = src.replace('href="/objave/"', 'href="https://bukoteka.hr/objave/"')  # članci su samo na hrvatskom webu
     segs = segments(src); s = src
     for a, b, t, vrsta in sorted(segs, key=lambda x: -x[0]):
         if t in ('Switch to English', 'Jezik / Language'): continue
@@ -125,9 +129,10 @@ if __name__ == '__main__':
     src = re.sub(r'(<ul class="langs">).*?(</ul>)', r'\1<!--JEZICI-->\2', src, count=1, flags=re.S)
     src = re.sub(r'<!--HREFLANG-->.*?<!--/HREFLANG-->', '<!--HREFLANG-->\n' + hreflang().replace('\\', '\\\\') + '\n<!--/HREFLANG-->', src, count=1, flags=re.S)
     assert '<!--JEZICI-->' in src
-    for k in JEZICI:
+    gotovo = {k: složi(src, k) for k in JEZICI}  # prvo sve složi, pa piši: greška ne smije ostaviti praznu stranicu
+    for k, html_ in gotovo.items():
         os.makedirs(os.path.join(ROOT, k), exist_ok=True)
-        open(os.path.join(ROOT, k, 'index.html'), 'w', encoding='utf-8').write(složi(src, k))
+        open(os.path.join(ROOT, k, 'index.html'), 'w', encoding='utf-8').write(html_)
         print('napisano', k + '/index.html')
     open(p, 'w', encoding='utf-8').write(src.replace('<!--JEZICI-->', jezicni_izbornik('hr')))
     print('osvježen index.html (izbornik jezika, hreflang)')
