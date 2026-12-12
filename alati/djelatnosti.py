@@ -89,7 +89,7 @@ PAGES = [
        h1='Termini za masažu i wellness, <em>bez dvostrukih upisa.</em>',
        lead='Dok masiraš, ne možeš na telefon. Uz Bukoteku Online klijent preko poveznice pošalje zahtjev za termin, a ti ga potvrdiš kad stigneš.',
        usluge=[('Masaža leđa', 30), ('Masaža tijela', 60), ('Spa tretman', 60), ('Sauna', 45)], tema='zelenu (kadulja)',
-       shot=('12-javna-stranica-termini', 'Odabir slobodnog termina na stranici za rezervacije (testni podaci)'),
+       shot=('12-javna-stranica-termini', 'Potvrda online rezervacije na stranici salona (testni podaci)'),
        tocke=[('Klijent bira kod koga', 'Ako vas radi više, klijent bira osobu ili „bilo tko slobodan”.'),
               ('Odmor između tretmana', 'Radno vrijeme, dnevni odmor i slobodne dane postaviš za svaku osobu.'),
               ('Na mobitelu i računalu', 'Bukoteka radi u pregledniku, bez instalacije.')],
