@@ -10,9 +10,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "jezici"))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = (ROOT / 'index.html').read_text(encoding='utf-8')
-STYLE = re.search(r'<style>.*?</style>', (ROOT / 'alati' / 'djelatnosti_stil.html').read_text(encoding='utf-8'), re.S).group(0)  # naslovnica ima novi dizajn (D-94)
+STYLE = re.search(r'<style>.*?</style>', (ROOT / 'alati' / 'djelatnosti_stil_d.html').read_text(encoding='utf-8'), re.S).group(0)  # dizajn naslovnice D (13. 12. 2026.)
 
-EXTRA = """<style>
+EXTRA_STARO = """<style>
 .lp-hero{padding:56px 0 24px}
 .lp-hero .lead{font-size:clamp(18px,2.4vw,21px);color:var(--muted);max-width:640px;margin:0 0 26px}
 .lp-grid{display:grid;gap:28px;align-items:start}
@@ -182,6 +182,7 @@ def page(p, k='hr'):
     vrh = f"https://app.bukoteka.{'com' if k in ('sr', 'bs', 'cg') else 'hr'}/?jezik={jz}"
     sub = (f'{e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja, a sučelje dobije"))} {e(T(p["tema"]))} {e(T("boju. Sve možeš promijeniti."))}'
            if p['tema'] else e(T("Kad odabereš djelatnost, Bukoteka predloži usluge i trajanja. Sve možeš promijeniti.")))
+    js = '/js/' if k == 'hr' else 'https://bukoteka.hr/js/'  # .com ne poslužuje /js
     badge = 'hr' if k in ('hr', 'sr', 'bs', 'cg') else 'en'
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -205,7 +206,7 @@ def page(p, k='hr'):
 <meta property="og:image" content="https://bukoteka.hr/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 {STYLE}
-{EXTRA}
+<link rel="preload" href="/fonts/gabarito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 </head>
 <body>
@@ -247,7 +248,7 @@ def page(p, k='hr'):
     <ul class="lp-points">{toc}</ul>
   </div>
 </section>
-<section class="tight">
+<section class="tight cij">
   <div class="wrap">
     <p class="eyebrow">{e(T("Cijene"))}</p>
     <h2>{e(T("Dvije ponude"))}<span class="dot">.</span></h2>
@@ -283,6 +284,15 @@ def page(p, k='hr'):
   </div>
 </footer>
 <script>/* D-65: oznake s letka, e-pošte ili koda partnera prenose se u poveznice na aplikaciju (bez kolačića). */(function(){{try{{var q=new URLSearchParams(location.search),p=[];['utm_source','utm_medium','utm_campaign','utm_content','ref','kod'].forEach(function(n){{var v=q.get(n);if(v)p.push([n,v])}});if(!p.length)return;var land=location.pathname.replace(/\.html$/,'').replace(/[^a-z0-9-]/gi,'').slice(0,40)||'naslovnica';document.querySelectorAll('a[href*="app.bukoteka."]').forEach(function(a){{if(a.href.indexOf('/api/')>-1)return;var u=new URL(a.href);p.forEach(function(x){{if(!u.searchParams.has(x[0]))u.searchParams.set(x[0],x[1])}});u.searchParams.set('utm_landing',land);a.href=u.toString()}})}}catch(e){{}}}})();</script>
+<script src="{js}gsap.min.js"></script><script src="{js}ScrollTrigger.min.js"></script><script src="{js}lenis.min.js"></script>
+<script>(function(){{if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches)return;gsap.registerPlugin(ScrollTrigger);
+var l=new Lenis({{lerp:.12}});l.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){{l.raf(t*1000)}});gsap.ticker.lagSmoothing(0);
+gsap.from('.lp-hero h1, .lp-hero .lead, .lp-hero .cta, .lp-hero .stores',{{y:40,autoAlpha:0,duration:.8,stagger:.08,ease:'power3.out'}});
+gsap.from('.lp-hero h1 em',{{rotate:-8,scale:.8,duration:1,delay:.3,ease:'back.out(2)'}});
+gsap.utils.toArray('section.tight h2, section.tight .eyebrow, .lp-shot, .final').forEach(function(e){{gsap.from(e,{{y:50,autoAlpha:0,duration:.8,ease:'power3.out',scrollTrigger:{{trigger:e,start:'top 88%'}}}})}});
+gsap.utils.toArray('.lp-list, .lp-points, .faq').forEach(function(g){{gsap.from(g.children,{{y:30,autoAlpha:0,duration:.6,stagger:.08,ease:'power2.out',scrollTrigger:{{trigger:g,start:'top 85%'}}}})}});
+gsap.to('.lp-shot img',{{yPercent:-6,ease:'none',scrollTrigger:{{trigger:'.lp-shot',scrub:true}}}});
+}})();</script>
 </body>
 </html>
 """
