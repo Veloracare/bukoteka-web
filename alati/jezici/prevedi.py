@@ -61,8 +61,6 @@ OSTALO['cg'] = OSTALO['bs']
 OSTALO['sr'] = [('class="sel">sri<b>', 'class="sel">sre<b>'), ('>Barberi i brijačnice</a>', '>Berbernice</a>'), ('>Osobni treneri, joga i pilates</a>', '>Lični treneri, joga i pilates</a>')]
 OSTALO = {k: [] for k in OSTALO}  # naslovnica D (13. 12. 2026.): toga više nema u HTML-u
 
-FISK_PREDMET = {'sl': 'Zanima%20me%20izdajanje%20ra%C4%8Dunov%20v%20Bukoteki', 'sr': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'bs': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'cg': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci'}
-
 # Ivan 7. 12. 2026. („Preseli na .com”): SL, SR, BS i CG su na bukoteka.com/<jezik>/ (Worker ih dohvaća s ovog repozitorija),
 # hrvatski ostaje na bukoteka.hr. Gumbi „Isprobaj” za SR, BS i CG vode na app.bukoteka.com (D-77).
 COM = 'https://bukoteka.com'
@@ -91,6 +89,9 @@ def složi(src, k):
     lang, oznaka, naziv, trg, loc = JEZICI[k]; D = rjecnik(k); nedostaje = []
     # Objave postoje samo na hrvatskom: poveznica u podnožju ostaje samo na bukoteka.hr (12. 12. 2026.)
     src, n = re.subn(r' · <a href="/objave/">.*?</a>', '', src); assert n == 1, (k, 'poveznica Objave', n)
+    # Najava fiskalnih računa i „javi nam interes” vrijede samo za Hrvatsku (Ivan 13. 12. 2026.: „Bez najave”): izvan HR samo kratki odgovor (hr i en)
+    for pocetak in (' Razmatramo izdavanje fiskalnih', ' We are considering issuing fiscal'):
+        src, n = re.subn(re.escape(pocetak) + r'.*?(</p>)', r'\1', src, flags=re.S); assert n == 1, (k, pocetak, n)
     segs = segments(src); s = src
     for a, b, t, vrsta in sorted(segs, key=lambda x: -x[0]):
         if t in ('Switch to English', 'Jezik / Language'): continue
@@ -125,8 +126,6 @@ def složi(src, k):
     s = s.replace("b.textContent=en?'HR':'EN';", f"b.textContent=en?'{oznaka}':'EN';")
     s = s.replace("'Prebaci na hrvatski'", f"'{naziv}'")
     s = s.replace("lang:en?'en':'hr'", f"lang:en?'en':'{k}'")
-    h = 'subject=Zanima%20me%20fiskalizacija%20u%20Bukoteci'; assert h in s, (k, h)
-    s = s.replace(h, 'subject=' + FISK_PREDMET[k])
     for h, t in OSTALO[k]:
         assert h in s, (k, h); s = s.replace(h, t, 1)
     for h, t in zip(HR_OPCIJE, OPCIJE[k]): s = s.replace(f'>{h}</option>', f'>{t}</option>', 1)

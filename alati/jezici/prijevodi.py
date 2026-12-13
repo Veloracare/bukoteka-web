@@ -233,9 +233,7 @@ SL = {
 "Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Urnik v Bukoteki: dan kot stran zvezka s termini (testni podatki)",
 # Fiskalni računi (12. 12. 2026.)
 "Izdaje li Bukoteka fiskalne račune?": "Ali Bukoteka izdaja davčno potrjene račune?",
-"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad. Razmatramo izdavanje fiskalnih računa izravno iz Bukoteke, ali to još nije dostupno i nemamo datum. Ako te zanima,": "Ne. Bukoteka vodi termine in deluje ob tvoji obstoječi davčni blagajni, zato račune izdajaš kot doslej. Razmišljamo o izdajanju davčno potrjenih računov neposredno iz Bukoteke, vendar to še ni na voljo in datuma nimamo. Če te zanima,",
-"javi nam interes": "nam sporoči",
-", bez ikakve obveze.": ", brez kakršne koli obveznosti.",
+"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.": "Ne. Bukoteka vodi termine in deluje ob tvoji obstoječi davčni blagajni, zato račune izdajaš kot doslej.",
 }
 
 BS = {
@@ -469,9 +467,7 @@ BS = {
 "Raspored u Bukoteci: dan kao stranica bilježnice s terminima (testni podaci)": "Raspored u Bukoteci: dan kao stranica sveske s terminima (testni podaci)",
 # Fiskalni računi (12. 12. 2026.)
 "Izdaje li Bukoteka fiskalne račune?": "Da li Bukoteka izdaje fiskalne račune?",
-"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad. Razmatramo izdavanje fiskalnih računa izravno iz Bukoteke, ali to još nije dostupno i nemamo datum. Ako te zanima,": "Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu kasu, pa račune izdaješ kao i dosad. Razmatramo izdavanje fiskalnih računa direktno iz Bukoteke, ali to još nije dostupno i nemamo datum. Ako te zanima,",
-"javi nam interes": "javi nam",
-", bez ikakve obveze.": ", bez ikakve obaveze.",
+"Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu blagajnu, pa račune izdaješ kao i dosad.": "Ne. Bukoteka vodi termine i radi uz tvoju postojeću fiskalnu kasu, pa račune izdaješ kao i dosad.",
 }
 
 # Crnogorski: kao bosanski, uz „nalog” umjesto „račun” (kao u aplikaciji) i redoslijed zemalja/valute za Crnu Goru.
