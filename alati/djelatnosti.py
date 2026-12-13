@@ -10,7 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "jezici"))
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = (ROOT / 'index.html').read_text(encoding='utf-8')
-STYLE = re.search(r'<style>.*?</style>', INDEX, re.S).group(0)
+STYLE = re.search(r'<style>.*?</style>', (ROOT / 'alati' / 'djelatnosti_stil.html').read_text(encoding='utf-8'), re.S).group(0)  # naslovnica ima novi dizajn (D-94)
 
 EXTRA = """<style>
 .lp-hero{padding:56px 0 24px}

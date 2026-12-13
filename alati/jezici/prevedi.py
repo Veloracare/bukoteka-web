@@ -11,6 +11,8 @@ H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.d
 sys.path.insert(0, H)
 from izvuci import segments
 import prijevodi as P
+import naslovnica_prijevodi as N
+import json
 from ekav import ek
 
 JEZICI = {  # mapa: (lang, oznaka, naziv, trgovina, locale)
@@ -29,12 +31,12 @@ def ekz(t):
     return t
 
 def rjecnik(k):
-    if k == 'sl': return P.SL
-    if k == 'bs': return P.BS
-    cg = {**P.BS, **P.CG_RAZLIKE}
+    if k == 'sl': return {**P.SL, **N.SL}
+    if k == 'bs': return {**P.BS, **N.BS}
+    cg = {**P.BS, **N.BS, **P.CG_RAZLIKE, **N.CG_RAZLIKE}
     if k == 'cg': return cg
     sr = {h: ekz(t) for h, t in cg.items()}
-    for h, t in P.SR_RAZLIKE.items(): sr[h] = t
+    for h, t in {**P.SR_RAZLIKE, **N.SR_RAZLIKE}.items(): sr[h] = t
     return sr
 
 JS = {  # poruke obrasca u skripti (hr → jezik)
@@ -57,6 +59,7 @@ OSTALO = {  # tekst izvan blokova .hr (maketa rasporeda, djelatnosti): doslovne 
 }
 OSTALO['cg'] = OSTALO['bs']
 OSTALO['sr'] = [('class="sel">sri<b>', 'class="sel">sre<b>'), ('>Barberi i brijačnice</a>', '>Berbernice</a>'), ('>Osobni treneri, joga i pilates</a>', '>Lični treneri, joga i pilates</a>')]
+OSTALO = {k: [] for k in OSTALO}  # naslovnica D (13. 12. 2026.): toga više nema u HTML-u
 
 FISK_PREDMET = {'sl': 'Zanima%20me%20izdajanje%20ra%C4%8Dunov%20v%20Bukoteki', 'sr': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'bs': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci', 'cg': 'Zanima%20me%20fiskalizacija%20u%20Bukoteci'}
 
@@ -66,7 +69,7 @@ COM = 'https://bukoteka.com'
 APP_COM = ('sr', 'bs', 'cg')
 
 # D-76 (Ivan 7. 12. 2026.: „Da, 6 € i 10 €”): saloni iz Srbije, BiH i Crne Gore plaćaju 6 €/60 € i 10 €/100 € (HR i SI 9/90 i 15/150 €).
-CIJENE_REGIJA = [(r'\b9 €', '6 €'), (r'\b90 €', '60 €'), (r'\b15 €', '10 €'), (r'\b150 €', '100 €'), ('€90\\b', '€60'), ('€150\\b', '€100'),
+CIJENE_REGIJA = [('data-m="9" data-g="90">9<', 'data-m="6" data-g="60">6<'), ('data-m="15" data-g="150">15<', 'data-m="10" data-g="100">10<'), ('<p class="kc"><b>15</b>', '<p class="kc"><b>10</b>'), (r'\b9 €', '6 €'), (r'\b90 €', '60 €'), (r'\b15 €', '10 €'), (r'\b150 €', '100 €'), ('€90\\b', '€60'), ('€150\\b', '€100'),
                  (r'"price": ?"9\.00"', lambda m: m.group(0).replace('9.00', '6.00')), (r'"price": ?"15\.00"', lambda m: m.group(0).replace('15.00', '10.00'))]
 def regionalne_cijene(s):
     for a_, b_ in CIJENE_REGIJA: s = re.sub(a_, b_, s)
@@ -93,6 +96,11 @@ def složi(src, k):
         if t in ('Switch to English', 'Jezik / Language'): continue
         if t not in D: nedostaje.append(t); continue
         s = s[:a] + D[t] + s[b:]
+    def jsl(m):
+        h = json.loads(m.group(2))
+        if h not in D: nedostaje.append(h); return m.group(0)
+        return m.group(1) + json.dumps(D[h], ensure_ascii=False)
+    s = re.sub(r'(\bLT?\()("(?:[^"\\]|\\.)*")', jsl, s)
     if nedostaje: sys.exit(f'{k}: nedostaje prijevod za:\n  ' + '\n  '.join(sorted(set(nedostaje))))
     jz = 'cnr' if k == 'cg' else k  # kod jezika u aplikaciji (?jezik=)
     s = s.replace('<html lang="hr" data-jezik="hr">', f'<html lang="{lang}" data-jezik="{jz}">', 1)
@@ -107,6 +115,8 @@ def složi(src, k):
     # odredišne stranice djelatnosti na istom jeziku (alati/djelatnosti.py)
     s = re.sub(r'href="/(za-[a-z-]+)"', rf'href="/{k}/\1"', s)
     if k in APP_COM: s = re.sub(r'https://app\.bukoteka\.hr(?!/api/)', 'https://app.bukoteka.com', s)
+    # jezici su na bukoteka.com; skripte i primjeri salona ostaju na bukoteka.hr (Worker na .com ne poslužuje /js ni /primjeri)
+    s = s.replace('src="/js/', 'src="https://bukoteka.hr/js/').replace('href="/primjeri/', 'href="https://bukoteka.hr/primjeri/')
     # App Store po zemlji
     s = s.replace('https://apps.apple.com/hr/app/', f'https://apps.apple.com/{trg}/app/')
     # JS: jezik stranice, poruke, prekidač EN vraća na jezik stranice
