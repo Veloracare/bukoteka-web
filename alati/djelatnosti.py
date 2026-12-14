@@ -238,7 +238,7 @@ def page(p, k='hr'):
       <p class="sub">{sub}</p>
       <ul class="lp-list">{usl}</ul>
     </div>
-    <figure class="lp-shot"><img src="/img/app/{p['shot'][0]}.jpg?v=4" width="560" height="1214" loading="lazy" alt="{e(T(p['shot'][1]))}"></figure>
+    <figure class="lp-shot"><img src="/img/app/{p['shot'][0]}.jpg?v=5" width="560" height="1214" loading="lazy" alt="{e(T(p['shot'][1]))}"></figure>
   </div>
 </section>
 <section class="tight">
