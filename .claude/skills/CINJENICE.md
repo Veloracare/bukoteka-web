@@ -69,6 +69,8 @@ Popisi primatelja i evidencija outreacha su samo na Google Driveu.
   Ako `sender` nije bok@bukoteka.hr, NE ŠALJI ništa, ostavi nacrte i javi Ivanu da u Gmailu postavi bok@bukoteka.hr kao zadanu adresu za slanje.
   (11. 12. 2026. je greškom 23 poruke otišlo s info@veloracare.io; ne ponavljati.)
   Prije slanja nacrta provjeri da u tekstu nema poveznica „google.com/url?q=” (Gmail ih ubaci u odgovore); ako ih ima, pošalji čist tekst s `replyThreadId`.
+  **Od 14. 12. 2026.:** Gmail konektor u svakoj poslanoj poruci (i nacrtu) prepisuje svaku poveznicu i domenu (i bez https://, i u HTML-u) u „google.com/url?q=…”.
+  Dok se to ne riješi, NE šalji hladne e-mailove s poveznicama. Prije svakog vala pošalji probnu poruku na bok@bukoteka.hr i `get_message` RAW; ako je poveznica prepisana, stani i javi Ivanu.
 
 ## Partnerske ponude (Ivan, 11. 12. 2026.)
 - Knjigovodstveni uredi (samo d.o.o./j.d.o.o., veći gradovi; Labin ne): bez novca i provizija. Nudimo kratki opis na jednu stranicu za proslijediti klijentima
