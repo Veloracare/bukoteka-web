@@ -263,7 +263,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-betw
   </div>
 </footer>
 <script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/lenis.min.js"></script>
-<script>{const L=(h,e)=>'<span class="hr">'+h+'</span><span class="en">'+e+'</span>',LT=(h,e)=>document.documentElement.lang==='en'?e:h;window.POST=['/video/bukoteka-poster.jpg','/video/bukoteka-kako-se-koristi-poster.jpg'];
+<script>{const L=(h,e)=>'<span class="hr">'+h+'</span><span class="en">'+e+'</span>',LT=(h,e)=>document.documentElement.lang==='en'?e:h;window.POST=['/video/bukoteka-poster.jpg?v=k8','/video/bukoteka-kako-se-koristi-poster.jpg?v=k8'];
 gsap.registerPlugin(ScrollTrigger);const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||location.hash==='#mirno';let lenis=null;
 if(!calm){lenis=new Lenis({lerp:.09,anchors:{offset:-70}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
@@ -273,7 +273,7 @@ $('header').addEventListener('focusin',()=>$('header').classList.remove('up'));
 const per=k=>{$('#tm').setAttribute('aria-pressed',k==='m');$('#tg').setAttribute('aria-pressed',k==='g');$$('.sum').forEach(p=>{const b=$('b',p),o={v:+b.textContent};$('small',p).innerHTML=k==='m'?L("mjesečno","per month"):L("godišnje, 2 mjeseca gratis","per year, 2 months free");gsap.to(o,{v:+b.dataset[k],duration:calm?0:.7,ease:'power3.out',onUpdate:()=>b.textContent=Math.round(o.v)})})};
 $('#tm').onclick=()=>per('m');$('#tg').onclick=()=>per('g');$$('details').forEach(d=>d.addEventListener('toggle',()=>ScrollTrigger.refresh()));
 
-{const V=$('#vv'),pl=$('#vpl'),src=['/video/bukoteka-promo.mp4','/video/bukoteka-kako-se-koristi.mp4'],blob=[];let k=0;
+{const V=$('#vv'),pl=$('#vpl'),src=['/video/bukoteka-promo.mp4?v=k8','/video/bukoteka-kako-se-koristi.mp4?v=k8'],blob=[];let k=0;
 const load=async()=>{const me=k;if(!blob[me]){const r=await fetch(src[me]),n=+r.headers.get('content-length'),rd=r.body.getReader(),a=[];let g=0;for(;;){const{done,value}=await rd.read();if(done)break;a.push(value);g+=value.length;if(me===k)$('b',pl).textContent=n?LT("Učitavam","Loading")+' '+Math.min(99,Math.round(g/n*100))+' %':LT("Učitavam","Loading")+' '+(g/1e6).toFixed(1)+' MB'}blob[me]=URL.createObjectURL(new Blob(a,{type:'video/mp4'}))}return me===k};
 const start=async t=>{pl.hidden=false;try{if(!await load())return;if(V.dataset.k!==''+k){V.src=blob[k];V.dataset.k=k;await new Promise(r=>V.addEventListener('loadedmetadata',r,{once:true}))}if(t!=null)V.currentTime=t;V.controls=true;pl.hidden=true;try{await V.play()}catch{V.muted=true;await V.play().catch(()=>{})}}catch{$('b',pl).textContent=LT("Video se nije učitao. Pokušaj ponovno","The video didn't load. Try again")}};
 const tab=i=>{if(i===k&&V.poster)return;k=i;V.pause();V.removeAttribute('src');V.load();V.dataset.k='';V.controls=false;V.poster=window.POST[i];pl.hidden=false;$('b',pl).textContent=LT("Pusti video","Play video");[0,1].forEach(n=>{$('#vt'+n).setAttribute('aria-selected',n===i);$('#vp'+n).hidden=n!==i});ScrollTrigger.refresh()};
