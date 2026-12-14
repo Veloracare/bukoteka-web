@@ -28,6 +28,7 @@ description: Pripremi sljedeći val hladnih e-mailova salonima (samo d.o.o. i j.
    UTM: `?utm_source=email&utm_medium=outreach&utm_campaign=val<N>`.
 6. Provjera pošiljatelja: napravi nacrte, pa `get_draft` na jednom. Ako `sender` nije bok@bukoteka.hr, STANI: ne šalji ništa i javi Ivanu (vidi CINJENICE.md, „POŠILJATELJ”).
    Tek ako je pošiljatelj bok@bukoteka.hr, pošalji nacrte (`send_message` s `draftId`; podsjetnik i odgovor kao nacrt u istoj niti). Prije slanja provjeri tekst: nema „google.com/url?q=”, ispravno ime i izvor u podnožju.
+   Provjeri i POSLANU poruku (`get_message` RAW): od 14. 12. 2026. konektor prepisuje poveznice u google.com/url. Ako se to dogodi, stani nakon prve poruke i javi Ivanu (vidi CINJENICE.md).
 7. Upiši sve poslano u evidenciju (datum, salon, e-mail, val, vrsta: prva/podsjetnik/odgovor, Gmail thread ID).
 
 ## Slanje
